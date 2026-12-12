@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore the Department</title>
+<link rel="stylesheet" href="department-walk.css">
+<link rel="stylesheet" href="department-book-options.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Explore the Department</h1>
+    <div class="actions game-actions">
+      <label>Character
+        <select id="character" disabled>
+          <option value="abdesamed-new">Mucha</option>
+          <option value="manar">Manar</option>
+          <option value="yasser">Yasser</option>
+          <option value="anaghim">Anaghim</option>
+        </select>
+      </label>
+      <button id="map" aria-controls="overview" aria-expanded="false">Map <kbd>M</kbd></button>
+      <button id="pause" aria-haspopup="dialog">Pause <kbd>Esc</kbd></button>
+    </div>
+  </header>
+  <div class="scene">
+    <canvas tabindex="0" aria-label="Playable department map"></canvas>
+    <div class="location">
+      <output id="status" aria-live="polite">Loading maps and character…</output>
+      <span id="area" hidden></span>
+    </div>
+    <aside id="overview" aria-label="Current floor overview" hidden>
+      <div class="overview-header"><strong id="overview-title"></strong><span><span id="map-character">Mucha</span> <i></i></span></div>
+      <div class="map-preview">
+        <img id="overview-image" alt="">
+        <div id="map-stairs"></div>
+        <i id="map-player"></i>
+      </div>
+    </aside>
+    <button id="prompt" hidden><kbd>E</kbd><span id="prompt-label"></span></button>
+    <article id="inspection" aria-live="polite" hidden>
+      <div class="inspection-header">
+        <h2 id="inspection-title"></h2>
+        <button id="close-inspection" type="button" aria-label="Close inspection">×</button>
+      </div>
+      <p id="inspection-detail"></p>
+    </article>
+    <div id="floor-fade" aria-hidden="true"></div>
+  </div>
+  <dialog id="pause-menu" aria-label="Pause menu" tabindex="-1">
+  <div class="pause-screen">
+    <h2 id="pause-title">Paused</h2>
+    <div class="pause-options">
+      <button id="resume" autofocus>Resume</button>
+      <button id="book-options">Options</button>
+      <button id="sound" aria-pressed="false">Sound off</button>
+      <button id="fullscreen">Toggle fullscreen</button>
+      <label>Camera zoom <select id="zoom">
+        <option value=".75">75%</option><option value="1" selected>100%</option>
+        <option value="1.5">150%</option><option value="2">200%</option>
+      </select></label>
+      <button id="restart">Return to campus entrance</button>
+    </div>
+    <p><kbd>WASD</kbd> or <kbd>Arrows</kbd> Move · <kbd>Shift</kbd> Run · <kbd>E</kbd> Interact · <kbd>M</kbd> Map</p>
+  </div>
+    <div class="options-book" hidden>
+      <div class="book-page book-page-left" aria-hidden="true"><span>?</span></div>
+      <div class="book-page" aria-hidden="true"></div>
+      <div class="book-leaf" aria-hidden="true"></div>
+      <div class="book-cover" aria-hidden="true"><div class="book-cover-face"><div class="book-seal">
+        <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges">
+          <path d="M30 16H19l6 6-6 6h11M63 16h15v10H63zM70 26v4m-5 0h10"/>
+          <ellipse cx="25" cy="70" rx="12" ry="4" transform="rotate(45 25 70)"/>
+          <ellipse cx="25" cy="70" rx="12" ry="4" transform="rotate(-45 25 70)"/>
+          <path d="M68 60h7m-6 0v6l-6 11h17l-6-11v-6M66 72h11"/>
+          <path d="M48 44q-6-5-15-3v13q9-2 15 3 6-5 15-3V41q-9-2-15 3v13"/>
+        </svg>
+      </div></div></div>
+      <section class="book-panel" data-screen="options" aria-labelledby="book-options-title" hidden>
+        <h2 id="book-options-title">Options</h2>
+        <button id="book-sounds">Sounds</button>
+        <button id="book-controls">Controls</button>
+        <button data-back>Back</button>
+      </section>
+      <section class="book-panel" data-screen="sounds" aria-labelledby="book-sounds-title" hidden>
+        <h2 id="book-sounds-title">Sounds</h2>
+        <label>Music Volume <output>Unavailable</output><input type="range" disabled></label>
+        <label>SFX Volume <output id="book-sfx-value" for="book-sfx">100%</output><input id="book-sfx" type="range" min="0" max="100" value="100"></label>
+        <button data-back>Back</button>
+      </section>
+      <section class="book-panel" data-screen="controls" aria-labelledby="book-controls-title" hidden>
+        <h2 id="book-controls-title">Controls</h2>
+        <p>WASD / Arrows ? Move<br>Shift ? Run<br>E ? Interact<br>M ? Map</p>
+        <button data-back>Back</button>
+      </section>
+    </div>
+  </dialog>
+  <footer aria-label="Controls">
+    <span><kbd>WASD</kbd> <kbd>Arrows</kbd> Move</span>
+    <span><kbd>Shift</kbd> Run</span>
+    <span><kbd>E</kbd> Interact</span>
+    <span><kbd>M</kbd> Map</span>
+  </footer>
+</main>
+<script type="module" src="department-walk.js"></script>
+</body>
+</html>
