@@ -1,0 +1,121 @@
+{
+  "characterId": "yasser",
+  "version": "1.3.0",
+  "view": "side-scrolling combat",
+  "facingDirections": [
+    "left",
+    "right"
+  ],
+  "orientationPolicy": "Left and right references are independently illustrated. Do not horizontally flip these references.",
+  "poses": {
+    "idle_ready": {
+      "left": {
+        "frame": "combat/directional_reference/idle_ready/left/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "left",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      },
+      "right": {
+        "frame": "combat/directional_reference/idle_ready/right/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "right",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      }
+    },
+    "cast_attack": {
+      "left": {
+        "frame": "combat/directional_reference/cast_attack/left/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "left",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      },
+      "right": {
+        "frame": "combat/directional_reference/cast_attack/right/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "right",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      }
+    },
+    "magic_block": {
+      "left": {
+        "frame": "combat/directional_reference/magic_block/left/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "left",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      },
+      "right": {
+        "frame": "combat/directional_reference/magic_block/right/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "right",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      }
+    },
+    "low_attack": {
+      "left": {
+        "frame": "combat/directional_reference/low_attack/left/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "left",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      },
+      "right": {
+        "frame": "combat/directional_reference/low_attack/right/frame_00.png",
+        "frameCount": 1,
+        "canvas": [
+          192,
+          256
+        ],
+        "facing": "right",
+        "source": "new independently generated left/right pose sheet",
+        "loop": false,
+        "role": "directional key-pose reference; not a complete animation clip"
+      }
+    }
+  },
+  "limitations": [
+    "These are four pose references per facing, not full animation cycles.",
+    "Do not use them as multi-frame walk/run/attack clips.",
+    "Existing mirrored clips are retained but explicitly marked as legacy mirrored placeholders until redrawn as complete cycles."
+  ]
+}

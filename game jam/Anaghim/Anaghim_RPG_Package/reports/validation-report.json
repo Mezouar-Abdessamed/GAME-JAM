@@ -1,0 +1,3549 @@
+{
+  "reportVersion": "1.0",
+  "character": "Anaghim",
+  "generatedFrom": "supplied anaghim_sprite_pack.zip",
+  "overallStatus": "PARTIAL \u2014 NOT PRODUCTION READY",
+  "summary": {
+    "zipEntries": 83,
+    "pngFiles": 78,
+    "characterFrameFiles": 52,
+    "topDownDirectionalIdlePoses": 8,
+    "topDownAnimatedActions": 0,
+    "combatSideSequences": 7,
+    "independentlyVerifiedCombatFacings": 0,
+    "exactDuplicateFrameGroups": 0,
+    "missingManifestReferences": 0
+  },
+  "sourceArchive": {
+    "originalZipPreserved": true,
+    "sourceAtlasPreserved": true,
+    "originalPreviewPreserved": true,
+    "originalManifestPreservedAt": "original_source/sprites.original.json"
+  },
+  "imageValidation": {
+    "frameDimensions": {
+      "128x128": 52
+    },
+    "allCharacterFramesRGBA": true,
+    "allCharacterFramesHaveActualAlphaTransparency": true,
+    "exactDuplicateGroups": [],
+    "frames": [
+      {
+        "path": "frames/attack/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          11,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          7,
+          8,
+          120,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          13,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          13,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_04.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          8,
+          123,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_05.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          5,
+          8,
+          122,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_06.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          9,
+          8,
+          118,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_07.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          8,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_08.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          14,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/attack/side/frame_09.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "visibleBounds": [
+          9,
+          8,
+          118,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/die/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          250
+        ],
+        "visibleBounds": [
+          9,
+          8,
+          119,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/die/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          71,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/die/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          250
+        ],
+        "visibleBounds": [
+          18,
+          8,
+          110,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/die/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          251
+        ],
+        "visibleBounds": [
+          4,
+          32,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/hurt/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          6,
+          8,
+          121,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/hurt/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          8,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/hurt/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          9,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/hurt/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          28,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/down/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          15,
+          8,
+          113,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/down-left/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "visibleBounds": [
+          16,
+          8,
+          111,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/down-right/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          18,
+          8,
+          109,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/left/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          17,
+          8,
+          110,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/right/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          17,
+          8,
+          110,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/up/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "visibleBounds": [
+          17,
+          8,
+          110,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/up-left/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          17,
+          8,
+          111,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/idle/up-right/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          20,
+          8,
+          108,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/last_echo/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          252
+        ],
+        "visibleBounds": [
+          4,
+          19,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/last_echo/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          252
+        ],
+        "visibleBounds": [
+          4,
+          8,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/last_echo/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          7,
+          8,
+          120,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/last_echo/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          33,
+          8,
+          94,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          11,
+          8,
+          117,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          11,
+          8,
+          116,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          6,
+          8,
+          121,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          10,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_04.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          7,
+          8,
+          121,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_05.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          15,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_06.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          252
+        ],
+        "visibleBounds": [
+          4,
+          11,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_07.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          15,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/run/side/frame_08.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "visibleBounds": [
+          6,
+          8,
+          121,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/sonic_break/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          17,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/sonic_break/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          252
+        ],
+        "visibleBounds": [
+          4,
+          19,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/sonic_break/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          4,
+          11,
+          124,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/sonic_break/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          8,
+          8,
+          120,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_00.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          8,
+          8,
+          120,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_01.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          6,
+          8,
+          121,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_02.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          14,
+          8,
+          114,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_03.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          254
+        ],
+        "visibleBounds": [
+          15,
+          8,
+          113,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_04.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          17,
+          8,
+          110,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_05.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          12,
+          8,
+          115,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_06.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          15,
+          8,
+          112,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_07.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          14,
+          8,
+          114,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      },
+      {
+        "path": "frames/walk/side/frame_08.png",
+        "dimensions": {
+          "width": 128,
+          "height": 128
+        },
+        "mode": "RGBA",
+        "hasTransparency": true,
+        "alphaExtrema": [
+          0,
+          253
+        ],
+        "visibleBounds": [
+          11,
+          8,
+          117,
+          128
+        ],
+        "groundContactY": 127,
+        "exactDuplicate": false
+      }
+    ]
+  },
+  "effects": {
+    "void_lightning": {
+      "frameCount": 11,
+      "paths": [
+        "effects/void_lightning/effect_00.png",
+        "effects/void_lightning/effect_01.png",
+        "effects/void_lightning/effect_02.png",
+        "effects/void_lightning/effect_03.png",
+        "effects/void_lightning/effect_04.png",
+        "effects/void_lightning/effect_05.png",
+        "effects/void_lightning/effect_06.png",
+        "effects/void_lightning/effect_07.png",
+        "effects/void_lightning/effect_08.png",
+        "effects/void_lightning/effect_09.png",
+        "effects/void_lightning/effect_10.png"
+      ],
+      "allExist": true
+    },
+    "eternal_wind": {
+      "frameCount": 12,
+      "paths": [
+        "effects/eternal_wind/effect_11.png",
+        "effects/eternal_wind/effect_12.png",
+        "effects/eternal_wind/effect_13.png",
+        "effects/eternal_wind/effect_14.png",
+        "effects/eternal_wind/effect_15.png",
+        "effects/eternal_wind/effect_16.png",
+        "effects/eternal_wind/effect_17.png",
+        "effects/eternal_wind/effect_18.png",
+        "effects/eternal_wind/effect_19.png",
+        "effects/eternal_wind/effect_20.png",
+        "effects/eternal_wind/effect_21.png",
+        "effects/eternal_wind/effect_22.png"
+      ],
+      "allExist": true
+    }
+  },
+  "manifestReferenceValidation": {
+    "checkedReferences": 75,
+    "missingReferences": [],
+    "status": "PASS"
+  },
+  "animationDirectionMatrix": [
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "idle",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 1,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "not_applicable_single_pose",
+      "transparency": "PASS",
+      "orientation": "direction-specific pose present; visual angle not independently certified",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "One directional still pose exists; requested genuine idle cycle (6\u20138 frames) is absent."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "walk",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "run",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "turn",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "jump",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "land",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "interact",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "talk",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "pickup",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "hurt",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "north",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "northeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "east",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "southeast",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "south",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "southwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "west",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "overworld",
+      "animation": "death",
+      "direction": "northwest",
+      "facing": null,
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No animation frames supplied for this action/direction."
+    },
+    {
+      "mode": "combat",
+      "animation": "idle",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "idle",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "walk",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "walk",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 9,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "run",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "run",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 9,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "jump",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "jump",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "rise",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "rise",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "fall",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "fall",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "land",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "land",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "light_attack",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "light_attack",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 10,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "heavy_attack",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "heavy_attack",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_1",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_1",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_2",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_2",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_3",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "combo_3",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_1",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_1",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 4,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_2",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_2",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 4,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_3",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "special_3",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "block",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "block",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "dodge",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "dodge",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "roll",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "roll",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "hurt",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "hurt",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 4,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "knockback",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "knockback",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "knockdown",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "knockdown",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "get_up",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "get_up",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "death",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "death",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 4,
+      "frameDimensions": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        120
+      ],
+      "groundLine": 127,
+      "duplicateFrameDetection": "no exact duplicate files detected in source frame set",
+      "transparency": "PASS",
+      "orientation": "side-view source present; assumed right-facing only, needs visual sign-off",
+      "sourceType": "authored",
+      "status": "PARTIAL",
+      "remaining": "Existing side-view sequence; only one facing/source sequence and/or full production requirements remain unverified."
+    },
+    {
+      "mode": "combat",
+      "animation": "victory",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "victory",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "entrance",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "entrance",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "exit",
+      "direction": null,
+      "facing": "left",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    },
+    {
+      "mode": "combat",
+      "animation": "exit",
+      "direction": null,
+      "facing": "right",
+      "frameCount": 0,
+      "frameDimensions": null,
+      "pivot": null,
+      "groundLine": null,
+      "duplicateFrameDetection": "not_applicable",
+      "transparency": "not_applicable",
+      "orientation": "missing",
+      "sourceType": null,
+      "status": "MISSING",
+      "remaining": "No independently illustrated animation supplied for this facing/action."
+    }
+  ],
+  "checks": {
+    "visualValidation": {
+      "status": "PARTIAL",
+      "details": "Source atlas and animation frame contact sheets were visually inspected. Full per-frame art direction and character-consistency certification remains manual."
+    },
+    "animationValidation": {
+      "status": "PARTIAL",
+      "details": "Existing source sequences have real frames, but several are short/incomplete relative to requested actions and no complete top-down animated movement exists."
+    },
+    "directionOrientationValidation": {
+      "status": "FAIL",
+      "details": "Eight distinct overworld idle poses exist; directional movement sequences absent. Combat has side-view source only; no independently illustrated left/right pairs."
+    },
+    "frameIntegrityValidation": {
+      "status": "PASS_WITH_LIMITATION",
+      "details": "All extracted character frame files are 128x128 RGBA; no exact duplicate frames detected. Similar/intentional holds not semantically adjudicated."
+    },
+    "transparencyValidation": {
+      "status": "PASS",
+      "details": "All character frame PNGs inspected have alpha channel and fully transparent pixels."
+    },
+    "positioningPivotValidation": {
+      "status": "PARTIAL",
+      "details": "All frame alpha bounds measured. Pivot (64,120) and ground line y=127 are provisional conventions, not artist-verified anchors."
+    },
+    "runtimeValidation": {
+      "status": "PASS_FOR_SMOKE_TESTS",
+      "details": "Node.js smoke tests passed for direction quantization, diagonal normalization, combat facing, explicit missing-asset handling and frame playback. This does not certify complete game integration."
+    },
+    "browserCompatibilityValidation": {
+      "status": "NOT_TESTED",
+      "details": "No real browser session was available; browser preview has been authored but not opened in a browser."
+    },
+    "assetReferenceValidation": {
+      "status": "PASS",
+      "details": "75 manifest paths checked; 0 missing."
+    },
+    "productionAcceptance": {
+      "status": "FAIL",
+      "details": "Required animation coverage and independently illustrated facings are missing; this package is an integration-ready scaffold, not a production-complete character."
+    }
+  },
+  "limitations": [
+    "No new character artwork has been generated; no placeholders are represented as finished artwork.",
+    "No new genuine top-down movement cycles, combat facings, jump/land, defense, combo or get-up sequences were supplied.",
+    "Character statistics, ability values and hitboxes were absent from source and are marked provisional integration defaults.",
+    "Pivot and ground-contact values require artist/gameplay verification.",
+    "Browser preview was not opened in a real browser."
+  ],
+  "validationReportStatus": "generated"
+}

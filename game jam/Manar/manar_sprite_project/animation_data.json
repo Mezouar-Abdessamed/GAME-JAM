@@ -1,0 +1,440 @@
+{
+  "character": "Manar",
+  "title": "Crimson Bloom",
+  "source": "user-provided raw and labeled Manar sprite reference sheets; generated supplemental animation artwork guided by the same reference",
+  "frame_canvas": {
+    "width": 192,
+    "height": 192
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "frames/idle/frame_00.png",
+        "frames/idle/frame_01.png",
+        "frames/idle/frame_02.png",
+        "frames/idle/frame_03.png",
+        "frames/idle/frame_04.png",
+        "frames/idle/frame_05.png"
+      ],
+      "fps": 6,
+      "loop": true,
+      "source_order": "manually grouped by the labeled reference counts; original atlas order, left-to-right then next row",
+      "sheet": {
+        "path": "sheets/idle_spritesheet.png",
+        "columns": 6,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      }
+    },
+    "walking": {
+      "frames": [
+        "frames/walking/frame_00.png",
+        "frames/walking/frame_01.png",
+        "frames/walking/frame_02.png",
+        "frames/walking/frame_03.png",
+        "frames/walking/frame_04.png",
+        "frames/walking/frame_05.png",
+        "frames/walking/frame_06.png",
+        "frames/walking/frame_07.png"
+      ],
+      "fps": 8,
+      "loop": true,
+      "source_order": "manually grouped by the labeled reference counts; original atlas order, left-to-right then next row",
+      "sheet": {
+        "path": "sheets/walking_spritesheet.png",
+        "columns": 6,
+        "rows": 2,
+        "frame_width": 192,
+        "frame_height": 192
+      }
+    },
+    "running": {
+      "frames": [
+        "frames/running/frame_00.png",
+        "frames/running/frame_01.png",
+        "frames/running/frame_02.png",
+        "frames/running/frame_03.png",
+        "frames/running/frame_04.png",
+        "frames/running/frame_05.png",
+        "frames/running/frame_06.png",
+        "frames/running/frame_07.png"
+      ],
+      "fps": 8,
+      "loop": true,
+      "source_order": "manually grouped by the labeled reference counts; original atlas order, left-to-right then next row",
+      "sheet": {
+        "path": "sheets/running_spritesheet.png",
+        "columns": 6,
+        "rows": 2,
+        "frame_width": 192,
+        "frame_height": 192
+      }
+    },
+    "jump": {
+      "frames": [
+        "frames/jump/frame_00.png",
+        "frames/jump/frame_01.png",
+        "frames/jump/frame_02.png",
+        "frames/jump/frame_03.png",
+        "frames/jump/frame_04.png",
+        "frames/jump/frame_05.png",
+        "frames/jump/frame_06.png",
+        "frames/jump/frame_07.png"
+      ],
+      "fps": 10,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/jump_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "generated 8-pose animation sheet guided by supplied Manar reference; checkerboard keyed to alpha"
+    },
+    "land": {
+      "frames": [
+        "frames/land/frame_00.png",
+        "frames/land/frame_01.png",
+        "frames/land/frame_02.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/land_spritesheet.png",
+        "columns": 3,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(424), np.int32(158), np.int32(54), np.int32(85), 2932), (np.int32(482), np.int32(161), np.int32(47), np.int32(82), 2610), (np.int32(536), np.int32(162), np.int32(48), np.int32(81), 2539)]"
+    },
+    "turn": {
+      "frames": [
+        "frames/turn/frame_00.png",
+        "frames/turn/frame_01.png",
+        "frames/turn/frame_02.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/turn_spritesheet.png",
+        "columns": 3,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(607), np.int32(159), np.int32(49), np.int32(83), 2572), (np.int32(658), np.int32(160), np.int32(40), np.int32(82), 2168), (np.int32(704), np.int32(160), np.int32(43), np.int32(82), 2447)]"
+    },
+    "light_attack": {
+      "frames": [
+        "frames/light_attack/frame_00.png",
+        "frames/light_attack/frame_01.png",
+        "frames/light_attack/frame_02.png",
+        "frames/light_attack/frame_03.png",
+        "frames/light_attack/frame_04.png",
+        "frames/light_attack/frame_05.png"
+      ],
+      "fps": 10,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/light_attack_spritesheet.png",
+        "columns": 6,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "generated 8-pose attack strip guided by supplied Manar reference; first 6 frames used as light attack, 2 trailing frames retained in generated source strip"
+    },
+    "heavy_attack": {
+      "frames": [
+        "frames/heavy_attack/frame_00.png",
+        "frames/heavy_attack/frame_01.png",
+        "frames/heavy_attack/frame_02.png",
+        "frames/heavy_attack/frame_03.png",
+        "frames/heavy_attack/frame_04.png",
+        "frames/heavy_attack/frame_05.png",
+        "frames/heavy_attack/frame_06.png",
+        "frames/heavy_attack/frame_07.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/heavy_attack_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "generated 8-pose heavy rose-magic attack strip guided by supplied Manar reference"
+    },
+    "hurt": {
+      "frames": [
+        "frames/hurt/frame_00.png",
+        "frames/hurt/frame_01.png",
+        "frames/hurt/frame_02.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/hurt_spritesheet.png",
+        "columns": 3,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(18), np.int32(272), np.int32(54), np.int32(76), 2592), (np.int32(78), np.int32(272), np.int32(55), np.int32(76), 2612), (np.int32(137), np.int32(272), np.int32(47), np.int32(75), 2334)]"
+    },
+    "knockback": {
+      "frames": [
+        "frames/knockback/frame_00.png",
+        "frames/knockback/frame_01.png",
+        "frames/knockback/frame_02.png",
+        "frames/knockback/frame_03.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/knockback_spritesheet.png",
+        "columns": 4,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(216), np.int32(280), np.int32(47), np.int32(68), 2188), (np.int32(273), np.int32(281), np.int32(46), np.int32(68), 2088), (np.int32(336), np.int32(280), np.int32(48), np.int32(67), 2016), (np.int32(394), np.int32(286), np.int32(45), np.int32(60), 1795)]"
+    },
+    "knockdown": {
+      "frames": [
+        "frames/knockdown/frame_00.png",
+        "frames/knockdown/frame_01.png",
+        "frames/knockdown/frame_02.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/knockdown_spritesheet.png",
+        "columns": 3,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(461), np.int32(302), np.int32(75), np.int32(34), 1449), (np.int32(539), np.int32(307), np.int32(63), np.int32(28), 1223), (np.int32(608), np.int32(304), np.int32(83), np.int32(30), 1441)]"
+    },
+    "get_up": {
+      "frames": [
+        "frames/get_up/frame_00.png",
+        "frames/get_up/frame_01.png",
+        "frames/get_up/frame_02.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/get_up_spritesheet.png",
+        "columns": 3,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(711), np.int32(287), np.int32(49), np.int32(63), 2044), (np.int32(771), np.int32(282), np.int32(46), np.int32(67), 1868), (np.int32(823), np.int32(275), np.int32(44), np.int32(75), 1866)]"
+    },
+    "victory": {
+      "frames": [
+        "frames/victory/frame_00.png",
+        "frames/victory/frame_01.png",
+        "frames/victory/frame_02.png",
+        "frames/victory/frame_03.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/victory_spritesheet.png",
+        "columns": 4,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "individual connected source sprites extracted from labeled reference; boxes: [(np.int32(938), np.int32(279), np.int32(44), np.int32(68), 2035), (np.int32(1001), np.int32(275), np.int32(46), np.int32(73), 2136), (np.int32(1067), np.int32(275), np.int32(49), np.int32(77), 2297), (np.int32(1129), np.int32(275), np.int32(51), np.int32(77), 2402)]"
+    },
+    "crimson_petals": {
+      "frames": [
+        "frames/crimson_petals/frame_00.png",
+        "frames/crimson_petals/frame_01.png",
+        "frames/crimson_petals/frame_02.png",
+        "frames/crimson_petals/frame_03.png",
+        "frames/crimson_petals/frame_04.png",
+        "frames/crimson_petals/frame_05.png",
+        "frames/crimson_petals/frame_06.png",
+        "frames/crimson_petals/frame_07.png"
+      ],
+      "fps": 12,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/crimson_petals_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "8 left-to-right cells cropped from the labeled Crimson Petals strip; source board is a composite sheet"
+    },
+    "roses_embrace": {
+      "frames": [
+        "frames/roses_embrace/frame_00.png",
+        "frames/roses_embrace/frame_01.png",
+        "frames/roses_embrace/frame_02.png",
+        "frames/roses_embrace/frame_03.png",
+        "frames/roses_embrace/frame_04.png",
+        "frames/roses_embrace/frame_05.png",
+        "frames/roses_embrace/frame_06.png",
+        "frames/roses_embrace/frame_07.png"
+      ],
+      "fps": 10,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/roses_embrace_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "8 left-to-right cells cropped from the labeled Rose’s Embrace strip; source board is a composite sheet"
+    },
+    "thorn_prison": {
+      "frames": [
+        "frames/thorn_prison/frame_00.png",
+        "frames/thorn_prison/frame_01.png",
+        "frames/thorn_prison/frame_02.png",
+        "frames/thorn_prison/frame_03.png",
+        "frames/thorn_prison/frame_04.png",
+        "frames/thorn_prison/frame_05.png",
+        "frames/thorn_prison/frame_06.png",
+        "frames/thorn_prison/frame_07.png"
+      ],
+      "fps": 10,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/thorn_prison_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "8 left-to-right cells cropped from the labeled Thorn Prison strip; source board is a composite sheet"
+    },
+    "rose_vine_attack_generated": {
+      "frames": [
+        "frames/rose_vine_attack_generated/frame_00.png",
+        "frames/rose_vine_attack_generated/frame_01.png",
+        "frames/rose_vine_attack_generated/frame_02.png",
+        "frames/rose_vine_attack_generated/frame_03.png",
+        "frames/rose_vine_attack_generated/frame_04.png",
+        "frames/rose_vine_attack_generated/frame_05.png",
+        "frames/rose_vine_attack_generated/frame_06.png",
+        "frames/rose_vine_attack_generated/frame_07.png"
+      ],
+      "fps": 10,
+      "loop": false,
+      "source_order": "left-to-right, eight distinct character poses from a newly generated horizontal Manar attack strip",
+      "sheet": {
+        "path": "sheets/rose_vine_attack_generated_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "Newly generated attack artwork guided by the supplied Manar reference. These are distinct illustrated poses; the exact authored combat timing and hitboxes remain game-side work."
+    },
+    "damage_recovery_generated": {
+      "frames": [
+        "frames/damage_recovery_generated/frame_00.png",
+        "frames/damage_recovery_generated/frame_01.png",
+        "frames/damage_recovery_generated/frame_02.png",
+        "frames/damage_recovery_generated/frame_03.png",
+        "frames/damage_recovery_generated/frame_04.png",
+        "frames/damage_recovery_generated/frame_05.png",
+        "frames/damage_recovery_generated/frame_06.png",
+        "frames/damage_recovery_generated/frame_07.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "source_order": "left-to-right in labeled/source sequence order",
+      "sheet": {
+        "path": "sheets/damage_recovery_generated_spritesheet.png",
+        "columns": 8,
+        "rows": 1,
+        "frame_width": 192,
+        "frame_height": 192
+      },
+      "provenance": "generated 8-pose hurt-to-recovery strip guided by supplied Manar reference; not a substitute for the source-extracted hurt/knockback/knockdown/get-up/victory sets"
+    }
+  },
+  "effects": {
+    "magic_plant": {
+      "frames": [
+        "effects/magic_plant/effect_00.png",
+        "effects/magic_plant/effect_01.png",
+        "effects/magic_plant/effect_02.png",
+        "effects/magic_plant/effect_03.png",
+        "effects/magic_plant/effect_04.png",
+        "effects/magic_plant/effect_05.png",
+        "effects/magic_plant/effect_06.png",
+        "effects/magic_plant/effect_07.png",
+        "effects/magic_plant/effect_08.png",
+        "effects/magic_plant/effect_09.png",
+        "effects/magic_plant/effect_10.png",
+        "effects/magic_plant/effect_11.png",
+        "effects/magic_plant/effect_12.png",
+        "effects/magic_plant/effect_13.png",
+        "effects/magic_plant/effect_14.png",
+        "effects/magic_plant/effect_15.png",
+        "effects/magic_plant/effect_16.png",
+        "effects/magic_plant/effect_17.png",
+        "effects/magic_plant/effect_18.png",
+        "effects/magic_plant/effect_19.png",
+        "effects/magic_plant/effect_20.png",
+        "effects/magic_plant/effect_21.png"
+      ],
+      "fps": 8,
+      "loop": false,
+      "note": "Individual connected effect/plant-art crops; source layout does not establish temporal sequence.",
+      "sheet": {
+        "path": "sheets/magic_plant_effects_spritesheet.png",
+        "columns": 6,
+        "rows": 4,
+        "frame_width": 192,
+        "frame_height": 192
+      }
+    }
+  },
+  "source_notes": [
+    "Idle, walking and running are retained from the original raw-atlas extraction.",
+    "Jump, light attack, and heavy attack have supplemental generated 8-pose strips; light attack uses six distinct frames and heavy attack uses eight.",
+    "Landing, turn, hurt, knockback, knockdown, get-up, and victory are separately extracted from connected sprites in the labeled source board where individual components are separable.",
+    "Crimson Petals, Rose’s Embrace, and Thorn Prison are each split into eight left-to-right source cells. The source is a composite reference board, so some adjacent art may overlap; review crop edges before shipping.",
+    "Rose-vine attack is generated supplemental artwork. Generated and source-extracted provenance is recorded per sequence.",
+    "22 individual plant/magic effect crops remain available; their temporal order is not asserted.",
+    "Combat timing and collision data are starter templates, not validated engine gameplay values."
+  ],
+  "character_atlas": {
+    "path": "atlases/manar_character_atlas_spritesheet.png",
+    "columns": 8,
+    "rows": 14,
+    "frame_width": 192,
+    "frame_height": 192,
+    "frames": 107
+  }
+}

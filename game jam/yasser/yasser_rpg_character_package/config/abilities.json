@@ -1,0 +1,34 @@
+{
+  "characterId": "yasser",
+  "status": "PARTIAL — ability names inferred only from supplied animation/effect labels",
+  "abilities": [
+    {
+      "id": "sonic_break",
+      "name": "Sonic Break",
+      "description": null,
+      "damage": null,
+      "manaCost": null,
+      "cooldownMs": null,
+      "animation": "sonic_break",
+      "effect": "sonic_break",
+      "hitbox": null,
+      "artworkStatus": "top-down animation exists; combat-side animation missing"
+    },
+    {
+      "id": "last_echo",
+      "name": "Last Echo",
+      "description": null,
+      "damage": null,
+      "manaCost": null,
+      "cooldownMs": null,
+      "animation": "last_echo",
+      "effect": "last_echo",
+      "hitbox": null,
+      "artworkStatus": "one directional key pose per direction plus separate effect images; not a multi-frame character animation"
+    }
+  ],
+  "notes": [
+    "The pack's generic 'attack' is not split into light/heavy attacks or combo stages.",
+    "Damage, costs, cooldowns and hitboxes were not present in source files."
+  ]
+}

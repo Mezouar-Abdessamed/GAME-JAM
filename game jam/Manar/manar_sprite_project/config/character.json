@@ -1,0 +1,25 @@
+{
+  "id": "manar_crimson_bloom",
+  "name": "Manar",
+  "title": "Crimson Bloom",
+  "description": "A long-haired, glasses-wearing character in a flowing grey/white dress, associated with crimson rose and plant magic. Description is limited to visible supplied reference artwork.",
+  "artwork": {
+    "sourceAtlas": "source/manar_original_raw_atlas.webp",
+    "characterAtlas": "atlases/manar_character_atlas_spritesheet.png",
+    "portrait": "portraits/manar_portrait.png"
+  },
+  "frameCanvas": {
+    "width": 192,
+    "height": 192
+  },
+  "defaultMovement": {
+    "walkSpeed": 2.2,
+    "runSpeed": 4.4,
+    "coordinateSystem": "screen pixels per second only after host-game scale calibration; starter values are not balanced"
+  },
+  "orientation": {
+    "overworld": "not available: only a single/limited perspective is supplied",
+    "combat": "one source orientation only; left/right independent artwork not supplied"
+  },
+  "productionStatus": "PARTIAL — not production-ready; directional art and several gameplay animations remain missing"
+}

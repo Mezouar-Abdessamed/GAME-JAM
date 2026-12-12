@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Abdesamed Sprite Preview</title>
+<style>
+:root{color-scheme:dark;font:15px system-ui;background:#11151d;color:#e9edf5}body{max-width:1050px;margin:30px auto;padding:0 18px}h1{margin-bottom:4px}.sub{color:#aab5c7;margin-top:0}.panel{background:#1b2330;border:1px solid #344154;border-radius:12px;padding:16px;margin:14px 0}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{display:grid;gap:5px;color:#b9c5d8}select,input,button{background:#101722;color:#f4f6fa;border:1px solid #4a5a70;border-radius:7px;padding:8px}button{cursor:pointer}canvas{display:block;width:min(100%,640px);height:auto;aspect-ratio:1;margin:12px auto;background-color:#293343;background-image:linear-gradient(45deg,#303b4c 25%,transparent 25%),linear-gradient(-45deg,#303b4c 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#303b4c 75%),linear-gradient(-45deg,transparent 75%,#303b4c 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0}.warning{border-left:4px solid #e5aa50;padding:10px 13px;background:#30291e;color:#f4dfbb}.meta{color:#9eacc0;font-size:13px}#status{color:#9fe0b2}
+</style></head><body>
+<h1>Abdesamed / Frostbound</h1><p class="sub">Browser sprite-sheet inspector · native HTML Canvas · no game engine</p>
+<div class="panel"><div class="warning"><b>Scope:</b> This preview plays only animations actually present in the source pack. Side-view combat, jumping, blocking, dodge, etc. are not included as art and are not simulated here.</div>
+<div class="controls" style="margin-top:14px">
+<label>Gameplay mode<select id="mode"><option value="overworld">Top-down overworld</option><option value="combat" disabled>Side-scrolling combat — not supplied</option></select></label>
+<label>Animation<select id="animation"></select></label>
+<label>Direction<select id="direction"></select></label>
+<label>Speed <input id="speed" type="range" min=".25" max="2.5" step=".05" value="1"></label>
+<button id="play">Pause</button><button id="step">Next frame</button>
+</div>
+<canvas id="view" width="640" height="640"></canvas>
+<div class="controls"><label style="flex:1">Frame <input id="frame" type="range" min="0" max="3" value="0"></label><span id="frameLabel" class="meta"></span><span id="status">Loading…</span></div>
+<p id="details" class="meta"></p></div>
+<div class="panel"><b>Source animation inventory</b><p class="meta">The pack contains 8 top-down animation families × 8 directions (376 frames total). Multi-frame synthetic motion is disclosed in the original README.</p><ul id="inventory"></ul></div>
+<script type="module">
+import {loadCharacter} from "../runtime/character-loader.js";
+import {AnimationController} from "../runtime/animation-controller.js";
+const $=id=>document.getElementById(id), canvas=$("view"),ctx=canvas.getContext("2d");
+let player,playing=true,last=0,raf=0;
+try{
+ const {manifest,images}=await loadCharacter("../");
+ player=new AnimationController(manifest,images);
+ for(const a of Object.keys(manifest.animations)){const o=document.createElement("option");o.value=a;o.textContent=a;$("animation").append(o);}
+ for(const d of manifest.directions){const o=document.createElement("option");o.value=d;o.textContent=d;$("direction").append(o);}
+ $("inventory").innerHTML=Object.entries(manifest.animations).map(([a,dirs])=>`<li>${a}: ${Object.values(dirs)[0].frames.length} frames per direction, 8 directions</li>`).join("");
+ $("status").textContent="All manifest frames loaded";
+ $("animation").onchange=()=>{player.setAnimation($("animation").value);sync();};
+ $("direction").onchange=()=>{player.setDirection($("direction").value);sync();};
+ $("speed").oninput=()=>player.rate=Number($("speed").value);
+ $("play").onclick=()=>{playing=!playing;$("play").textContent=playing?"Pause":"Play";};
+ $("step").onclick=()=>{playing=false;player.paused=true;$("play").textContent="Play";player.frame=(player.frame+1)%player.frames().length;sync();draw();};
+ $("frame").oninput=()=>{playing=false;player.paused=true;$("play").textContent="Play";player.frame=Number($("frame").value);sync();draw();};
+ $("mode").onchange=()=>{if($("mode").value==="combat")$("mode").value="overworld";};
+ function sync(){const c=player.config();$("frame").max=player.frames().length-1;$("frame").value=player.frame;$("frameLabel").textContent=`${player.frame+1} / ${player.frames().length}`;$("details").textContent=`${player.animation} · ${player.direction} · ${c.frameDuration} ms/frame · ${c.loop?"looping":"once"}`;}
+ function draw(){ctx.clearRect(0,0,640,640);ctx.fillStyle="#dce7f7";ctx.font="14px system-ui";ctx.fillText(`${player.animation} / ${player.direction}`,16,24);player.draw(ctx,320,570,2.5);}
+ function loop(t){const dt=Math.min(100,t-last);last=t;if(playing){player.paused=false;player.update(dt);}else{player.paused=true;}draw();if(Number($("frame").value)!==player.frame)sync();raf=requestAnimationFrame(loop);}
+ sync();draw();raf=requestAnimationFrame(loop);
+}catch(e){$("status").textContent="Load error: "+e.message;console.error(e);}
+</script></body></html>

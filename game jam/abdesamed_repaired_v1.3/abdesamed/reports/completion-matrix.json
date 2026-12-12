@@ -1,0 +1,3058 @@
+{
+  "characterId": "abdesamed",
+  "version": "1.3.0",
+  "generatedFrom": "source_frames_v1 and matching directional key poses",
+  "status": "expanded_top_down_partial_artwork",
+  "rules": [
+    "Left-facing frames were corrected by horizontal reflection where required.",
+    "No frame is borrowed from a different facing.",
+    "In-betweens are shape-interpolated from same-direction key poses, not hand-drawn.",
+    "Missing top-down actions and side-view combat art are not fabricated."
+  ],
+  "directionCoverage": {
+    "idle": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "walk": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "run": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "attack": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "hurt": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "die": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "skill1_ice_crown": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "skill2_hollow_dream": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ]
+  },
+  "activeFrameCount": 776,
+  "sourceFrameBackup": "source_frames_v1/",
+  "entries": [
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/down/00.png",
+        "frames/idle/down/01.png",
+        "frames/idle/down/02.png",
+        "frames/idle/down/03.png",
+        "frames/idle/down/04.png",
+        "frames/idle/down/05.png",
+        "frames/idle/down/06.png",
+        "frames/idle/down/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/down-left/00.png",
+        "frames/idle/down-left/01.png",
+        "frames/idle/down-left/02.png",
+        "frames/idle/down-left/03.png",
+        "frames/idle/down-left/04.png",
+        "frames/idle/down-left/05.png",
+        "frames/idle/down-left/06.png",
+        "frames/idle/down-left/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/left/00.png",
+        "frames/idle/left/01.png",
+        "frames/idle/left/02.png",
+        "frames/idle/left/03.png",
+        "frames/idle/left/04.png",
+        "frames/idle/left/05.png",
+        "frames/idle/left/06.png",
+        "frames/idle/left/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/up-left/00.png",
+        "frames/idle/up-left/01.png",
+        "frames/idle/up-left/02.png",
+        "frames/idle/up-left/03.png",
+        "frames/idle/up-left/04.png",
+        "frames/idle/up-left/05.png",
+        "frames/idle/up-left/06.png",
+        "frames/idle/up-left/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/up/00.png",
+        "frames/idle/up/01.png",
+        "frames/idle/up/02.png",
+        "frames/idle/up/03.png",
+        "frames/idle/up/04.png",
+        "frames/idle/up/05.png",
+        "frames/idle/up/06.png",
+        "frames/idle/up/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/up-right/00.png",
+        "frames/idle/up-right/01.png",
+        "frames/idle/up-right/02.png",
+        "frames/idle/up-right/03.png",
+        "frames/idle/up-right/04.png",
+        "frames/idle/up-right/05.png",
+        "frames/idle/up-right/06.png",
+        "frames/idle/up-right/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/right/00.png",
+        "frames/idle/right/01.png",
+        "frames/idle/right/02.png",
+        "frames/idle/right/03.png",
+        "frames/idle/right/04.png",
+        "frames/idle/right/05.png",
+        "frames/idle/right/06.png",
+        "frames/idle/right/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/idle/down-right/00.png",
+        "frames/idle/down-right/01.png",
+        "frames/idle/down-right/02.png",
+        "frames/idle/down-right/03.png",
+        "frames/idle/down-right/04.png",
+        "frames/idle/down-right/05.png",
+        "frames/idle/down-right/06.png",
+        "frames/idle/down-right/07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 3,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/down/00.png",
+        "frames/walk/down/01.png",
+        "frames/walk/down/02.png",
+        "frames/walk/down/03.png",
+        "frames/walk/down/04.png",
+        "frames/walk/down/05.png",
+        "frames/walk/down/06.png",
+        "frames/walk/down/07.png",
+        "frames/walk/down/08.png",
+        "frames/walk/down/09.png",
+        "frames/walk/down/10.png",
+        "frames/walk/down/11.png",
+        "frames/walk/down/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down-left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/down-left/00.png",
+        "frames/walk/down-left/01.png",
+        "frames/walk/down-left/02.png",
+        "frames/walk/down-left/03.png",
+        "frames/walk/down-left/04.png",
+        "frames/walk/down-left/05.png",
+        "frames/walk/down-left/06.png",
+        "frames/walk/down-left/07.png",
+        "frames/walk/down-left/08.png",
+        "frames/walk/down-left/09.png",
+        "frames/walk/down-left/10.png",
+        "frames/walk/down-left/11.png",
+        "frames/walk/down-left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/left/00.png",
+        "frames/walk/left/01.png",
+        "frames/walk/left/02.png",
+        "frames/walk/left/03.png",
+        "frames/walk/left/04.png",
+        "frames/walk/left/05.png",
+        "frames/walk/left/06.png",
+        "frames/walk/left/07.png",
+        "frames/walk/left/08.png",
+        "frames/walk/left/09.png",
+        "frames/walk/left/10.png",
+        "frames/walk/left/11.png",
+        "frames/walk/left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up-left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/up-left/00.png",
+        "frames/walk/up-left/01.png",
+        "frames/walk/up-left/02.png",
+        "frames/walk/up-left/03.png",
+        "frames/walk/up-left/04.png",
+        "frames/walk/up-left/05.png",
+        "frames/walk/up-left/06.png",
+        "frames/walk/up-left/07.png",
+        "frames/walk/up-left/08.png",
+        "frames/walk/up-left/09.png",
+        "frames/walk/up-left/10.png",
+        "frames/walk/up-left/11.png",
+        "frames/walk/up-left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/up/00.png",
+        "frames/walk/up/01.png",
+        "frames/walk/up/02.png",
+        "frames/walk/up/03.png",
+        "frames/walk/up/04.png",
+        "frames/walk/up/05.png",
+        "frames/walk/up/06.png",
+        "frames/walk/up/07.png",
+        "frames/walk/up/08.png",
+        "frames/walk/up/09.png",
+        "frames/walk/up/10.png",
+        "frames/walk/up/11.png",
+        "frames/walk/up/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up-right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/up-right/00.png",
+        "frames/walk/up-right/01.png",
+        "frames/walk/up-right/02.png",
+        "frames/walk/up-right/03.png",
+        "frames/walk/up-right/04.png",
+        "frames/walk/up-right/05.png",
+        "frames/walk/up-right/06.png",
+        "frames/walk/up-right/07.png",
+        "frames/walk/up-right/08.png",
+        "frames/walk/up-right/09.png",
+        "frames/walk/up-right/10.png",
+        "frames/walk/up-right/11.png",
+        "frames/walk/up-right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/right/00.png",
+        "frames/walk/right/01.png",
+        "frames/walk/right/02.png",
+        "frames/walk/right/03.png",
+        "frames/walk/right/04.png",
+        "frames/walk/right/05.png",
+        "frames/walk/right/06.png",
+        "frames/walk/right/07.png",
+        "frames/walk/right/08.png",
+        "frames/walk/right/09.png",
+        "frames/walk/right/10.png",
+        "frames/walk/right/11.png",
+        "frames/walk/right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down-right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/walk/down-right/00.png",
+        "frames/walk/down-right/01.png",
+        "frames/walk/down-right/02.png",
+        "frames/walk/down-right/03.png",
+        "frames/walk/down-right/04.png",
+        "frames/walk/down-right/05.png",
+        "frames/walk/down-right/06.png",
+        "frames/walk/down-right/07.png",
+        "frames/walk/down-right/08.png",
+        "frames/walk/down-right/09.png",
+        "frames/walk/down-right/10.png",
+        "frames/walk/down-right/11.png",
+        "frames/walk/down-right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "loop": true,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/down/stride_00.png",
+        "frames/run/down/stride_01.png",
+        "frames/run/down/stride_02.png",
+        "frames/run/down/stride_03.png",
+        "frames/run/down/stride_04.png",
+        "frames/run/down/stride_05.png",
+        "frames/run/down/stride_06.png",
+        "frames/run/down/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down-left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/down-left/stride_00.png",
+        "frames/run/down-left/stride_01.png",
+        "frames/run/down-left/stride_02.png",
+        "frames/run/down-left/stride_03.png",
+        "frames/run/down-left/stride_04.png",
+        "frames/run/down-left/stride_05.png",
+        "frames/run/down-left/stride_06.png",
+        "frames/run/down-left/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/left/stride_00.png",
+        "frames/run/left/stride_01.png",
+        "frames/run/left/stride_02.png",
+        "frames/run/left/stride_03.png",
+        "frames/run/left/stride_04.png",
+        "frames/run/left/stride_05.png",
+        "frames/run/left/stride_06.png",
+        "frames/run/left/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up-left",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/up-left/stride_00.png",
+        "frames/run/up-left/stride_01.png",
+        "frames/run/up-left/stride_02.png",
+        "frames/run/up-left/stride_03.png",
+        "frames/run/up-left/stride_04.png",
+        "frames/run/up-left/stride_05.png",
+        "frames/run/up-left/stride_06.png",
+        "frames/run/up-left/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/up/stride_00.png",
+        "frames/run/up/stride_01.png",
+        "frames/run/up/stride_02.png",
+        "frames/run/up/stride_03.png",
+        "frames/run/up/stride_04.png",
+        "frames/run/up/stride_05.png",
+        "frames/run/up/stride_06.png",
+        "frames/run/up/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up-right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/up-right/stride_00.png",
+        "frames/run/up-right/stride_01.png",
+        "frames/run/up-right/stride_02.png",
+        "frames/run/up-right/stride_03.png",
+        "frames/run/up-right/stride_04.png",
+        "frames/run/up-right/stride_05.png",
+        "frames/run/up-right/stride_06.png",
+        "frames/run/up-right/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/right/stride_00.png",
+        "frames/run/right/stride_01.png",
+        "frames/run/right/stride_02.png",
+        "frames/run/right/stride_03.png",
+        "frames/run/right/stride_04.png",
+        "frames/run/right/stride_05.png",
+        "frames/run/right/stride_06.png",
+        "frames/run/right/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down-right",
+      "frameCount": 8,
+      "framePaths": [
+        "frames/run/down-right/stride_00.png",
+        "frames/run/down-right/stride_01.png",
+        "frames/run/down-right/stride_02.png",
+        "frames/run/down-right/stride_03.png",
+        "frames/run/down-right/stride_04.png",
+        "frames/run/down-right/stride_05.png",
+        "frames/run/down-right/stride_06.png",
+        "frames/run/down-right/stride_07.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "procedural_stride_loop",
+      "sourceType": "directional_run_pose",
+      "frameDurationMs": [
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68
+      ],
+      "loop": true,
+      "notes": "Eight stride frames derived from a clean directional run pose."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "down",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/down/00.png",
+        "frames/attack/down/01.png",
+        "frames/attack/down/02.png",
+        "frames/attack/down/03.png",
+        "frames/attack/down/04.png",
+        "frames/attack/down/05.png",
+        "frames/attack/down/06.png",
+        "frames/attack/down/07.png",
+        "frames/attack/down/08.png",
+        "frames/attack/down/09.png",
+        "frames/attack/down/10.png",
+        "frames/attack/down/11.png",
+        "frames/attack/down/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "down-left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/down-left/00.png",
+        "frames/attack/down-left/01.png",
+        "frames/attack/down-left/02.png",
+        "frames/attack/down-left/03.png",
+        "frames/attack/down-left/04.png",
+        "frames/attack/down-left/05.png",
+        "frames/attack/down-left/06.png",
+        "frames/attack/down-left/07.png",
+        "frames/attack/down-left/08.png",
+        "frames/attack/down-left/09.png",
+        "frames/attack/down-left/10.png",
+        "frames/attack/down-left/11.png",
+        "frames/attack/down-left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/left/00.png",
+        "frames/attack/left/01.png",
+        "frames/attack/left/02.png",
+        "frames/attack/left/03.png",
+        "frames/attack/left/04.png",
+        "frames/attack/left/05.png",
+        "frames/attack/left/06.png",
+        "frames/attack/left/07.png",
+        "frames/attack/left/08.png",
+        "frames/attack/left/09.png",
+        "frames/attack/left/10.png",
+        "frames/attack/left/11.png",
+        "frames/attack/left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "up-left",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/up-left/00.png",
+        "frames/attack/up-left/01.png",
+        "frames/attack/up-left/02.png",
+        "frames/attack/up-left/03.png",
+        "frames/attack/up-left/04.png",
+        "frames/attack/up-left/05.png",
+        "frames/attack/up-left/06.png",
+        "frames/attack/up-left/07.png",
+        "frames/attack/up-left/08.png",
+        "frames/attack/up-left/09.png",
+        "frames/attack/up-left/10.png",
+        "frames/attack/up-left/11.png",
+        "frames/attack/up-left/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "up",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/up/00.png",
+        "frames/attack/up/01.png",
+        "frames/attack/up/02.png",
+        "frames/attack/up/03.png",
+        "frames/attack/up/04.png",
+        "frames/attack/up/05.png",
+        "frames/attack/up/06.png",
+        "frames/attack/up/07.png",
+        "frames/attack/up/08.png",
+        "frames/attack/up/09.png",
+        "frames/attack/up/10.png",
+        "frames/attack/up/11.png",
+        "frames/attack/up/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "up-right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/up-right/00.png",
+        "frames/attack/up-right/01.png",
+        "frames/attack/up-right/02.png",
+        "frames/attack/up-right/03.png",
+        "frames/attack/up-right/04.png",
+        "frames/attack/up-right/05.png",
+        "frames/attack/up-right/06.png",
+        "frames/attack/up-right/07.png",
+        "frames/attack/up-right/08.png",
+        "frames/attack/up-right/09.png",
+        "frames/attack/up-right/10.png",
+        "frames/attack/up-right/11.png",
+        "frames/attack/up-right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/right/00.png",
+        "frames/attack/right/01.png",
+        "frames/attack/right/02.png",
+        "frames/attack/right/03.png",
+        "frames/attack/right/04.png",
+        "frames/attack/right/05.png",
+        "frames/attack/right/06.png",
+        "frames/attack/right/07.png",
+        "frames/attack/right/08.png",
+        "frames/attack/right/09.png",
+        "frames/attack/right/10.png",
+        "frames/attack/right/11.png",
+        "frames/attack/right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "attack",
+      "direction": "down-right",
+      "frameCount": 13,
+      "framePaths": [
+        "frames/attack/down-right/00.png",
+        "frames/attack/down-right/01.png",
+        "frames/attack/down-right/02.png",
+        "frames/attack/down-right/03.png",
+        "frames/attack/down-right/04.png",
+        "frames/attack/down-right/05.png",
+        "frames/attack/down-right/06.png",
+        "frames/attack/down-right/07.png",
+        "frames/attack/down-right/08.png",
+        "frames/attack/down-right/09.png",
+        "frames/attack/down-right/10.png",
+        "frames/attack/down-right/11.png",
+        "frames/attack/down-right/12.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 6,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        145,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/down/00.png",
+        "frames/hurt/down/01.png",
+        "frames/hurt/down/02.png",
+        "frames/hurt/down/03.png",
+        "frames/hurt/down/04.png",
+        "frames/hurt/down/05.png",
+        "frames/hurt/down/06.png",
+        "frames/hurt/down/07.png",
+        "frames/hurt/down/08.png",
+        "frames/hurt/down/09.png",
+        "frames/hurt/down/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down-left",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/down-left/00.png",
+        "frames/hurt/down-left/01.png",
+        "frames/hurt/down-left/02.png",
+        "frames/hurt/down-left/03.png",
+        "frames/hurt/down-left/04.png",
+        "frames/hurt/down-left/05.png",
+        "frames/hurt/down-left/06.png",
+        "frames/hurt/down-left/07.png",
+        "frames/hurt/down-left/08.png",
+        "frames/hurt/down-left/09.png",
+        "frames/hurt/down-left/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "left",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/left/00.png",
+        "frames/hurt/left/01.png",
+        "frames/hurt/left/02.png",
+        "frames/hurt/left/03.png",
+        "frames/hurt/left/04.png",
+        "frames/hurt/left/05.png",
+        "frames/hurt/left/06.png",
+        "frames/hurt/left/07.png",
+        "frames/hurt/left/08.png",
+        "frames/hurt/left/09.png",
+        "frames/hurt/left/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up-left",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/up-left/00.png",
+        "frames/hurt/up-left/01.png",
+        "frames/hurt/up-left/02.png",
+        "frames/hurt/up-left/03.png",
+        "frames/hurt/up-left/04.png",
+        "frames/hurt/up-left/05.png",
+        "frames/hurt/up-left/06.png",
+        "frames/hurt/up-left/07.png",
+        "frames/hurt/up-left/08.png",
+        "frames/hurt/up-left/09.png",
+        "frames/hurt/up-left/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/up/00.png",
+        "frames/hurt/up/01.png",
+        "frames/hurt/up/02.png",
+        "frames/hurt/up/03.png",
+        "frames/hurt/up/04.png",
+        "frames/hurt/up/05.png",
+        "frames/hurt/up/06.png",
+        "frames/hurt/up/07.png",
+        "frames/hurt/up/08.png",
+        "frames/hurt/up/09.png",
+        "frames/hurt/up/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up-right",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/up-right/00.png",
+        "frames/hurt/up-right/01.png",
+        "frames/hurt/up-right/02.png",
+        "frames/hurt/up-right/03.png",
+        "frames/hurt/up-right/04.png",
+        "frames/hurt/up-right/05.png",
+        "frames/hurt/up-right/06.png",
+        "frames/hurt/up-right/07.png",
+        "frames/hurt/up-right/08.png",
+        "frames/hurt/up-right/09.png",
+        "frames/hurt/up-right/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "right",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/right/00.png",
+        "frames/hurt/right/01.png",
+        "frames/hurt/right/02.png",
+        "frames/hurt/right/03.png",
+        "frames/hurt/right/04.png",
+        "frames/hurt/right/05.png",
+        "frames/hurt/right/06.png",
+        "frames/hurt/right/07.png",
+        "frames/hurt/right/08.png",
+        "frames/hurt/right/09.png",
+        "frames/hurt/right/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down-right",
+      "frameCount": 11,
+      "framePaths": [
+        "frames/hurt/down-right/00.png",
+        "frames/hurt/down-right/01.png",
+        "frames/hurt/down-right/02.png",
+        "frames/hurt/down-right/03.png",
+        "frames/hurt/down-right/04.png",
+        "frames/hurt/down-right/05.png",
+        "frames/hurt/down-right/06.png",
+        "frames/hurt/down-right/07.png",
+        "frames/hurt/down-right/08.png",
+        "frames/hurt/down-right/09.png",
+        "frames/hurt/down-right/10.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 5,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        135,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "down",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/down/00.png",
+        "frames/die/down/01.png",
+        "frames/die/down/02.png",
+        "frames/die/down/03.png",
+        "frames/die/down/04.png",
+        "frames/die/down/05.png",
+        "frames/die/down/06.png",
+        "frames/die/down/07.png",
+        "frames/die/down/08.png",
+        "frames/die/down/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "down-left",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/down-left/00.png",
+        "frames/die/down-left/01.png",
+        "frames/die/down-left/02.png",
+        "frames/die/down-left/03.png",
+        "frames/die/down-left/04.png",
+        "frames/die/down-left/05.png",
+        "frames/die/down-left/06.png",
+        "frames/die/down-left/07.png",
+        "frames/die/down-left/08.png",
+        "frames/die/down-left/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "left",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/left/00.png",
+        "frames/die/left/01.png",
+        "frames/die/left/02.png",
+        "frames/die/left/03.png",
+        "frames/die/left/04.png",
+        "frames/die/left/05.png",
+        "frames/die/left/06.png",
+        "frames/die/left/07.png",
+        "frames/die/left/08.png",
+        "frames/die/left/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "up-left",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/up-left/00.png",
+        "frames/die/up-left/01.png",
+        "frames/die/up-left/02.png",
+        "frames/die/up-left/03.png",
+        "frames/die/up-left/04.png",
+        "frames/die/up-left/05.png",
+        "frames/die/up-left/06.png",
+        "frames/die/up-left/07.png",
+        "frames/die/up-left/08.png",
+        "frames/die/up-left/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "up",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/up/00.png",
+        "frames/die/up/01.png",
+        "frames/die/up/02.png",
+        "frames/die/up/03.png",
+        "frames/die/up/04.png",
+        "frames/die/up/05.png",
+        "frames/die/up/06.png",
+        "frames/die/up/07.png",
+        "frames/die/up/08.png",
+        "frames/die/up/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "up-right",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/up-right/00.png",
+        "frames/die/up-right/01.png",
+        "frames/die/up-right/02.png",
+        "frames/die/up-right/03.png",
+        "frames/die/up-right/04.png",
+        "frames/die/up-right/05.png",
+        "frames/die/up-right/06.png",
+        "frames/die/up-right/07.png",
+        "frames/die/up-right/08.png",
+        "frames/die/up-right/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "right",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/right/00.png",
+        "frames/die/right/01.png",
+        "frames/die/right/02.png",
+        "frames/die/right/03.png",
+        "frames/die/right/04.png",
+        "frames/die/right/05.png",
+        "frames/die/right/06.png",
+        "frames/die/right/07.png",
+        "frames/die/right/08.png",
+        "frames/die/right/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "die",
+      "direction": "down-right",
+      "frameCount": 10,
+      "framePaths": [
+        "frames/die/down-right/00.png",
+        "frames/die/down-right/01.png",
+        "frames/die/down-right/02.png",
+        "frames/die/down-right/03.png",
+        "frames/die/down-right/04.png",
+        "frames/die/down-right/05.png",
+        "frames/die/down-right/06.png",
+        "frames/die/down-right/07.png",
+        "frames/die/down-right/08.png",
+        "frames/die/down-right/09.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 0,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        90,
+        190,
+        240
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "down",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/down/00.png",
+        "frames/skill1_ice_crown/down/01.png",
+        "frames/skill1_ice_crown/down/02.png",
+        "frames/skill1_ice_crown/down/03.png",
+        "frames/skill1_ice_crown/down/04.png",
+        "frames/skill1_ice_crown/down/05.png",
+        "frames/skill1_ice_crown/down/06.png",
+        "frames/skill1_ice_crown/down/07.png",
+        "frames/skill1_ice_crown/down/08.png",
+        "frames/skill1_ice_crown/down/09.png",
+        "frames/skill1_ice_crown/down/10.png",
+        "frames/skill1_ice_crown/down/11.png",
+        "frames/skill1_ice_crown/down/12.png",
+        "frames/skill1_ice_crown/down/13.png",
+        "frames/skill1_ice_crown/down/14.png",
+        "frames/skill1_ice_crown/down/15.png",
+        "frames/skill1_ice_crown/down/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "down-left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/down-left/00.png",
+        "frames/skill1_ice_crown/down-left/01.png",
+        "frames/skill1_ice_crown/down-left/02.png",
+        "frames/skill1_ice_crown/down-left/03.png",
+        "frames/skill1_ice_crown/down-left/04.png",
+        "frames/skill1_ice_crown/down-left/05.png",
+        "frames/skill1_ice_crown/down-left/06.png",
+        "frames/skill1_ice_crown/down-left/07.png",
+        "frames/skill1_ice_crown/down-left/08.png",
+        "frames/skill1_ice_crown/down-left/09.png",
+        "frames/skill1_ice_crown/down-left/10.png",
+        "frames/skill1_ice_crown/down-left/11.png",
+        "frames/skill1_ice_crown/down-left/12.png",
+        "frames/skill1_ice_crown/down-left/13.png",
+        "frames/skill1_ice_crown/down-left/14.png",
+        "frames/skill1_ice_crown/down-left/15.png",
+        "frames/skill1_ice_crown/down-left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/left/00.png",
+        "frames/skill1_ice_crown/left/01.png",
+        "frames/skill1_ice_crown/left/02.png",
+        "frames/skill1_ice_crown/left/03.png",
+        "frames/skill1_ice_crown/left/04.png",
+        "frames/skill1_ice_crown/left/05.png",
+        "frames/skill1_ice_crown/left/06.png",
+        "frames/skill1_ice_crown/left/07.png",
+        "frames/skill1_ice_crown/left/08.png",
+        "frames/skill1_ice_crown/left/09.png",
+        "frames/skill1_ice_crown/left/10.png",
+        "frames/skill1_ice_crown/left/11.png",
+        "frames/skill1_ice_crown/left/12.png",
+        "frames/skill1_ice_crown/left/13.png",
+        "frames/skill1_ice_crown/left/14.png",
+        "frames/skill1_ice_crown/left/15.png",
+        "frames/skill1_ice_crown/left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "up-left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/up-left/00.png",
+        "frames/skill1_ice_crown/up-left/01.png",
+        "frames/skill1_ice_crown/up-left/02.png",
+        "frames/skill1_ice_crown/up-left/03.png",
+        "frames/skill1_ice_crown/up-left/04.png",
+        "frames/skill1_ice_crown/up-left/05.png",
+        "frames/skill1_ice_crown/up-left/06.png",
+        "frames/skill1_ice_crown/up-left/07.png",
+        "frames/skill1_ice_crown/up-left/08.png",
+        "frames/skill1_ice_crown/up-left/09.png",
+        "frames/skill1_ice_crown/up-left/10.png",
+        "frames/skill1_ice_crown/up-left/11.png",
+        "frames/skill1_ice_crown/up-left/12.png",
+        "frames/skill1_ice_crown/up-left/13.png",
+        "frames/skill1_ice_crown/up-left/14.png",
+        "frames/skill1_ice_crown/up-left/15.png",
+        "frames/skill1_ice_crown/up-left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "up",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/up/00.png",
+        "frames/skill1_ice_crown/up/01.png",
+        "frames/skill1_ice_crown/up/02.png",
+        "frames/skill1_ice_crown/up/03.png",
+        "frames/skill1_ice_crown/up/04.png",
+        "frames/skill1_ice_crown/up/05.png",
+        "frames/skill1_ice_crown/up/06.png",
+        "frames/skill1_ice_crown/up/07.png",
+        "frames/skill1_ice_crown/up/08.png",
+        "frames/skill1_ice_crown/up/09.png",
+        "frames/skill1_ice_crown/up/10.png",
+        "frames/skill1_ice_crown/up/11.png",
+        "frames/skill1_ice_crown/up/12.png",
+        "frames/skill1_ice_crown/up/13.png",
+        "frames/skill1_ice_crown/up/14.png",
+        "frames/skill1_ice_crown/up/15.png",
+        "frames/skill1_ice_crown/up/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "up-right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/up-right/00.png",
+        "frames/skill1_ice_crown/up-right/01.png",
+        "frames/skill1_ice_crown/up-right/02.png",
+        "frames/skill1_ice_crown/up-right/03.png",
+        "frames/skill1_ice_crown/up-right/04.png",
+        "frames/skill1_ice_crown/up-right/05.png",
+        "frames/skill1_ice_crown/up-right/06.png",
+        "frames/skill1_ice_crown/up-right/07.png",
+        "frames/skill1_ice_crown/up-right/08.png",
+        "frames/skill1_ice_crown/up-right/09.png",
+        "frames/skill1_ice_crown/up-right/10.png",
+        "frames/skill1_ice_crown/up-right/11.png",
+        "frames/skill1_ice_crown/up-right/12.png",
+        "frames/skill1_ice_crown/up-right/13.png",
+        "frames/skill1_ice_crown/up-right/14.png",
+        "frames/skill1_ice_crown/up-right/15.png",
+        "frames/skill1_ice_crown/up-right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/right/00.png",
+        "frames/skill1_ice_crown/right/01.png",
+        "frames/skill1_ice_crown/right/02.png",
+        "frames/skill1_ice_crown/right/03.png",
+        "frames/skill1_ice_crown/right/04.png",
+        "frames/skill1_ice_crown/right/05.png",
+        "frames/skill1_ice_crown/right/06.png",
+        "frames/skill1_ice_crown/right/07.png",
+        "frames/skill1_ice_crown/right/08.png",
+        "frames/skill1_ice_crown/right/09.png",
+        "frames/skill1_ice_crown/right/10.png",
+        "frames/skill1_ice_crown/right/11.png",
+        "frames/skill1_ice_crown/right/12.png",
+        "frames/skill1_ice_crown/right/13.png",
+        "frames/skill1_ice_crown/right/14.png",
+        "frames/skill1_ice_crown/right/15.png",
+        "frames/skill1_ice_crown/right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill1_ice_crown",
+      "direction": "down-right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill1_ice_crown/down-right/00.png",
+        "frames/skill1_ice_crown/down-right/01.png",
+        "frames/skill1_ice_crown/down-right/02.png",
+        "frames/skill1_ice_crown/down-right/03.png",
+        "frames/skill1_ice_crown/down-right/04.png",
+        "frames/skill1_ice_crown/down-right/05.png",
+        "frames/skill1_ice_crown/down-right/06.png",
+        "frames/skill1_ice_crown/down-right/07.png",
+        "frames/skill1_ice_crown/down-right/08.png",
+        "frames/skill1_ice_crown/down-right/09.png",
+        "frames/skill1_ice_crown/down-right/10.png",
+        "frames/skill1_ice_crown/down-right/11.png",
+        "frames/skill1_ice_crown/down-right/12.png",
+        "frames/skill1_ice_crown/down-right/13.png",
+        "frames/skill1_ice_crown/down-right/14.png",
+        "frames/skill1_ice_crown/down-right/15.png",
+        "frames/skill1_ice_crown/down-right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "down",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/down/00.png",
+        "frames/skill2_hollow_dream/down/01.png",
+        "frames/skill2_hollow_dream/down/02.png",
+        "frames/skill2_hollow_dream/down/03.png",
+        "frames/skill2_hollow_dream/down/04.png",
+        "frames/skill2_hollow_dream/down/05.png",
+        "frames/skill2_hollow_dream/down/06.png",
+        "frames/skill2_hollow_dream/down/07.png",
+        "frames/skill2_hollow_dream/down/08.png",
+        "frames/skill2_hollow_dream/down/09.png",
+        "frames/skill2_hollow_dream/down/10.png",
+        "frames/skill2_hollow_dream/down/11.png",
+        "frames/skill2_hollow_dream/down/12.png",
+        "frames/skill2_hollow_dream/down/13.png",
+        "frames/skill2_hollow_dream/down/14.png",
+        "frames/skill2_hollow_dream/down/15.png",
+        "frames/skill2_hollow_dream/down/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "down-left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/down-left/00.png",
+        "frames/skill2_hollow_dream/down-left/01.png",
+        "frames/skill2_hollow_dream/down-left/02.png",
+        "frames/skill2_hollow_dream/down-left/03.png",
+        "frames/skill2_hollow_dream/down-left/04.png",
+        "frames/skill2_hollow_dream/down-left/05.png",
+        "frames/skill2_hollow_dream/down-left/06.png",
+        "frames/skill2_hollow_dream/down-left/07.png",
+        "frames/skill2_hollow_dream/down-left/08.png",
+        "frames/skill2_hollow_dream/down-left/09.png",
+        "frames/skill2_hollow_dream/down-left/10.png",
+        "frames/skill2_hollow_dream/down-left/11.png",
+        "frames/skill2_hollow_dream/down-left/12.png",
+        "frames/skill2_hollow_dream/down-left/13.png",
+        "frames/skill2_hollow_dream/down-left/14.png",
+        "frames/skill2_hollow_dream/down-left/15.png",
+        "frames/skill2_hollow_dream/down-left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/left/00.png",
+        "frames/skill2_hollow_dream/left/01.png",
+        "frames/skill2_hollow_dream/left/02.png",
+        "frames/skill2_hollow_dream/left/03.png",
+        "frames/skill2_hollow_dream/left/04.png",
+        "frames/skill2_hollow_dream/left/05.png",
+        "frames/skill2_hollow_dream/left/06.png",
+        "frames/skill2_hollow_dream/left/07.png",
+        "frames/skill2_hollow_dream/left/08.png",
+        "frames/skill2_hollow_dream/left/09.png",
+        "frames/skill2_hollow_dream/left/10.png",
+        "frames/skill2_hollow_dream/left/11.png",
+        "frames/skill2_hollow_dream/left/12.png",
+        "frames/skill2_hollow_dream/left/13.png",
+        "frames/skill2_hollow_dream/left/14.png",
+        "frames/skill2_hollow_dream/left/15.png",
+        "frames/skill2_hollow_dream/left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "up-left",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/up-left/00.png",
+        "frames/skill2_hollow_dream/up-left/01.png",
+        "frames/skill2_hollow_dream/up-left/02.png",
+        "frames/skill2_hollow_dream/up-left/03.png",
+        "frames/skill2_hollow_dream/up-left/04.png",
+        "frames/skill2_hollow_dream/up-left/05.png",
+        "frames/skill2_hollow_dream/up-left/06.png",
+        "frames/skill2_hollow_dream/up-left/07.png",
+        "frames/skill2_hollow_dream/up-left/08.png",
+        "frames/skill2_hollow_dream/up-left/09.png",
+        "frames/skill2_hollow_dream/up-left/10.png",
+        "frames/skill2_hollow_dream/up-left/11.png",
+        "frames/skill2_hollow_dream/up-left/12.png",
+        "frames/skill2_hollow_dream/up-left/13.png",
+        "frames/skill2_hollow_dream/up-left/14.png",
+        "frames/skill2_hollow_dream/up-left/15.png",
+        "frames/skill2_hollow_dream/up-left/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "up",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/up/00.png",
+        "frames/skill2_hollow_dream/up/01.png",
+        "frames/skill2_hollow_dream/up/02.png",
+        "frames/skill2_hollow_dream/up/03.png",
+        "frames/skill2_hollow_dream/up/04.png",
+        "frames/skill2_hollow_dream/up/05.png",
+        "frames/skill2_hollow_dream/up/06.png",
+        "frames/skill2_hollow_dream/up/07.png",
+        "frames/skill2_hollow_dream/up/08.png",
+        "frames/skill2_hollow_dream/up/09.png",
+        "frames/skill2_hollow_dream/up/10.png",
+        "frames/skill2_hollow_dream/up/11.png",
+        "frames/skill2_hollow_dream/up/12.png",
+        "frames/skill2_hollow_dream/up/13.png",
+        "frames/skill2_hollow_dream/up/14.png",
+        "frames/skill2_hollow_dream/up/15.png",
+        "frames/skill2_hollow_dream/up/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "up-right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/up-right/00.png",
+        "frames/skill2_hollow_dream/up-right/01.png",
+        "frames/skill2_hollow_dream/up-right/02.png",
+        "frames/skill2_hollow_dream/up-right/03.png",
+        "frames/skill2_hollow_dream/up-right/04.png",
+        "frames/skill2_hollow_dream/up-right/05.png",
+        "frames/skill2_hollow_dream/up-right/06.png",
+        "frames/skill2_hollow_dream/up-right/07.png",
+        "frames/skill2_hollow_dream/up-right/08.png",
+        "frames/skill2_hollow_dream/up-right/09.png",
+        "frames/skill2_hollow_dream/up-right/10.png",
+        "frames/skill2_hollow_dream/up-right/11.png",
+        "frames/skill2_hollow_dream/up-right/12.png",
+        "frames/skill2_hollow_dream/up-right/13.png",
+        "frames/skill2_hollow_dream/up-right/14.png",
+        "frames/skill2_hollow_dream/up-right/15.png",
+        "frames/skill2_hollow_dream/up-right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/right/00.png",
+        "frames/skill2_hollow_dream/right/01.png",
+        "frames/skill2_hollow_dream/right/02.png",
+        "frames/skill2_hollow_dream/right/03.png",
+        "frames/skill2_hollow_dream/right/04.png",
+        "frames/skill2_hollow_dream/right/05.png",
+        "frames/skill2_hollow_dream/right/06.png",
+        "frames/skill2_hollow_dream/right/07.png",
+        "frames/skill2_hollow_dream/right/08.png",
+        "frames/skill2_hollow_dream/right/09.png",
+        "frames/skill2_hollow_dream/right/10.png",
+        "frames/skill2_hollow_dream/right/11.png",
+        "frames/skill2_hollow_dream/right/12.png",
+        "frames/skill2_hollow_dream/right/13.png",
+        "frames/skill2_hollow_dream/right/14.png",
+        "frames/skill2_hollow_dream/right/15.png",
+        "frames/skill2_hollow_dream/right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    },
+    {
+      "mode": "overworld",
+      "action": "skill2_hollow_dream",
+      "direction": "down-right",
+      "frameCount": 17,
+      "framePaths": [
+        "frames/skill2_hollow_dream/down-right/00.png",
+        "frames/skill2_hollow_dream/down-right/01.png",
+        "frames/skill2_hollow_dream/down-right/02.png",
+        "frames/skill2_hollow_dream/down-right/03.png",
+        "frames/skill2_hollow_dream/down-right/04.png",
+        "frames/skill2_hollow_dream/down-right/05.png",
+        "frames/skill2_hollow_dream/down-right/06.png",
+        "frames/skill2_hollow_dream/down-right/07.png",
+        "frames/skill2_hollow_dream/down-right/08.png",
+        "frames/skill2_hollow_dream/down-right/09.png",
+        "frames/skill2_hollow_dream/down-right/10.png",
+        "frames/skill2_hollow_dream/down-right/11.png",
+        "frames/skill2_hollow_dream/down-right/12.png",
+        "frames/skill2_hollow_dream/down-right/13.png",
+        "frames/skill2_hollow_dream/down-right/14.png",
+        "frames/skill2_hollow_dream/down-right/15.png",
+        "frames/skill2_hollow_dream/down-right/16.png"
+      ],
+      "dimensions": [
+        [
+          160,
+          160
+        ]
+      ],
+      "transparentAlpha": true,
+      "exactDuplicateFrames": 1,
+      "status": "expanded_key_pose_interpolation",
+      "sourceType": "same_direction_key_pose_shape_interpolation",
+      "frameDurationMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        185,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "notes": "All in-betweens use the matching direction key poses. This is computed interpolation, not hand-drawn source art."
+    }
+  ]
+}

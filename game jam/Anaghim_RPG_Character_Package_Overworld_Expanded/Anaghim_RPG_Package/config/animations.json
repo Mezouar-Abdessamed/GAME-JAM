@@ -1,0 +1,1642 @@
+{
+  "idle": {
+    "up": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/up/frame_00.png",
+        "frames/overworld/idle/up/frame_01.png",
+        "frames/overworld/idle/up/frame_02.png",
+        "frames/overworld/idle/up/frame_03.png",
+        "frames/overworld/idle/up/frame_04.png",
+        "frames/overworld/idle/up/frame_05.png",
+        "frames/overworld/idle/up/frame_06.png",
+        "frames/overworld/idle/up/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/up-right/frame_00.png",
+        "frames/overworld/idle/up-right/frame_01.png",
+        "frames/overworld/idle/up-right/frame_02.png",
+        "frames/overworld/idle/up-right/frame_03.png",
+        "frames/overworld/idle/up-right/frame_04.png",
+        "frames/overworld/idle/up-right/frame_05.png",
+        "frames/overworld/idle/up-right/frame_06.png",
+        "frames/overworld/idle/up-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/right/frame_00.png",
+        "frames/overworld/idle/right/frame_01.png",
+        "frames/overworld/idle/right/frame_02.png",
+        "frames/overworld/idle/right/frame_03.png",
+        "frames/overworld/idle/right/frame_04.png",
+        "frames/overworld/idle/right/frame_05.png",
+        "frames/overworld/idle/right/frame_06.png",
+        "frames/overworld/idle/right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/down-right/frame_00.png",
+        "frames/overworld/idle/down-right/frame_01.png",
+        "frames/overworld/idle/down-right/frame_02.png",
+        "frames/overworld/idle/down-right/frame_03.png",
+        "frames/overworld/idle/down-right/frame_04.png",
+        "frames/overworld/idle/down-right/frame_05.png",
+        "frames/overworld/idle/down-right/frame_06.png",
+        "frames/overworld/idle/down-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/down/frame_00.png",
+        "frames/overworld/idle/down/frame_01.png",
+        "frames/overworld/idle/down/frame_02.png",
+        "frames/overworld/idle/down/frame_03.png",
+        "frames/overworld/idle/down/frame_04.png",
+        "frames/overworld/idle/down/frame_05.png",
+        "frames/overworld/idle/down/frame_06.png",
+        "frames/overworld/idle/down/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/down-left/frame_00.png",
+        "frames/overworld/idle/down-left/frame_01.png",
+        "frames/overworld/idle/down-left/frame_02.png",
+        "frames/overworld/idle/down-left/frame_03.png",
+        "frames/overworld/idle/down-left/frame_04.png",
+        "frames/overworld/idle/down-left/frame_05.png",
+        "frames/overworld/idle/down-left/frame_06.png",
+        "frames/overworld/idle/down-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/left/frame_00.png",
+        "frames/overworld/idle/left/frame_01.png",
+        "frames/overworld/idle/left/frame_02.png",
+        "frames/overworld/idle/left/frame_03.png",
+        "frames/overworld/idle/left/frame_04.png",
+        "frames/overworld/idle/left/frame_05.png",
+        "frames/overworld/idle/left/frame_06.png",
+        "frames/overworld/idle/left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/idle/up-left/frame_00.png",
+        "frames/overworld/idle/up-left/frame_01.png",
+        "frames/overworld/idle/up-left/frame_02.png",
+        "frames/overworld/idle/up-left/frame_03.png",
+        "frames/overworld/idle/up-left/frame_04.png",
+        "frames/overworld/idle/up-left/frame_05.png",
+        "frames/overworld/idle/up-left/frame_06.png",
+        "frames/overworld/idle/up-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    }
+  },
+  "walk": {
+    "up": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/up/frame_00.png",
+        "frames/overworld/walk/up/frame_01.png",
+        "frames/overworld/walk/up/frame_02.png",
+        "frames/overworld/walk/up/frame_03.png",
+        "frames/overworld/walk/up/frame_04.png",
+        "frames/overworld/walk/up/frame_05.png",
+        "frames/overworld/walk/up/frame_06.png",
+        "frames/overworld/walk/up/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/up-right/frame_00.png",
+        "frames/overworld/walk/up-right/frame_01.png",
+        "frames/overworld/walk/up-right/frame_02.png",
+        "frames/overworld/walk/up-right/frame_03.png",
+        "frames/overworld/walk/up-right/frame_04.png",
+        "frames/overworld/walk/up-right/frame_05.png",
+        "frames/overworld/walk/up-right/frame_06.png",
+        "frames/overworld/walk/up-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/right/frame_00.png",
+        "frames/overworld/walk/right/frame_01.png",
+        "frames/overworld/walk/right/frame_02.png",
+        "frames/overworld/walk/right/frame_03.png",
+        "frames/overworld/walk/right/frame_04.png",
+        "frames/overworld/walk/right/frame_05.png",
+        "frames/overworld/walk/right/frame_06.png",
+        "frames/overworld/walk/right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 95,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/down-right/frame_00.png",
+        "frames/overworld/walk/down-right/frame_01.png",
+        "frames/overworld/walk/down-right/frame_02.png",
+        "frames/overworld/walk/down-right/frame_03.png",
+        "frames/overworld/walk/down-right/frame_04.png",
+        "frames/overworld/walk/down-right/frame_05.png",
+        "frames/overworld/walk/down-right/frame_06.png",
+        "frames/overworld/walk/down-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/down/frame_00.png",
+        "frames/overworld/walk/down/frame_01.png",
+        "frames/overworld/walk/down/frame_02.png",
+        "frames/overworld/walk/down/frame_03.png",
+        "frames/overworld/walk/down/frame_04.png",
+        "frames/overworld/walk/down/frame_05.png",
+        "frames/overworld/walk/down/frame_06.png",
+        "frames/overworld/walk/down/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "down-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/down-left/frame_00.png",
+        "frames/overworld/walk/down-left/frame_01.png",
+        "frames/overworld/walk/down-left/frame_02.png",
+        "frames/overworld/walk/down-left/frame_03.png",
+        "frames/overworld/walk/down-left/frame_04.png",
+        "frames/overworld/walk/down-left/frame_05.png",
+        "frames/overworld/walk/down-left/frame_06.png",
+        "frames/overworld/walk/down-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/left/frame_00.png",
+        "frames/overworld/walk/left/frame_01.png",
+        "frames/overworld/walk/left/frame_02.png",
+        "frames/overworld/walk/left/frame_03.png",
+        "frames/overworld/walk/left/frame_04.png",
+        "frames/overworld/walk/left/frame_05.png",
+        "frames/overworld/walk/left/frame_06.png",
+        "frames/overworld/walk/left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 95,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "up-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/walk/up-left/frame_00.png",
+        "frames/overworld/walk/up-left/frame_01.png",
+        "frames/overworld/walk/up-left/frame_02.png",
+        "frames/overworld/walk/up-left/frame_03.png",
+        "frames/overworld/walk/up-left/frame_04.png",
+        "frames/overworld/walk/up-left/frame_05.png",
+        "frames/overworld/walk/up-left/frame_06.png",
+        "frames/overworld/walk/up-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 105,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    }
+  },
+  "run": {
+    "up": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/up/frame_00.png",
+        "frames/overworld/run/up/frame_01.png",
+        "frames/overworld/run/up/frame_02.png",
+        "frames/overworld/run/up/frame_03.png",
+        "frames/overworld/run/up/frame_04.png",
+        "frames/overworld/run/up/frame_05.png",
+        "frames/overworld/run/up/frame_06.png",
+        "frames/overworld/run/up/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/up-right/frame_00.png",
+        "frames/overworld/run/up-right/frame_01.png",
+        "frames/overworld/run/up-right/frame_02.png",
+        "frames/overworld/run/up-right/frame_03.png",
+        "frames/overworld/run/up-right/frame_04.png",
+        "frames/overworld/run/up-right/frame_05.png",
+        "frames/overworld/run/up-right/frame_06.png",
+        "frames/overworld/run/up-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/right/frame_00.png",
+        "frames/overworld/run/right/frame_01.png",
+        "frames/overworld/run/right/frame_02.png",
+        "frames/overworld/run/right/frame_03.png",
+        "frames/overworld/run/right/frame_04.png",
+        "frames/overworld/run/right/frame_05.png",
+        "frames/overworld/run/right/frame_06.png",
+        "frames/overworld/run/right/frame_07.png",
+        "frames/overworld/run/right/frame_08.png",
+        "frames/overworld/run/right/frame_09.png",
+        "frames/overworld/run/right/frame_10.png"
+      ],
+      "frameCount": 11,
+      "frameDurationMs": 72,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-side-gait",
+      "status": "available",
+      "notes": "Imported side-view gait artwork."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down-right",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/down-right/frame_00.png",
+        "frames/overworld/run/down-right/frame_01.png",
+        "frames/overworld/run/down-right/frame_02.png",
+        "frames/overworld/run/down-right/frame_03.png",
+        "frames/overworld/run/down-right/frame_04.png",
+        "frames/overworld/run/down-right/frame_05.png",
+        "frames/overworld/run/down-right/frame_06.png",
+        "frames/overworld/run/down-right/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/down/frame_00.png",
+        "frames/overworld/run/down/frame_01.png",
+        "frames/overworld/run/down/frame_02.png",
+        "frames/overworld/run/down/frame_03.png",
+        "frames/overworld/run/down/frame_04.png",
+        "frames/overworld/run/down/frame_05.png",
+        "frames/overworld/run/down/frame_06.png",
+        "frames/overworld/run/down/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "down-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/down-left/frame_00.png",
+        "frames/overworld/run/down-left/frame_01.png",
+        "frames/overworld/run/down-left/frame_02.png",
+        "frames/overworld/run/down-left/frame_03.png",
+        "frames/overworld/run/down-left/frame_04.png",
+        "frames/overworld/run/down-left/frame_05.png",
+        "frames/overworld/run/down-left/frame_06.png",
+        "frames/overworld/run/down-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/left/frame_00.png",
+        "frames/overworld/run/left/frame_01.png",
+        "frames/overworld/run/left/frame_02.png",
+        "frames/overworld/run/left/frame_03.png",
+        "frames/overworld/run/left/frame_04.png",
+        "frames/overworld/run/left/frame_05.png",
+        "frames/overworld/run/left/frame_06.png",
+        "frames/overworld/run/left/frame_07.png",
+        "frames/overworld/run/left/frame_08.png",
+        "frames/overworld/run/left/frame_09.png",
+        "frames/overworld/run/left/frame_10.png"
+      ],
+      "frameCount": 11,
+      "frameDurationMs": 72,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-side-gait",
+      "status": "available",
+      "notes": "Imported side-view gait artwork."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "up-left",
+      "facing": null,
+      "frames": [
+        "frames/overworld/run/up-left/frame_00.png",
+        "frames/overworld/run/up-left/frame_01.png",
+        "frames/overworld/run/up-left/frame_02.png",
+        "frames/overworld/run/up-left/frame_03.png",
+        "frames/overworld/run/up-left/frame_04.png",
+        "frames/overworld/run/up-left/frame_05.png",
+        "frames/overworld/run/up-left/frame_06.png",
+        "frames/overworld/run/up-left/frame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 78,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "imported-directional-reference",
+      "status": "available",
+      "notes": "Imported from the matching direction in the reference overworld sprite set."
+    }
+  },
+  "attack": {
+    "side": {
+      "mode": "combat",
+      "action": "attack",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/attack/side/frame_00.png",
+        "frames/attack/side/frame_01.png",
+        "frames/attack/side/frame_02.png",
+        "frames/attack/side/frame_03.png",
+        "frames/attack/side/frame_04.png",
+        "frames/attack/side/frame_05.png",
+        "frames/attack/side/frame_06.png",
+        "frames/attack/side/frame_07.png",
+        "frames/attack/side/frame_08.png",
+        "frames/attack/side/frame_09.png"
+      ],
+      "frameCount": 10,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    },
+    "left": {
+      "mode": "combat",
+      "action": "attack",
+      "direction": null,
+      "facing": "left",
+      "frames": [
+        "frames/attack/left/frame_00.png",
+        "frames/attack/left/frame_01.png",
+        "frames/attack/left/frame_02.png",
+        "frames/attack/left/frame_03.png",
+        "frames/attack/left/frame_04.png",
+        "frames/attack/left/frame_05.png",
+        "frames/attack/left/frame_06.png",
+        "frames/attack/left/frame_07.png",
+        "frames/attack/left/frame_08.png",
+        "frames/attack/left/frame_09.png"
+      ],
+      "frameCount": 10,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "derived-horizontal-mirror",
+      "status": "derived",
+      "notes": "Left-facing counterpart generated by horizontal mirroring of the right-facing side sequence; not independently illustrated. Check weapon/effect orientation."
+    }
+  },
+  "sonic_break": {
+    "side": {
+      "mode": "combat",
+      "action": "sonic_break",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/sonic_break/side/frame_00.png",
+        "frames/sonic_break/side/frame_01.png",
+        "frames/sonic_break/side/frame_02.png",
+        "frames/sonic_break/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    },
+    "left": {
+      "mode": "combat",
+      "action": "sonic_break",
+      "direction": null,
+      "facing": "left",
+      "frames": [
+        "frames/sonic_break/left/frame_00.png",
+        "frames/sonic_break/left/frame_01.png",
+        "frames/sonic_break/left/frame_02.png",
+        "frames/sonic_break/left/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "derived-horizontal-mirror",
+      "status": "derived",
+      "notes": "Left-facing counterpart generated by horizontal mirroring of the right-facing side sequence; not independently illustrated. Check weapon/effect orientation."
+    }
+  },
+  "last_echo": {
+    "side": {
+      "mode": "combat",
+      "action": "last_echo",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/last_echo/side/frame_00.png",
+        "frames/last_echo/side/frame_01.png",
+        "frames/last_echo/side/frame_02.png",
+        "frames/last_echo/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    },
+    "left": {
+      "mode": "combat",
+      "action": "last_echo",
+      "direction": null,
+      "facing": "left",
+      "frames": [
+        "frames/last_echo/left/frame_00.png",
+        "frames/last_echo/left/frame_01.png",
+        "frames/last_echo/left/frame_02.png",
+        "frames/last_echo/left/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "derived-horizontal-mirror",
+      "status": "derived",
+      "notes": "Left-facing counterpart generated by horizontal mirroring of the right-facing side sequence; not independently illustrated. Check weapon/effect orientation."
+    }
+  },
+  "hurt": {
+    "up": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up",
+      "frames": [
+        "frames/overworld/hurt/up/frame_00.png",
+        "frames/overworld/hurt/up/frame_01.png",
+        "frames/overworld/hurt/up/frame_02.png",
+        "frames/overworld/hurt/up/frame_03.png",
+        "frames/overworld/hurt/up/frame_04.png",
+        "frames/overworld/hurt/up/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up-right",
+      "frames": [
+        "frames/overworld/hurt/up-right/frame_00.png",
+        "frames/overworld/hurt/up-right/frame_01.png",
+        "frames/overworld/hurt/up-right/frame_02.png",
+        "frames/overworld/hurt/up-right/frame_03.png",
+        "frames/overworld/hurt/up-right/frame_04.png",
+        "frames/overworld/hurt/up-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "right",
+      "frames": [
+        "frames/overworld/hurt/right/frame_00.png",
+        "frames/overworld/hurt/right/frame_01.png",
+        "frames/overworld/hurt/right/frame_02.png",
+        "frames/overworld/hurt/right/frame_03.png",
+        "frames/overworld/hurt/right/frame_04.png",
+        "frames/overworld/hurt/right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down-right",
+      "frames": [
+        "frames/overworld/hurt/down-right/frame_00.png",
+        "frames/overworld/hurt/down-right/frame_01.png",
+        "frames/overworld/hurt/down-right/frame_02.png",
+        "frames/overworld/hurt/down-right/frame_03.png",
+        "frames/overworld/hurt/down-right/frame_04.png",
+        "frames/overworld/hurt/down-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down",
+      "frames": [
+        "frames/overworld/hurt/down/frame_00.png",
+        "frames/overworld/hurt/down/frame_01.png",
+        "frames/overworld/hurt/down/frame_02.png",
+        "frames/overworld/hurt/down/frame_03.png",
+        "frames/overworld/hurt/down/frame_04.png",
+        "frames/overworld/hurt/down/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "down-left",
+      "frames": [
+        "frames/overworld/hurt/down-left/frame_00.png",
+        "frames/overworld/hurt/down-left/frame_01.png",
+        "frames/overworld/hurt/down-left/frame_02.png",
+        "frames/overworld/hurt/down-left/frame_03.png",
+        "frames/overworld/hurt/down-left/frame_04.png",
+        "frames/overworld/hurt/down-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "left",
+      "frames": [
+        "frames/overworld/hurt/left/frame_00.png",
+        "frames/overworld/hurt/left/frame_01.png",
+        "frames/overworld/hurt/left/frame_02.png",
+        "frames/overworld/hurt/left/frame_03.png",
+        "frames/overworld/hurt/left/frame_04.png",
+        "frames/overworld/hurt/left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "up-left",
+      "frames": [
+        "frames/overworld/hurt/up-left/frame_00.png",
+        "frames/overworld/hurt/up-left/frame_01.png",
+        "frames/overworld/hurt/up-left/frame_02.png",
+        "frames/overworld/hurt/up-left/frame_03.png",
+        "frames/overworld/hurt/up-left/frame_04.png",
+        "frames/overworld/hurt/up-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    }
+  },
+  "die": {
+    "side": {
+      "mode": "combat",
+      "action": "die",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/die/side/frame_00.png",
+        "frames/die/side/frame_01.png",
+        "frames/die/side/frame_02.png",
+        "frames/die/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 180,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    },
+    "left": {
+      "mode": "combat",
+      "action": "die",
+      "direction": null,
+      "facing": "left",
+      "frames": [
+        "frames/die/left/frame_00.png",
+        "frames/die/left/frame_01.png",
+        "frames/die/left/frame_02.png",
+        "frames/die/left/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 180,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "derived-horizontal-mirror",
+      "status": "derived",
+      "notes": "Left-facing counterpart generated by horizontal mirroring of the right-facing side sequence; not independently illustrated. Check weapon/effect orientation."
+    }
+  },
+  "jump": {
+    "up": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "up",
+      "frames": [
+        "frames/overworld/jump/up/frame_00.png",
+        "frames/overworld/jump/up/frame_01.png",
+        "frames/overworld/jump/up/frame_02.png",
+        "frames/overworld/jump/up/frame_03.png",
+        "frames/overworld/jump/up/frame_04.png",
+        "frames/overworld/jump/up/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "up-right",
+      "frames": [
+        "frames/overworld/jump/up-right/frame_00.png",
+        "frames/overworld/jump/up-right/frame_01.png",
+        "frames/overworld/jump/up-right/frame_02.png",
+        "frames/overworld/jump/up-right/frame_03.png",
+        "frames/overworld/jump/up-right/frame_04.png",
+        "frames/overworld/jump/up-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "right",
+      "frames": [
+        "frames/overworld/jump/right/frame_00.png",
+        "frames/overworld/jump/right/frame_01.png",
+        "frames/overworld/jump/right/frame_02.png",
+        "frames/overworld/jump/right/frame_03.png",
+        "frames/overworld/jump/right/frame_04.png",
+        "frames/overworld/jump/right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "down-right",
+      "frames": [
+        "frames/overworld/jump/down-right/frame_00.png",
+        "frames/overworld/jump/down-right/frame_01.png",
+        "frames/overworld/jump/down-right/frame_02.png",
+        "frames/overworld/jump/down-right/frame_03.png",
+        "frames/overworld/jump/down-right/frame_04.png",
+        "frames/overworld/jump/down-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "down",
+      "frames": [
+        "frames/overworld/jump/down/frame_00.png",
+        "frames/overworld/jump/down/frame_01.png",
+        "frames/overworld/jump/down/frame_02.png",
+        "frames/overworld/jump/down/frame_03.png",
+        "frames/overworld/jump/down/frame_04.png",
+        "frames/overworld/jump/down/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "down-left",
+      "frames": [
+        "frames/overworld/jump/down-left/frame_00.png",
+        "frames/overworld/jump/down-left/frame_01.png",
+        "frames/overworld/jump/down-left/frame_02.png",
+        "frames/overworld/jump/down-left/frame_03.png",
+        "frames/overworld/jump/down-left/frame_04.png",
+        "frames/overworld/jump/down-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "left",
+      "frames": [
+        "frames/overworld/jump/left/frame_00.png",
+        "frames/overworld/jump/left/frame_01.png",
+        "frames/overworld/jump/left/frame_02.png",
+        "frames/overworld/jump/left/frame_03.png",
+        "frames/overworld/jump/left/frame_04.png",
+        "frames/overworld/jump/left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "up-left",
+      "frames": [
+        "frames/overworld/jump/up-left/frame_00.png",
+        "frames/overworld/jump/up-left/frame_01.png",
+        "frames/overworld/jump/up-left/frame_02.png",
+        "frames/overworld/jump/up-left/frame_03.png",
+        "frames/overworld/jump/up-left/frame_04.png",
+        "frames/overworld/jump/up-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    }
+  },
+  "land": {
+    "up": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "up",
+      "frames": [
+        "frames/overworld/land/up/frame_00.png",
+        "frames/overworld/land/up/frame_01.png",
+        "frames/overworld/land/up/frame_02.png",
+        "frames/overworld/land/up/frame_03.png",
+        "frames/overworld/land/up/frame_04.png",
+        "frames/overworld/land/up/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "up-right",
+      "frames": [
+        "frames/overworld/land/up-right/frame_00.png",
+        "frames/overworld/land/up-right/frame_01.png",
+        "frames/overworld/land/up-right/frame_02.png",
+        "frames/overworld/land/up-right/frame_03.png",
+        "frames/overworld/land/up-right/frame_04.png",
+        "frames/overworld/land/up-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "right",
+      "frames": [
+        "frames/overworld/land/right/frame_00.png",
+        "frames/overworld/land/right/frame_01.png",
+        "frames/overworld/land/right/frame_02.png",
+        "frames/overworld/land/right/frame_03.png",
+        "frames/overworld/land/right/frame_04.png",
+        "frames/overworld/land/right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "down-right",
+      "frames": [
+        "frames/overworld/land/down-right/frame_00.png",
+        "frames/overworld/land/down-right/frame_01.png",
+        "frames/overworld/land/down-right/frame_02.png",
+        "frames/overworld/land/down-right/frame_03.png",
+        "frames/overworld/land/down-right/frame_04.png",
+        "frames/overworld/land/down-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "down",
+      "frames": [
+        "frames/overworld/land/down/frame_00.png",
+        "frames/overworld/land/down/frame_01.png",
+        "frames/overworld/land/down/frame_02.png",
+        "frames/overworld/land/down/frame_03.png",
+        "frames/overworld/land/down/frame_04.png",
+        "frames/overworld/land/down/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "down-left",
+      "frames": [
+        "frames/overworld/land/down-left/frame_00.png",
+        "frames/overworld/land/down-left/frame_01.png",
+        "frames/overworld/land/down-left/frame_02.png",
+        "frames/overworld/land/down-left/frame_03.png",
+        "frames/overworld/land/down-left/frame_04.png",
+        "frames/overworld/land/down-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "left",
+      "frames": [
+        "frames/overworld/land/left/frame_00.png",
+        "frames/overworld/land/left/frame_01.png",
+        "frames/overworld/land/left/frame_02.png",
+        "frames/overworld/land/left/frame_03.png",
+        "frames/overworld/land/left/frame_04.png",
+        "frames/overworld/land/left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "up-left",
+      "frames": [
+        "frames/overworld/land/up-left/frame_00.png",
+        "frames/overworld/land/up-left/frame_01.png",
+        "frames/overworld/land/up-left/frame_02.png",
+        "frames/overworld/land/up-left/frame_03.png",
+        "frames/overworld/land/up-left/frame_04.png",
+        "frames/overworld/land/up-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    }
+  },
+  "death": {
+    "up": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "up",
+      "frames": [
+        "frames/overworld/death/up/frame_00.png",
+        "frames/overworld/death/up/frame_01.png",
+        "frames/overworld/death/up/frame_02.png",
+        "frames/overworld/death/up/frame_03.png",
+        "frames/overworld/death/up/frame_04.png",
+        "frames/overworld/death/up/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "up-right",
+      "frames": [
+        "frames/overworld/death/up-right/frame_00.png",
+        "frames/overworld/death/up-right/frame_01.png",
+        "frames/overworld/death/up-right/frame_02.png",
+        "frames/overworld/death/up-right/frame_03.png",
+        "frames/overworld/death/up-right/frame_04.png",
+        "frames/overworld/death/up-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "right",
+      "frames": [
+        "frames/overworld/death/right/frame_00.png",
+        "frames/overworld/death/right/frame_01.png",
+        "frames/overworld/death/right/frame_02.png",
+        "frames/overworld/death/right/frame_03.png",
+        "frames/overworld/death/right/frame_04.png",
+        "frames/overworld/death/right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "down-right",
+      "frames": [
+        "frames/overworld/death/down-right/frame_00.png",
+        "frames/overworld/death/down-right/frame_01.png",
+        "frames/overworld/death/down-right/frame_02.png",
+        "frames/overworld/death/down-right/frame_03.png",
+        "frames/overworld/death/down-right/frame_04.png",
+        "frames/overworld/death/down-right/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "down",
+      "frames": [
+        "frames/overworld/death/down/frame_00.png",
+        "frames/overworld/death/down/frame_01.png",
+        "frames/overworld/death/down/frame_02.png",
+        "frames/overworld/death/down/frame_03.png",
+        "frames/overworld/death/down/frame_04.png",
+        "frames/overworld/death/down/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "down-left",
+      "frames": [
+        "frames/overworld/death/down-left/frame_00.png",
+        "frames/overworld/death/down-left/frame_01.png",
+        "frames/overworld/death/down-left/frame_02.png",
+        "frames/overworld/death/down-left/frame_03.png",
+        "frames/overworld/death/down-left/frame_04.png",
+        "frames/overworld/death/down-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "left",
+      "frames": [
+        "frames/overworld/death/left/frame_00.png",
+        "frames/overworld/death/left/frame_01.png",
+        "frames/overworld/death/left/frame_02.png",
+        "frames/overworld/death/left/frame_03.png",
+        "frames/overworld/death/left/frame_04.png",
+        "frames/overworld/death/left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "up-left",
+      "frames": [
+        "frames/overworld/death/up-left/frame_00.png",
+        "frames/overworld/death/up-left/frame_01.png",
+        "frames/overworld/death/up-left/frame_02.png",
+        "frames/overworld/death/up-left/frame_03.png",
+        "frames/overworld/death/up-left/frame_04.png",
+        "frames/overworld/death/up-left/frame_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "procedural-action-transform",
+      "status": "prototype",
+      "notes": "Procedural action poses rebuilt from the corrected directional idle artwork."
+    }
+  }
+}

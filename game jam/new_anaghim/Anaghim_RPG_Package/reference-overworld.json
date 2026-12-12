@@ -1,0 +1,359 @@
+{
+  "character": "Anaghim",
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "directions": [
+    "down",
+    "down-left",
+    "left",
+    "up-left",
+    "up",
+    "up-right",
+    "right",
+    "down-right"
+  ],
+  "animations": {
+    "idle": {
+      "down": {
+        "frames": [
+          "frames/reference-overworld/idle/down/frame_00.png",
+          "frames/reference-overworld/idle/down/frame_01.png",
+          "frames/reference-overworld/idle/down/frame_02.png",
+          "frames/reference-overworld/idle/down/frame_03.png",
+          "frames/reference-overworld/idle/down/frame_04.png",
+          "frames/reference-overworld/idle/down/frame_05.png",
+          "frames/reference-overworld/idle/down/frame_06.png",
+          "frames/reference-overworld/idle/down/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/reference-overworld/idle/down-left/frame_00.png",
+          "frames/reference-overworld/idle/down-left/frame_01.png",
+          "frames/reference-overworld/idle/down-left/frame_02.png",
+          "frames/reference-overworld/idle/down-left/frame_03.png",
+          "frames/reference-overworld/idle/down-left/frame_04.png",
+          "frames/reference-overworld/idle/down-left/frame_05.png",
+          "frames/reference-overworld/idle/down-left/frame_06.png",
+          "frames/reference-overworld/idle/down-left/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/reference-overworld/idle/left/frame_00.png",
+          "frames/reference-overworld/idle/left/frame_01.png",
+          "frames/reference-overworld/idle/left/frame_02.png",
+          "frames/reference-overworld/idle/left/frame_03.png",
+          "frames/reference-overworld/idle/left/frame_04.png",
+          "frames/reference-overworld/idle/left/frame_05.png",
+          "frames/reference-overworld/idle/left/frame_06.png",
+          "frames/reference-overworld/idle/left/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/reference-overworld/idle/up-left/frame_00.png",
+          "frames/reference-overworld/idle/up-left/frame_01.png",
+          "frames/reference-overworld/idle/up-left/frame_02.png",
+          "frames/reference-overworld/idle/up-left/frame_03.png",
+          "frames/reference-overworld/idle/up-left/frame_04.png",
+          "frames/reference-overworld/idle/up-left/frame_05.png",
+          "frames/reference-overworld/idle/up-left/frame_06.png",
+          "frames/reference-overworld/idle/up-left/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/reference-overworld/idle/up/frame_00.png",
+          "frames/reference-overworld/idle/up/frame_01.png",
+          "frames/reference-overworld/idle/up/frame_02.png",
+          "frames/reference-overworld/idle/up/frame_03.png",
+          "frames/reference-overworld/idle/up/frame_04.png",
+          "frames/reference-overworld/idle/up/frame_05.png",
+          "frames/reference-overworld/idle/up/frame_06.png",
+          "frames/reference-overworld/idle/up/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/reference-overworld/idle/up-right/frame_00.png",
+          "frames/reference-overworld/idle/up-right/frame_01.png",
+          "frames/reference-overworld/idle/up-right/frame_02.png",
+          "frames/reference-overworld/idle/up-right/frame_03.png",
+          "frames/reference-overworld/idle/up-right/frame_04.png",
+          "frames/reference-overworld/idle/up-right/frame_05.png",
+          "frames/reference-overworld/idle/up-right/frame_06.png",
+          "frames/reference-overworld/idle/up-right/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/reference-overworld/idle/right/frame_00.png",
+          "frames/reference-overworld/idle/right/frame_01.png",
+          "frames/reference-overworld/idle/right/frame_02.png",
+          "frames/reference-overworld/idle/right/frame_03.png",
+          "frames/reference-overworld/idle/right/frame_04.png",
+          "frames/reference-overworld/idle/right/frame_05.png",
+          "frames/reference-overworld/idle/right/frame_06.png",
+          "frames/reference-overworld/idle/right/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/reference-overworld/idle/down-right/frame_00.png",
+          "frames/reference-overworld/idle/down-right/frame_01.png",
+          "frames/reference-overworld/idle/down-right/frame_02.png",
+          "frames/reference-overworld/idle/down-right/frame_03.png",
+          "frames/reference-overworld/idle/down-right/frame_04.png",
+          "frames/reference-overworld/idle/down-right/frame_05.png",
+          "frames/reference-overworld/idle/down-right/frame_06.png",
+          "frames/reference-overworld/idle/down-right/frame_07.png"
+        ],
+        "frameDuration": 220,
+        "loop": true
+      }
+    },
+    "walk": {
+      "down": {
+        "frames": [
+          "frames/reference-overworld/walk/down/frame_00.png",
+          "frames/reference-overworld/walk/down/frame_01.png",
+          "frames/reference-overworld/walk/down/frame_02.png",
+          "frames/reference-overworld/walk/down/frame_03.png",
+          "frames/reference-overworld/walk/down/frame_04.png",
+          "frames/reference-overworld/walk/down/frame_05.png",
+          "frames/reference-overworld/walk/down/frame_06.png",
+          "frames/reference-overworld/walk/down/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/reference-overworld/walk/down-left/frame_00.png",
+          "frames/reference-overworld/walk/down-left/frame_01.png",
+          "frames/reference-overworld/walk/down-left/frame_02.png",
+          "frames/reference-overworld/walk/down-left/frame_03.png",
+          "frames/reference-overworld/walk/down-left/frame_04.png",
+          "frames/reference-overworld/walk/down-left/frame_05.png",
+          "frames/reference-overworld/walk/down-left/frame_06.png",
+          "frames/reference-overworld/walk/down-left/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/reference-overworld/walk/left/frame_00.png",
+          "frames/reference-overworld/walk/left/frame_01.png",
+          "frames/reference-overworld/walk/left/frame_02.png",
+          "frames/reference-overworld/walk/left/frame_03.png",
+          "frames/reference-overworld/walk/left/frame_04.png",
+          "frames/reference-overworld/walk/left/frame_05.png",
+          "frames/reference-overworld/walk/left/frame_06.png",
+          "frames/reference-overworld/walk/left/frame_07.png"
+        ],
+        "frameDuration": 95,
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/reference-overworld/walk/up-left/frame_00.png",
+          "frames/reference-overworld/walk/up-left/frame_01.png",
+          "frames/reference-overworld/walk/up-left/frame_02.png",
+          "frames/reference-overworld/walk/up-left/frame_03.png",
+          "frames/reference-overworld/walk/up-left/frame_04.png",
+          "frames/reference-overworld/walk/up-left/frame_05.png",
+          "frames/reference-overworld/walk/up-left/frame_06.png",
+          "frames/reference-overworld/walk/up-left/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/reference-overworld/walk/up/frame_00.png",
+          "frames/reference-overworld/walk/up/frame_01.png",
+          "frames/reference-overworld/walk/up/frame_02.png",
+          "frames/reference-overworld/walk/up/frame_03.png",
+          "frames/reference-overworld/walk/up/frame_04.png",
+          "frames/reference-overworld/walk/up/frame_05.png",
+          "frames/reference-overworld/walk/up/frame_06.png",
+          "frames/reference-overworld/walk/up/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/reference-overworld/walk/up-right/frame_00.png",
+          "frames/reference-overworld/walk/up-right/frame_01.png",
+          "frames/reference-overworld/walk/up-right/frame_02.png",
+          "frames/reference-overworld/walk/up-right/frame_03.png",
+          "frames/reference-overworld/walk/up-right/frame_04.png",
+          "frames/reference-overworld/walk/up-right/frame_05.png",
+          "frames/reference-overworld/walk/up-right/frame_06.png",
+          "frames/reference-overworld/walk/up-right/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/reference-overworld/walk/right/frame_00.png",
+          "frames/reference-overworld/walk/right/frame_01.png",
+          "frames/reference-overworld/walk/right/frame_02.png",
+          "frames/reference-overworld/walk/right/frame_03.png",
+          "frames/reference-overworld/walk/right/frame_04.png",
+          "frames/reference-overworld/walk/right/frame_05.png",
+          "frames/reference-overworld/walk/right/frame_06.png",
+          "frames/reference-overworld/walk/right/frame_07.png"
+        ],
+        "frameDuration": 95,
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/reference-overworld/walk/down-right/frame_00.png",
+          "frames/reference-overworld/walk/down-right/frame_01.png",
+          "frames/reference-overworld/walk/down-right/frame_02.png",
+          "frames/reference-overworld/walk/down-right/frame_03.png",
+          "frames/reference-overworld/walk/down-right/frame_04.png",
+          "frames/reference-overworld/walk/down-right/frame_05.png",
+          "frames/reference-overworld/walk/down-right/frame_06.png",
+          "frames/reference-overworld/walk/down-right/frame_07.png"
+        ],
+        "frameDuration": 105,
+        "loop": true
+      }
+    },
+    "run": {
+      "down": {
+        "frames": [
+          "frames/reference-overworld/run/down/frame_00.png",
+          "frames/reference-overworld/run/down/frame_01.png",
+          "frames/reference-overworld/run/down/frame_02.png",
+          "frames/reference-overworld/run/down/frame_03.png",
+          "frames/reference-overworld/run/down/frame_04.png",
+          "frames/reference-overworld/run/down/frame_05.png",
+          "frames/reference-overworld/run/down/frame_06.png",
+          "frames/reference-overworld/run/down/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/reference-overworld/run/down-left/frame_00.png",
+          "frames/reference-overworld/run/down-left/frame_01.png",
+          "frames/reference-overworld/run/down-left/frame_02.png",
+          "frames/reference-overworld/run/down-left/frame_03.png",
+          "frames/reference-overworld/run/down-left/frame_04.png",
+          "frames/reference-overworld/run/down-left/frame_05.png",
+          "frames/reference-overworld/run/down-left/frame_06.png",
+          "frames/reference-overworld/run/down-left/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/reference-overworld/run/left/frame_00.png",
+          "frames/reference-overworld/run/left/frame_01.png",
+          "frames/reference-overworld/run/left/frame_02.png",
+          "frames/reference-overworld/run/left/frame_03.png",
+          "frames/reference-overworld/run/left/frame_04.png",
+          "frames/reference-overworld/run/left/frame_05.png",
+          "frames/reference-overworld/run/left/frame_06.png",
+          "frames/reference-overworld/run/left/frame_07.png"
+        ],
+        "frameDuration": 72,
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/reference-overworld/run/up-left/frame_00.png",
+          "frames/reference-overworld/run/up-left/frame_01.png",
+          "frames/reference-overworld/run/up-left/frame_02.png",
+          "frames/reference-overworld/run/up-left/frame_03.png",
+          "frames/reference-overworld/run/up-left/frame_04.png",
+          "frames/reference-overworld/run/up-left/frame_05.png",
+          "frames/reference-overworld/run/up-left/frame_06.png",
+          "frames/reference-overworld/run/up-left/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/reference-overworld/run/up/frame_00.png",
+          "frames/reference-overworld/run/up/frame_01.png",
+          "frames/reference-overworld/run/up/frame_02.png",
+          "frames/reference-overworld/run/up/frame_03.png",
+          "frames/reference-overworld/run/up/frame_04.png",
+          "frames/reference-overworld/run/up/frame_05.png",
+          "frames/reference-overworld/run/up/frame_06.png",
+          "frames/reference-overworld/run/up/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/reference-overworld/run/up-right/frame_00.png",
+          "frames/reference-overworld/run/up-right/frame_01.png",
+          "frames/reference-overworld/run/up-right/frame_02.png",
+          "frames/reference-overworld/run/up-right/frame_03.png",
+          "frames/reference-overworld/run/up-right/frame_04.png",
+          "frames/reference-overworld/run/up-right/frame_05.png",
+          "frames/reference-overworld/run/up-right/frame_06.png",
+          "frames/reference-overworld/run/up-right/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/reference-overworld/run/right/frame_00.png",
+          "frames/reference-overworld/run/right/frame_01.png",
+          "frames/reference-overworld/run/right/frame_02.png",
+          "frames/reference-overworld/run/right/frame_03.png",
+          "frames/reference-overworld/run/right/frame_04.png",
+          "frames/reference-overworld/run/right/frame_05.png",
+          "frames/reference-overworld/run/right/frame_06.png",
+          "frames/reference-overworld/run/right/frame_07.png"
+        ],
+        "frameDuration": 72,
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/reference-overworld/run/down-right/frame_00.png",
+          "frames/reference-overworld/run/down-right/frame_01.png",
+          "frames/reference-overworld/run/down-right/frame_02.png",
+          "frames/reference-overworld/run/down-right/frame_03.png",
+          "frames/reference-overworld/run/down-right/frame_04.png",
+          "frames/reference-overworld/run/down-right/frame_05.png",
+          "frames/reference-overworld/run/down-right/frame_06.png",
+          "frames/reference-overworld/run/down-right/frame_07.png"
+        ],
+        "frameDuration": 78,
+        "loop": true
+      }
+    }
+  }
+}

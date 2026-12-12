@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chlef Campus Quest</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101d19;color:#fff1cf;font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:100dvh}main{width:min(94vw,1050px);padding:16px 0}header,footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}h1{font-size:clamp(20px,4vw,32px);margin:0}p{margin:8px 0}canvas{display:block;width:100%;aspect-ratio:3/2;background:#304a32;border:3px solid #8b986c;image-rendering:pixelated}button{background:#254838;color:#fff1cf;border:1px solid #9aaa78;border-radius:5px;font:inherit;padding:8px 13px;cursor:pointer;touch-action:none}button:focus-visible{outline:3px solid #ffdf78}nav{display:flex;gap:4px}#status{color:#ffdf78}small{color:#c6d4be}
+</style>
+<main><header><h1>Chlef Campus Quest</h1><button id="restart">Restart</button></header>
+<p id="status" aria-live="polite"></p>
+<canvas id="map" width="1536" height="1024" aria-label="Top-down map of the university campus"></canvas>
+<footer><p><small>Move with WASD, arrow keys, or the on-screen buttons.</small></p><nav aria-label="Movement"><button data-key="arrowleft" aria-label="Left">←</button><button data-key="arrowup" aria-label="Up">↑</button><button data-key="arrowdown" aria-label="Down">↓</button><button data-key="arrowright" aria-label="Right">→</button></nav></footer></main>
+<script>
+const ctx=document.querySelector('canvas').getContext('2d');
+const statusLine=document.querySelector('#status');
+const keys=new Set();
+const goals=[
+ {x:868,y:806,label:'Cross the campus road at the central crosswalk.'},
+ {x:868,y:563,label:'Follow the main walkway north to the department garden.'},
+ {x:1014,y:552,label:'Reach the teal entrance to the Informatics Department.'}
+];
+const routes=[
+ [730,803,1060,890],[846,43,890,861],[846,538,1132,575],
+ [91,530,852,558],[185,530,238,796],[211,777,868,821],
+ [1137,298,1174,806],[870,775,1170,815],[780,28,1170,61]
+];
+const art=new Image();
+art.onerror=()=>{
+ if(art.dataset.local)return;
+ art.dataset.local='yes';
+ art.src='file:///C:/Users/Admin/.codex/generated_images/01a25d47-f9cc-7e72-9709-e13646a71c47/exec-6b0689cf-fdd4-4374-b8e2-0770598d707e.png';
+};
+art.src='campus-map.png';
+const blocks=[[586,78,219,107],[705,152,89,143],[905,77,217,111],[907,148,79,140],[1193,78,220,107],[1305,149,86,143],[588,421,210,110],[703,316,91,133],[905,431,215,104],[902,314,81,125],[1190,425,219,112],[1310,313,92,121],[603,578,197,108],[732,638,80,134],[1184,578,205,110],[1308,645,87,128],[496,866,176,68],[1243,872,207,82],[284,281,109,125],[356,163,119,123]];
+const terrain=document.createElement('canvas');
+terrain.width=1536;terrain.height=1024;
+const pen=terrain.getContext('2d');
+function box(color,x,y,w,h){pen.fillStyle=color;pen.fillRect(x,y,w,h)}
+box('#47653d',0,0,1536,1024);
+for(let y=0;y<1024;y+=20)for(let x=0;x<1536;x+=20){
+ const shade=(x*7+y*11+(x*y)%47)%29;
+ if(shade<14)box('#567749',x,y,13,13);
+}
+box('#d7b982',54,68,1410,720);
+box('#6e7069',0,788,1536,38);
+box('#6e7069',60,39,1410,31);
+for(let x=0;x<1536;x+=36)box('#c3bba4',x,805,18,3);
+for(const [x,y,r,b] of routes)box('#eed3a4',x,y,r-x,b-y);
+for(const [x,y,w,h] of blocks){
+ box('#706550',x+7,y+8,w,h);
+ box('#342f39',x,y,w,h-15);
+ box('#a89a86',x+5,y+6,w-10,h-23);
+ box('#f0d5a3',x,y+h-17,w,17);
+ for(let i=12;i<w-10;i+=24)box('#425761',x+i,y+h-13,9,8);
+}
+for(const [x,y,w,h] of [[914,582,200,132],[1030,200,265,200],[258,580,310,185]]){
+ box('#75894e',x,y,w,h);box('#d9bf90',x+w/2-7,y,14,h);box('#d9bf90',x,y+h/2-7,w,14);
+ for(let i=18;i<w-12;i+=39)for(let j=20;j<h-13;j+=45){
+ if(Math.abs(i-w/2)<15||Math.abs(j-h/2)<15)continue;
+ box('#395b3c',x+i,y+j,20,20);box('#809951',x+i+3,y+j+2,12,10);
+ }
+}
+box('#176d69',967,486,94,21);
+box('#283b48',987,511,54,23);
+let player,stage;
+function reset(){
+ keys.clear();player={x:865,y:858};stage=0;statusLine.textContent=goals[0].label;
+}
+function walkable(x,y){return routes.some(([l,t,r,b])=>x>=l&&x<=r&&y>=t&&y<=b)}
+function tick(time){
+ const dt=Math.min((time-last)/1000,0.04);last=time;
+ const dx=Number(keys.has('d')||keys.has('arrowright'))-Number(keys.has('a')||keys.has('arrowleft'));
+ const dy=Number(keys.has('s')||keys.has('arrowdown'))-Number(keys.has('w')||keys.has('arrowup'));
+ const distance=240*dt/(Math.hypot(dx,dy)||1);
+ if(walkable(player.x+dx*distance,player.y))player.x+=dx*distance;
+ if(walkable(player.x,player.y+dy*distance))player.y+=dy*distance;
+ const goal=goals[stage];
+ if(goal&&Math.hypot(goal.x-player.x,goal.y-player.y)<22){
+  stage++;
+  statusLine.textContent=goals[stage]?.label||'Quest complete. You reached the Informatics Department!';
+ }
+ ctx.drawImage(art.complete&&art.naturalWidth?art:terrain,0,0,1536,1024);
+ const target=goals[stage];
+ if(target){
+  ctx.strokeStyle='#412c29';ctx.lineWidth=10;
+  ctx.beginPath();ctx.arc(target.x,target.y,18+3*Math.sin(time/180),0,Math.PI*2);ctx.stroke();
+  ctx.strokeStyle='#ffe67b';ctx.lineWidth=5;ctx.stroke();
+ }
+ const x=Math.round(player.x),y=Math.round(player.y);
+ ctx.fillStyle='#262737';ctx.fillRect(x-11,y-24,22,27);
+ ctx.fillStyle='#ffdcaa';ctx.fillRect(x-6,y-22,12,10);
+ ctx.fillStyle='#ff734e';ctx.fillRect(x-8,y-11,16,10);
+ ctx.fillStyle='#384e78';ctx.fillRect(x-6,y-1,5,5);ctx.fillRect(x+2,y-1,5,5);
+ requestAnimationFrame(tick);
+}
+const movement=['a','d','s','w','arrowleft','arrowright','arrowup','arrowdown'];
+addEventListener('keydown',event=>{
+ const key=event.key.toLowerCase();
+ if(movement.includes(key)){event.preventDefault();keys.add(key)}
+});
+addEventListener('keyup',event=>keys.delete(event.key.toLowerCase()));
+addEventListener('blur',()=>keys.clear());
+for(const button of document.querySelectorAll('[data-key]')){
+ const key=button.dataset.key;
+ button.addEventListener('pointerdown',event=>{button.setPointerCapture(event.pointerId);keys.add(key)});
+ for(const event of ['pointerup','pointercancel','lostpointercapture'])button.addEventListener(event,()=>keys.delete(key));
+}
+document.querySelector('#restart').addEventListener('click',reset);
+reset();
+let last=performance.now();
+requestAnimationFrame(tick);
+</script></html>

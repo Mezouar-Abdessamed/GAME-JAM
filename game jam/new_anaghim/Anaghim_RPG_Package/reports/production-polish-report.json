@@ -1,0 +1,25 @@
+{
+  "status": "PARTIAL ART-DIRECTED POLISH",
+  "authoredSequencesExtracted": {
+    "walk": {
+      "right": 11,
+      "left": 11
+    },
+    "run": {
+      "right": 11,
+      "left": 11
+    }
+  },
+  "source": "atlases/anaghim_generated_atlas.png",
+  "method": "Separated the existing authored character motion frames from the atlas, normalized to 128x128 transparent canvases, and created left-facing loops by horizontal mirroring.",
+  "stillProcedural": [
+    "walk/run for up, up-right, down-right, down, down-left, up-left",
+    "idle breathing loops",
+    "jump",
+    "land",
+    "hurt",
+    "death"
+  ],
+  "validation": "All extracted frames are 128x128 RGBA; manifest references checked. Browser/game-engine visual playback not executed in this environment.",
+  "productionNote": "The atlas contains authored side-facing walk/run sequences but not independently drawn eight-direction action cycles. Do not present mirrored left frames or procedural diagonal frames as original hand-drawn art."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "abdesamed",
+  "name": "Abdesamed",
+  "alias": "Frostbound",
+  "description": "Character identity and visual references retained from the supplied asset pack. Narrative details were not provided.",
+  "version": "1.0.0",
+  "artwork": {
+    "portrait": "portraits/abdesamed_portrait.png",
+    "keyPoseAtlas": "atlases/abdesamed_key_pose_atlas.png",
+    "overview": "preview.png"
+  },
+  "frame": {
+    "width": 160,
+    "height": 160,
+    "format": "png",
+    "colorMode": "RGBA",
+    "transparentBackground": true
+  },
+  "runtime": {
+    "modes": [
+      "top-down-exploration"
+    ],
+    "defaultMode": "top-down-exploration",
+    "defaultAnimation": "idle",
+    "defaultDirection": "down"
+  },
+  "notes": [
+    "The supplied pack does not include a distinct side-view combat art set.",
+    "No original gameplay statistics were present in the supplied manifest or README."
+  ]
+}

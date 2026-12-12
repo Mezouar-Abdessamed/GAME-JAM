@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manar • Campus Preview</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #18131b; color: #f5e9ef; font: 16px/1.5 system-ui, sans-serif }
+  main { max-width: 1100px; margin: auto; padding: 24px }
+  h1 { margin: 0; font-size: 2rem }
+  p { margin: 8px 0 16px }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 16px }
+  label { display: grid; gap: 4px }
+  button, select, input { font: inherit }
+  button, select { background: #392735; color: inherit; border: 1px solid #9a718b; border-radius: 6px; padding: 6px 10px }
+  canvas { display: block; width: 100%; height: auto; background: #302735; border: 1px solid #745367; border-radius: 8px }
+  .debug { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0; }
+  .debug div { display: flex; gap: 8px }
+  .debug dt { color: #d3afc3 }
+  .debug dd { margin: 0; font-variant-numeric: tabular-nums }
+  #speed { accent-color: #f396c7 }
+  :focus-visible { outline: 2px solid #ffaed3; outline-offset: 3px }
+</style>
+<main>
+  <h1>Manar</h1>
+  <p id="controls-help">Move with WASD or the arrow keys. Hold Shift to run. Press J for attack, K for skill, L for hurt, or X for defeat. Press R to reset.</p>
+  <div class="controls">
+    <label>Animation <select id="animation" disabled></select></label>
+    <label>Direction <select id="direction" disabled></select></label>
+    <label>Animation speed <output id="speed-value" for="speed">1.00×</output>
+      <input type="range" id="speed" min="0.25" max="2" value="1" step="0.05" disabled>
+    </label>
+    <button id="reset" type="button" disabled>Reset</button>
+    <label>Choose a campus map <input id="map" type="file" accept="image/*"></label>
+  </div>
+  <dl class="debug" aria-label="Animation debug">
+    <div><dt>Animation</dt><dd id="debug-state">—</dd></div>
+    <div><dt>Direction</dt><dd id="debug-facing">—</dd></div>
+    <div><dt>Frame</dt><dd id="debug-frame">—</dd></div>
+    <div><dt>FPS</dt><dd id="debug-fps">—</dd></div>
+  </dl>
+  <canvas id="scene" width="960" height="640" tabindex="0" aria-label="Manar campus animation preview" aria-describedby="controls-help"></canvas>
+  <p id="status" role="status">Loading Manar…</p>
+</main>
+<script type="module" src="./preview.js"></script>
+</html>
+

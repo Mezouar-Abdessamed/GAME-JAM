@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yasser Character Preview</title><style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#edf3f7;font:15px system-ui,sans-serif}
+main{max-width:1050px;margin:28px auto;padding:0 18px}h1{margin:0 0 5px}p{color:#a9bbce;line-height:1.5}
+.layout{display:grid;grid-template-columns:minmax(280px,1fr) minmax(250px,340px);gap:18px}
+.panel{background:#17253a;border:1px solid #405773;border-radius:12px;padding:16px}
+canvas{display:block;width:min(100%,512px);height:auto;aspect-ratio:1;background-color:#111a28;image-rendering:pixelated;margin:auto}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:grid;gap:5px;color:#bdcbd9}select,input,button{font:inherit;color:#fff;background:#20344e;border:1px solid #506984;border-radius:7px;padding:9px;min-width:0}
+button{cursor:pointer}button:hover{background:#31536f}.wide{grid-column:1/-1}.status{font-variant-numeric:tabular-nums;color:#8ce2dc}
+@media(max-width:700px){.layout{grid-template-columns:1fr}}
+</style></head><body><main><h1>Yasser — Character Preview</h1>
+<p>Preview both the supplied eight-direction top-down artwork and the generated side-view combat key-pose prototype. Combat clips are still prototype quality; see the README for limitations.</p>
+<div class="layout"><section class="panel"><canvas id="view" width="512" height="512"></canvas><p class="status" id="status">Loading…</p></section>
+<section class="panel"><div class="controls">
+<label>Mode<select id="mode"><option value="overworld">Top-down overworld</option><option value="combat">Side-scroll combat (prototype)</option></select></label>
+<label>Direction<select id="direction"></select></label>
+<label class="wide">Animation<select id="animation"></select></label>
+<label class="wide">Speed <input id="speed" type="range" min=".25" max="3" step=".05" value="1"><output id="speedOut">1.00×</output></label>
+<button id="toggle">Pause</button><button id="restart">Restart</button>
+<button id="prev">Previous frame</button><button id="next">Next frame</button>
+<label class="wide">Frame <input id="frame" type="range" min="0" max="0" step="1" value="0"></label>
+<label class="wide">Effect layer<select id="effect"><option value="">None</option></select></label>
+</div><p id="notice">The frame slider and step buttons inspect the genuine exported frames; no synthetic in-between frames are added.</p></section></div>
+<p><a href="../README.md">Package README</a> · <a href="../atlases/yasser_full_atlas.png">Full atlas</a></p>
+</main><script type="module">
+import {loadCharacter} from "../runtime/character-loader.js";
+import {AnimationController} from "../runtime/animation-controller.js";
+import {CombatController} from "../runtime/combat-controller.js";
+const $=s=>document.querySelector(s), canvas=$("#view"),ctx=canvas.getContext("2d");
+const {manifest,images}=await loadCharacter({baseUrl:"../"});
+const anim=new AnimationController(manifest,images);
+const combatConfig=await fetch("../config/combat.json").then(r=>{if(!r.ok)throw Error("Could not load combat config");return r.json()});
+const combat=new CombatController(combatConfig,src=>{const i=new Image();i.src="../"+src;return i;});
+await combat.preload();
+let mode="overworld";
+function fillOptions(){
+  const direction=$("#direction"), animation=$("#animation");direction.innerHTML="";animation.innerHTML="";
+  const dirs=mode==="overworld"?manifest.directions:["right","left"];
+  for(const d of dirs) direction.add(new Option(d,d));
+  const names=mode==="overworld"?Object.keys(manifest.animations):Object.keys(combatConfig.animations);
+  for(const n of names) animation.add(new Option(n,n));
+  direction.value=mode==="overworld"?anim.state.direction:combat.facing;
+  animation.value=mode==="overworld"?anim.state.animation:combat.animation;
+  updateSlider();
+}
+function clipState(){return mode==="overworld"?{frame:anim.state.frame,count:anim.state.frameCount,clip:anim.clip}: {frame:combat.frame,count:combat.getClip()?.frames.length||1,clip:combat.getClip()};}
+function updateSlider(){const s=clipState();$("#frame").max=s.count-1;$("#frame").value=s.frame;}
+function sync(){const s=clipState();$("#frame").max=s.count-1;$("#frame").value=s.frame;$("#status").textContent=`${mode} · ${$("#animation").value} / ${$("#direction").value} · frame ${s.frame+1}/${s.count} · ${(s.clip?.frameDurationMs)||120} ms/frame`;}
+function setAnimation(){if(mode==="overworld")anim.setAnimation($("#animation").value);else combat.setAnimation($("#animation").value);updateSlider();}
+function setDirection(){if(mode==="overworld")anim.setDirection($("#direction").value);else combat.setFacing($("#direction").value);updateSlider();}
+fillOptions();
+for(const name of Object.keys(manifest.effects)){const o=new Option(name,name);$("#effect").add(o)}
+$("#direction").onchange=setDirection;
+$("#animation").onchange=setAnimation;
+$("#frame").oninput=()=>{const n=Number($("#frame").value);if(mode==="overworld"){anim.frame=n;anim.elapsed=0;}else{combat.frame=n;combat.elapsed=0;}sync()};
+$("#speed").oninput=()=>{const v=Number($("#speed").value);anim.setSpeed(v);combat.speed=v;$("#speedOut").value=v.toFixed(2)+"×"};
+$("#toggle").onclick=()=>{if(mode==="overworld"){if(anim.playing){anim.pause();$("#toggle").textContent="Play"}else{anim.play();$("#toggle").textContent="Pause"}}else{combat.playing=!combat.playing;$("#toggle").textContent=combat.playing?"Pause":"Play"}};
+$("#restart").onclick=()=>{setAnimation();if(mode==="overworld")anim.play();else combat.playing=true;$("#toggle").textContent="Pause";sync()};
+$("#prev").onclick=()=>step(-1);$("#next").onclick=()=>step(1);
+function step(delta){if(mode==="overworld"){anim.pause();anim.step(delta)}else{combat.playing=false;const c=combat.getClip();combat.frame=(combat.frame+delta+c.frames.length)%c.frames.length;}$("#toggle").textContent="Play";sync()}
+$("#effect").onchange=()=>{};
+$("#mode").onchange=()=>{mode=$("#mode").value;fillOptions();if(mode==="combat"){$("#notice").textContent="Generated side-view combat prototype: key-pose clips only. Left-facing frames are mirrored; several requested combat states are still missing.";combat.setFacing("right").setAnimation("idle");}else{$("#notice").textContent="Viewing supplied top-down artwork with eight directions.";anim.setDirection("down").setAnimation("idle");}$("#toggle").textContent="Pause";sync()};
+let last=performance.now();
+function loop(now){const dt=Math.min(100,now-last);last=now;if(mode==="overworld")anim.update(dt);else combat.update(dt);ctx.clearRect(0,0,512,512);ctx.fillStyle="#111a28";ctx.fillRect(0,0,512,512);
+if(mode==="overworld"){anim.draw(ctx,192,192,128,128);const effect=$("#effect").value;if(effect){const e=manifest.effects[effect];const i=Math.floor(now/220)%e.frames.length;ctx.globalAlpha=.8;ctx.drawImage(images.get(e.frames[i]),192,192,128,128);ctx.globalAlpha=1;}}
+else combat.draw(ctx,112,128,288,320);
+sync();requestAnimationFrame(loop)}
+sync();requestAnimationFrame(loop);
+</script>
+</body></html>

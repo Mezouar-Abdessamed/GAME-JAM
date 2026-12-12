@@ -1,0 +1,231 @@
+{
+  "schema": "generic-2d-fighter-combat-v1",
+  "character": "Manar",
+  "fps": 60,
+  "coordinate_system": "192x192 frame canvas; origin top-left; y increases downward; facing right",
+  "status": "STARTER ONLY \u2014 illustrative values; tune and play-test in the target engine before use",
+  "default_hurtbox": {
+    "x": 54,
+    "y": 22,
+    "width": 82,
+    "height": 150
+  },
+  "moves": {
+    "light_attack": {
+      "animation": "light_attack",
+      "startup_frames": 5,
+      "active_frames": [
+        5,
+        6
+      ],
+      "recovery_frames": 10,
+      "damage": 35,
+      "hitstun_frames": 13,
+      "hitboxes": [
+        {
+          "frame": 5,
+          "x": 102,
+          "y": 62,
+          "width": 62,
+          "height": 54
+        },
+        {
+          "frame": 6,
+          "x": 105,
+          "y": 58,
+          "width": 58,
+          "height": 58
+        }
+      ]
+    },
+    "heavy_attack": {
+      "animation": "heavy_attack",
+      "startup_frames": 11,
+      "active_frames": [
+        11,
+        12,
+        13
+      ],
+      "recovery_frames": 19,
+      "damage": 75,
+      "hitstun_frames": 24,
+      "hitboxes": [
+        {
+          "frame": 11,
+          "x": 92,
+          "y": 52,
+          "width": 88,
+          "height": 76
+        },
+        {
+          "frame": 12,
+          "x": 90,
+          "y": 48,
+          "width": 92,
+          "height": 82
+        }
+      ]
+    },
+    "crimson_petals": {
+      "animation": "crimson_petals",
+      "startup_frames": 14,
+      "active_frames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "recovery_frames": 24,
+      "damage": 12,
+      "hitstun_frames": 8,
+      "hitboxes": [
+        {
+          "frame": 14,
+          "x": 118,
+          "y": 50,
+          "width": 68,
+          "height": 80
+        },
+        {
+          "frame": 18,
+          "x": 116,
+          "y": 48,
+          "width": 72,
+          "height": 84
+        }
+      ]
+    },
+    "roses_embrace": {
+      "animation": "roses_embrace",
+      "startup_frames": 18,
+      "active_frames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "recovery_frames": 28,
+      "damage": 20,
+      "hitstun_frames": 20,
+      "hitboxes": [
+        {
+          "frame": 18,
+          "x": 88,
+          "y": 34,
+          "width": 96,
+          "height": 142
+        }
+      ]
+    },
+    "thorn_prison": {
+      "animation": "thorn_prison",
+      "startup_frames": 20,
+      "active_frames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "recovery_frames": 30,
+      "damage": 25,
+      "hitstun_frames": 22,
+      "hitboxes": [
+        {
+          "frame": 20,
+          "x": 92,
+          "y": 28,
+          "width": 94,
+          "height": 148
+        }
+      ]
+    },
+    "rose_vine_attack_generated": {
+      "animation": "rose_vine_attack_generated",
+      "startup_frames": 12,
+      "active_frames": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "recovery_frames": 20,
+      "damage": 55,
+      "hitstun_frames": 18,
+      "hitboxes": [
+        {
+          "frame": 12,
+          "x": 90,
+          "y": 42,
+          "width": 94,
+          "height": 92
+        }
+      ]
+    }
+  },
+  "movement": {
+    "walk_speed": 2.2,
+    "run_speed": 4.4,
+    "jump_velocity": -8.5,
+    "gravity": 0.42
+  },
+  "state_transitions": {
+    "idle": [
+      "walking",
+      "running",
+      "jump",
+      "light_attack",
+      "heavy_attack",
+      "hurt"
+    ],
+    "walking": [
+      "idle",
+      "running",
+      "jump",
+      "light_attack",
+      "hurt"
+    ],
+    "running": [
+      "idle",
+      "jump",
+      "light_attack",
+      "heavy_attack",
+      "hurt"
+    ],
+    "jump": [
+      "land",
+      "hurt"
+    ],
+    "land": [
+      "idle",
+      "walking",
+      "running"
+    ],
+    "hurt": [
+      "knockback",
+      "knockdown"
+    ],
+    "knockback": [
+      "knockdown"
+    ],
+    "knockdown": [
+      "get_up"
+    ],
+    "get_up": [
+      "idle"
+    ],
+    "victory": [
+      "idle"
+    ]
+  }
+}

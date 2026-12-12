@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond the Blue Gate</title>
+<link rel="stylesheet" href="blue-gate.css">
+<script defer src="blue-gate-data.js"></script>
+<script defer src="blue-gate-exams.js"></script>
+<script defer src="blue-gate.js"></script>
+</head>
+<body>
+<main>
+<header><a href="campus-game.html">BEYOND <span>THE BLUE GATE</span></a><div><button id="bag">Inventory <kbd>I</kbd></button> <button id="pause">Pause <kbd>Esc</kbd></button></div></header>
+<section id="viewport" aria-label="Game">
+<canvas width="768" height="480" aria-label="Campus and faculty game world"></canvas>
+<div id="hud" hidden>
+<div class="stats"><div><b id="level"></b><span id="wallet"></span></div>
+<label>Energy <progress id="hp" max="100"></progress></label>
+<label>Focus <progress id="focus" max="100"></progress></label>
+<label>Knowledge <progress id="xp" max="100"></progress></label>
+<label>Stress <progress id="stress" max="100"></progress></label>
+</div>
+<div class="objective"><small>OBJECTIVE</small><div id="objective"></div></div>
+<div id="boss" hidden><b id="bossName"></b><progress id="bossHp"></progress></div>
+<div id="notice" role="status"></div><div id="prompt"></div>
+</div>
+<div id="overlay"><section id="panel" aria-label="Game menu"></section></div>
+</section>
+<footer><span>CHLEF CAMPUS · COMPUTER SCIENCE FACULTY</span><span>WASD Move · E Interact · Space Attack · Shift Dash · Q Cast · 1–5 Select spell</span></footer>
+</main>
+</body></html>

@@ -1,0 +1,39 @@
+{
+  "characterId": "abdesamed",
+  "status": "partially_documented",
+  "abilities": [
+    {
+      "id": "basic_attack",
+      "name": "Basic attack",
+      "sourceAnimation": "attack",
+      "damage": null,
+      "manaCost": null,
+      "cooldownMs": null,
+      "hitbox": null,
+      "status": "animation_available_directional_top_down_only"
+    },
+    {
+      "id": "ice_crown",
+      "name": "Ice Crown",
+      "sourceAnimation": "skill1_ice_crown",
+      "damage": null,
+      "manaCost": null,
+      "cooldownMs": null,
+      "hitbox": null,
+      "status": "animation_available_directional_top_down_only"
+    },
+    {
+      "id": "hollow_dream",
+      "name": "Hollow Dream",
+      "sourceAnimation": "skill2_hollow_dream",
+      "damage": null,
+      "manaCost": null,
+      "cooldownMs": null,
+      "hitbox": null,
+      "status": "animation_available_directional_top_down_only"
+    }
+  ],
+  "notes": [
+    "Ability names are taken from source animation identifiers / README. Numeric balance and hitboxes were not supplied and are not invented."
+  ]
+}

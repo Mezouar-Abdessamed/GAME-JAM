@@ -1,0 +1,599 @@
+{
+  "name": "Abdesamed",
+  "frameWidth": 160,
+  "frameHeight": 160,
+  "directions": [
+    "down",
+    "down-left",
+    "left",
+    "up-left",
+    "up",
+    "up-right",
+    "right",
+    "down-right"
+  ],
+  "animations": {
+    "idle": {
+      "down": {
+        "frames": [
+          "frames/idle/down/00.png",
+          "frames/idle/down/01.png",
+          "frames/idle/down/02.png",
+          "frames/idle/down/03.png",
+          "frames/idle/down/04.png",
+          "frames/idle/down/05.png",
+          "frames/idle/down/06.png",
+          "frames/idle/down/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/idle/down-left/00.png",
+          "frames/idle/down-left/01.png",
+          "frames/idle/down-left/02.png",
+          "frames/idle/down-left/03.png",
+          "frames/idle/down-left/04.png",
+          "frames/idle/down-left/05.png",
+          "frames/idle/down-left/06.png",
+          "frames/idle/down-left/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/idle/left/00.png",
+          "frames/idle/left/01.png",
+          "frames/idle/left/02.png",
+          "frames/idle/left/03.png",
+          "frames/idle/left/04.png",
+          "frames/idle/left/05.png",
+          "frames/idle/left/06.png",
+          "frames/idle/left/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/idle/up-left/00.png",
+          "frames/idle/up-left/01.png",
+          "frames/idle/up-left/02.png",
+          "frames/idle/up-left/03.png",
+          "frames/idle/up-left/04.png",
+          "frames/idle/up-left/05.png",
+          "frames/idle/up-left/06.png",
+          "frames/idle/up-left/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/idle/up/00.png",
+          "frames/idle/up/01.png",
+          "frames/idle/up/02.png",
+          "frames/idle/up/03.png",
+          "frames/idle/up/04.png",
+          "frames/idle/up/05.png",
+          "frames/idle/up/06.png",
+          "frames/idle/up/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/idle/up-right/00.png",
+          "frames/idle/up-right/01.png",
+          "frames/idle/up-right/02.png",
+          "frames/idle/up-right/03.png",
+          "frames/idle/up-right/04.png",
+          "frames/idle/up-right/05.png",
+          "frames/idle/up-right/06.png",
+          "frames/idle/up-right/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/idle/right/00.png",
+          "frames/idle/right/01.png",
+          "frames/idle/right/02.png",
+          "frames/idle/right/03.png",
+          "frames/idle/right/04.png",
+          "frames/idle/right/05.png",
+          "frames/idle/right/06.png",
+          "frames/idle/right/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/idle/down-right/00.png",
+          "frames/idle/down-right/01.png",
+          "frames/idle/down-right/02.png",
+          "frames/idle/down-right/03.png",
+          "frames/idle/down-right/04.png",
+          "frames/idle/down-right/05.png",
+          "frames/idle/down-right/06.png",
+          "frames/idle/down-right/07.png"
+        ],
+        "frameDuration": 115,
+        "frameDurations": [
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115,
+          115
+        ],
+        "loop": true
+      }
+    },
+    "walk": {
+      "down": {
+        "frames": [
+          "frames/walk/down/00.png",
+          "frames/walk/down/02.png",
+          "frames/walk/down/04.png",
+          "frames/walk/down/05.png",
+          "frames/walk/down/06.png",
+          "frames/walk/down/08.png",
+          "frames/walk/down/10.png",
+          "frames/walk/down/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/walk/down-left/00.png",
+          "frames/walk/down-left/02.png",
+          "frames/walk/down-left/04.png",
+          "frames/walk/down-left/05.png",
+          "frames/walk/down-left/06.png",
+          "frames/walk/down-left/08.png",
+          "frames/walk/down-left/10.png",
+          "frames/walk/down-left/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/walk/left/00.png",
+          "frames/walk/left/02.png",
+          "frames/walk/left/04.png",
+          "frames/walk/left/05.png",
+          "frames/walk/left/06.png",
+          "frames/walk/left/08.png",
+          "frames/walk/left/10.png",
+          "frames/walk/left/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/walk/up-left/00.png",
+          "frames/walk/up-left/02.png",
+          "frames/walk/up-left/04.png",
+          "frames/walk/up-left/05.png",
+          "frames/walk/up-left/06.png",
+          "frames/walk/up-left/08.png",
+          "frames/walk/up-left/10.png",
+          "frames/walk/up-left/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/walk/up/00.png",
+          "frames/walk/up/02.png",
+          "frames/walk/up/04.png",
+          "frames/walk/up/05.png",
+          "frames/walk/up/06.png",
+          "frames/walk/up/08.png",
+          "frames/walk/up/10.png",
+          "frames/walk/up/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/walk/up-right/00.png",
+          "frames/walk/up-right/02.png",
+          "frames/walk/up-right/04.png",
+          "frames/walk/up-right/05.png",
+          "frames/walk/up-right/06.png",
+          "frames/walk/up-right/08.png",
+          "frames/walk/up-right/10.png",
+          "frames/walk/up-right/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/walk/right/00.png",
+          "frames/walk/right/02.png",
+          "frames/walk/right/04.png",
+          "frames/walk/right/05.png",
+          "frames/walk/right/06.png",
+          "frames/walk/right/08.png",
+          "frames/walk/right/10.png",
+          "frames/walk/right/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/walk/down-right/00.png",
+          "frames/walk/down-right/02.png",
+          "frames/walk/down-right/04.png",
+          "frames/walk/down-right/05.png",
+          "frames/walk/down-right/06.png",
+          "frames/walk/down-right/08.png",
+          "frames/walk/down-right/10.png",
+          "frames/walk/down-right/11.png"
+        ],
+        "frameDuration": 90,
+        "frameDurations": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "loop": true
+      }
+    },
+    "run": {
+      "down": {
+        "frames": [
+          "frames/run/down/stride_00.png",
+          "frames/run/down/stride_01.png",
+          "frames/run/down/stride_02.png",
+          "frames/run/down/stride_03.png",
+          "frames/run/down/stride_04.png",
+          "frames/run/down/stride_05.png",
+          "frames/run/down/stride_06.png",
+          "frames/run/down/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "down-left": {
+        "frames": [
+          "frames/run/down-left/stride_00.png",
+          "frames/run/down-left/stride_01.png",
+          "frames/run/down-left/stride_02.png",
+          "frames/run/down-left/stride_03.png",
+          "frames/run/down-left/stride_04.png",
+          "frames/run/down-left/stride_05.png",
+          "frames/run/down-left/stride_06.png",
+          "frames/run/down-left/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "frames/run/left/stride_00.png",
+          "frames/run/left/stride_01.png",
+          "frames/run/left/stride_02.png",
+          "frames/run/left/stride_03.png",
+          "frames/run/left/stride_04.png",
+          "frames/run/left/stride_05.png",
+          "frames/run/left/stride_06.png",
+          "frames/run/left/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "up-left": {
+        "frames": [
+          "frames/run/up-left/stride_00.png",
+          "frames/run/up-left/stride_01.png",
+          "frames/run/up-left/stride_02.png",
+          "frames/run/up-left/stride_03.png",
+          "frames/run/up-left/stride_04.png",
+          "frames/run/up-left/stride_05.png",
+          "frames/run/up-left/stride_06.png",
+          "frames/run/up-left/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "frames/run/up/stride_00.png",
+          "frames/run/up/stride_01.png",
+          "frames/run/up/stride_02.png",
+          "frames/run/up/stride_03.png",
+          "frames/run/up/stride_04.png",
+          "frames/run/up/stride_05.png",
+          "frames/run/up/stride_06.png",
+          "frames/run/up/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "up-right": {
+        "frames": [
+          "frames/run/up-right/stride_00.png",
+          "frames/run/up-right/stride_01.png",
+          "frames/run/up-right/stride_02.png",
+          "frames/run/up-right/stride_03.png",
+          "frames/run/up-right/stride_04.png",
+          "frames/run/up-right/stride_05.png",
+          "frames/run/up-right/stride_06.png",
+          "frames/run/up-right/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "frames/run/right/stride_00.png",
+          "frames/run/right/stride_01.png",
+          "frames/run/right/stride_02.png",
+          "frames/run/right/stride_03.png",
+          "frames/run/right/stride_04.png",
+          "frames/run/right/stride_05.png",
+          "frames/run/right/stride_06.png",
+          "frames/run/right/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      },
+      "down-right": {
+        "frames": [
+          "frames/run/down-right/stride_00.png",
+          "frames/run/down-right/stride_01.png",
+          "frames/run/down-right/stride_02.png",
+          "frames/run/down-right/stride_03.png",
+          "frames/run/down-right/stride_04.png",
+          "frames/run/down-right/stride_05.png",
+          "frames/run/down-right/stride_06.png",
+          "frames/run/down-right/stride_07.png"
+        ],
+        "frameDuration": 65,
+        "frameDurations": [
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65,
+          65
+        ],
+        "loop": true
+      }
+    }
+  }
+}

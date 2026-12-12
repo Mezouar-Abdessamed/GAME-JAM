@@ -1,0 +1,129 @@
+filename,animation,direction_name,direction_code,frame,phase,duration_ms,previous_filename,next_filename
+abdesamed_walk_s_01.png,walk,South,s,01,Left heel contact,90,abdesamed_walk_s_08.png,abdesamed_walk_s_02.png
+abdesamed_walk_s_02.png,walk,South,s,02,Left loading,90,abdesamed_walk_s_01.png,abdesamed_walk_s_03.png
+abdesamed_walk_s_03.png,walk,South,s,03,Right passing,90,abdesamed_walk_s_02.png,abdesamed_walk_s_04.png
+abdesamed_walk_s_04.png,walk,South,s,04,Left heel rise,90,abdesamed_walk_s_03.png,abdesamed_walk_s_05.png
+abdesamed_walk_s_05.png,walk,South,s,05,Right heel contact,90,abdesamed_walk_s_04.png,abdesamed_walk_s_06.png
+abdesamed_walk_s_06.png,walk,South,s,06,Right loading,90,abdesamed_walk_s_05.png,abdesamed_walk_s_07.png
+abdesamed_walk_s_07.png,walk,South,s,07,Left passing,90,abdesamed_walk_s_06.png,abdesamed_walk_s_08.png
+abdesamed_walk_s_08.png,walk,South,s,08,Right heel rise,90,abdesamed_walk_s_07.png,abdesamed_walk_s_01.png
+abdesamed_walk_se_01.png,walk,South-East,se,01,Left heel contact,90,abdesamed_walk_se_08.png,abdesamed_walk_se_02.png
+abdesamed_walk_se_02.png,walk,South-East,se,02,Left loading,90,abdesamed_walk_se_01.png,abdesamed_walk_se_03.png
+abdesamed_walk_se_03.png,walk,South-East,se,03,Right passing,90,abdesamed_walk_se_02.png,abdesamed_walk_se_04.png
+abdesamed_walk_se_04.png,walk,South-East,se,04,Left heel rise,90,abdesamed_walk_se_03.png,abdesamed_walk_se_05.png
+abdesamed_walk_se_05.png,walk,South-East,se,05,Right heel contact,90,abdesamed_walk_se_04.png,abdesamed_walk_se_06.png
+abdesamed_walk_se_06.png,walk,South-East,se,06,Right loading,90,abdesamed_walk_se_05.png,abdesamed_walk_se_07.png
+abdesamed_walk_se_07.png,walk,South-East,se,07,Left passing,90,abdesamed_walk_se_06.png,abdesamed_walk_se_08.png
+abdesamed_walk_se_08.png,walk,South-East,se,08,Right heel rise,90,abdesamed_walk_se_07.png,abdesamed_walk_se_01.png
+abdesamed_walk_e_01.png,walk,East,e,01,Left heel contact,90,abdesamed_walk_e_08.png,abdesamed_walk_e_02.png
+abdesamed_walk_e_02.png,walk,East,e,02,Left loading,90,abdesamed_walk_e_01.png,abdesamed_walk_e_03.png
+abdesamed_walk_e_03.png,walk,East,e,03,Right passing,90,abdesamed_walk_e_02.png,abdesamed_walk_e_04.png
+abdesamed_walk_e_04.png,walk,East,e,04,Left heel rise,90,abdesamed_walk_e_03.png,abdesamed_walk_e_05.png
+abdesamed_walk_e_05.png,walk,East,e,05,Right heel contact,90,abdesamed_walk_e_04.png,abdesamed_walk_e_06.png
+abdesamed_walk_e_06.png,walk,East,e,06,Right loading,90,abdesamed_walk_e_05.png,abdesamed_walk_e_07.png
+abdesamed_walk_e_07.png,walk,East,e,07,Left passing,90,abdesamed_walk_e_06.png,abdesamed_walk_e_08.png
+abdesamed_walk_e_08.png,walk,East,e,08,Right heel rise,90,abdesamed_walk_e_07.png,abdesamed_walk_e_01.png
+abdesamed_walk_ne_01.png,walk,North-East,ne,01,Left heel contact,90,abdesamed_walk_ne_08.png,abdesamed_walk_ne_02.png
+abdesamed_walk_ne_02.png,walk,North-East,ne,02,Left loading,90,abdesamed_walk_ne_01.png,abdesamed_walk_ne_03.png
+abdesamed_walk_ne_03.png,walk,North-East,ne,03,Right passing,90,abdesamed_walk_ne_02.png,abdesamed_walk_ne_04.png
+abdesamed_walk_ne_04.png,walk,North-East,ne,04,Left heel rise,90,abdesamed_walk_ne_03.png,abdesamed_walk_ne_05.png
+abdesamed_walk_ne_05.png,walk,North-East,ne,05,Right heel contact,90,abdesamed_walk_ne_04.png,abdesamed_walk_ne_06.png
+abdesamed_walk_ne_06.png,walk,North-East,ne,06,Right loading,90,abdesamed_walk_ne_05.png,abdesamed_walk_ne_07.png
+abdesamed_walk_ne_07.png,walk,North-East,ne,07,Left passing,90,abdesamed_walk_ne_06.png,abdesamed_walk_ne_08.png
+abdesamed_walk_ne_08.png,walk,North-East,ne,08,Right heel rise,90,abdesamed_walk_ne_07.png,abdesamed_walk_ne_01.png
+abdesamed_walk_n_01.png,walk,North,n,01,Left heel contact,90,abdesamed_walk_n_08.png,abdesamed_walk_n_02.png
+abdesamed_walk_n_02.png,walk,North,n,02,Left loading,90,abdesamed_walk_n_01.png,abdesamed_walk_n_03.png
+abdesamed_walk_n_03.png,walk,North,n,03,Right passing,90,abdesamed_walk_n_02.png,abdesamed_walk_n_04.png
+abdesamed_walk_n_04.png,walk,North,n,04,Left heel rise,90,abdesamed_walk_n_03.png,abdesamed_walk_n_05.png
+abdesamed_walk_n_05.png,walk,North,n,05,Right heel contact,90,abdesamed_walk_n_04.png,abdesamed_walk_n_06.png
+abdesamed_walk_n_06.png,walk,North,n,06,Right loading,90,abdesamed_walk_n_05.png,abdesamed_walk_n_07.png
+abdesamed_walk_n_07.png,walk,North,n,07,Left passing,90,abdesamed_walk_n_06.png,abdesamed_walk_n_08.png
+abdesamed_walk_n_08.png,walk,North,n,08,Right heel rise,90,abdesamed_walk_n_07.png,abdesamed_walk_n_01.png
+abdesamed_walk_nw_01.png,walk,North-West,nw,01,Left heel contact,90,abdesamed_walk_nw_08.png,abdesamed_walk_nw_02.png
+abdesamed_walk_nw_02.png,walk,North-West,nw,02,Left loading,90,abdesamed_walk_nw_01.png,abdesamed_walk_nw_03.png
+abdesamed_walk_nw_03.png,walk,North-West,nw,03,Right passing,90,abdesamed_walk_nw_02.png,abdesamed_walk_nw_04.png
+abdesamed_walk_nw_04.png,walk,North-West,nw,04,Left heel rise,90,abdesamed_walk_nw_03.png,abdesamed_walk_nw_05.png
+abdesamed_walk_nw_05.png,walk,North-West,nw,05,Right heel contact,90,abdesamed_walk_nw_04.png,abdesamed_walk_nw_06.png
+abdesamed_walk_nw_06.png,walk,North-West,nw,06,Right loading,90,abdesamed_walk_nw_05.png,abdesamed_walk_nw_07.png
+abdesamed_walk_nw_07.png,walk,North-West,nw,07,Left passing,90,abdesamed_walk_nw_06.png,abdesamed_walk_nw_08.png
+abdesamed_walk_nw_08.png,walk,North-West,nw,08,Right heel rise,90,abdesamed_walk_nw_07.png,abdesamed_walk_nw_01.png
+abdesamed_walk_w_01.png,walk,West,w,01,Left heel contact,90,abdesamed_walk_w_08.png,abdesamed_walk_w_02.png
+abdesamed_walk_w_02.png,walk,West,w,02,Left loading,90,abdesamed_walk_w_01.png,abdesamed_walk_w_03.png
+abdesamed_walk_w_03.png,walk,West,w,03,Right passing,90,abdesamed_walk_w_02.png,abdesamed_walk_w_04.png
+abdesamed_walk_w_04.png,walk,West,w,04,Left heel rise,90,abdesamed_walk_w_03.png,abdesamed_walk_w_05.png
+abdesamed_walk_w_05.png,walk,West,w,05,Right heel contact,90,abdesamed_walk_w_04.png,abdesamed_walk_w_06.png
+abdesamed_walk_w_06.png,walk,West,w,06,Right loading,90,abdesamed_walk_w_05.png,abdesamed_walk_w_07.png
+abdesamed_walk_w_07.png,walk,West,w,07,Left passing,90,abdesamed_walk_w_06.png,abdesamed_walk_w_08.png
+abdesamed_walk_w_08.png,walk,West,w,08,Right heel rise,90,abdesamed_walk_w_07.png,abdesamed_walk_w_01.png
+abdesamed_walk_sw_01.png,walk,South-West,sw,01,Left heel contact,90,abdesamed_walk_sw_08.png,abdesamed_walk_sw_02.png
+abdesamed_walk_sw_02.png,walk,South-West,sw,02,Left loading,90,abdesamed_walk_sw_01.png,abdesamed_walk_sw_03.png
+abdesamed_walk_sw_03.png,walk,South-West,sw,03,Right passing,90,abdesamed_walk_sw_02.png,abdesamed_walk_sw_04.png
+abdesamed_walk_sw_04.png,walk,South-West,sw,04,Left heel rise,90,abdesamed_walk_sw_03.png,abdesamed_walk_sw_05.png
+abdesamed_walk_sw_05.png,walk,South-West,sw,05,Right heel contact,90,abdesamed_walk_sw_04.png,abdesamed_walk_sw_06.png
+abdesamed_walk_sw_06.png,walk,South-West,sw,06,Right loading,90,abdesamed_walk_sw_05.png,abdesamed_walk_sw_07.png
+abdesamed_walk_sw_07.png,walk,South-West,sw,07,Left passing,90,abdesamed_walk_sw_06.png,abdesamed_walk_sw_08.png
+abdesamed_walk_sw_08.png,walk,South-West,sw,08,Right heel rise,90,abdesamed_walk_sw_07.png,abdesamed_walk_sw_01.png
+abdesamed_run_s_01.png,run,South,s,01,Left initial contact,65,abdesamed_run_s_08.png,abdesamed_run_s_02.png
+abdesamed_run_s_02.png,run,South,s,02,Left compression,65,abdesamed_run_s_01.png,abdesamed_run_s_03.png
+abdesamed_run_s_03.png,run,South,s,03,Left push-off,65,abdesamed_run_s_02.png,abdesamed_run_s_04.png
+abdesamed_run_s_04.png,run,South,s,04,Flight toward right contact,65,abdesamed_run_s_03.png,abdesamed_run_s_05.png
+abdesamed_run_s_05.png,run,South,s,05,Right initial contact,65,abdesamed_run_s_04.png,abdesamed_run_s_06.png
+abdesamed_run_s_06.png,run,South,s,06,Right compression,65,abdesamed_run_s_05.png,abdesamed_run_s_07.png
+abdesamed_run_s_07.png,run,South,s,07,Right push-off,65,abdesamed_run_s_06.png,abdesamed_run_s_08.png
+abdesamed_run_s_08.png,run,South,s,08,Flight toward left contact,65,abdesamed_run_s_07.png,abdesamed_run_s_01.png
+abdesamed_run_se_01.png,run,South-East,se,01,Left initial contact,65,abdesamed_run_se_08.png,abdesamed_run_se_02.png
+abdesamed_run_se_02.png,run,South-East,se,02,Left compression,65,abdesamed_run_se_01.png,abdesamed_run_se_03.png
+abdesamed_run_se_03.png,run,South-East,se,03,Left push-off,65,abdesamed_run_se_02.png,abdesamed_run_se_04.png
+abdesamed_run_se_04.png,run,South-East,se,04,Flight toward right contact,65,abdesamed_run_se_03.png,abdesamed_run_se_05.png
+abdesamed_run_se_05.png,run,South-East,se,05,Right initial contact,65,abdesamed_run_se_04.png,abdesamed_run_se_06.png
+abdesamed_run_se_06.png,run,South-East,se,06,Right compression,65,abdesamed_run_se_05.png,abdesamed_run_se_07.png
+abdesamed_run_se_07.png,run,South-East,se,07,Right push-off,65,abdesamed_run_se_06.png,abdesamed_run_se_08.png
+abdesamed_run_se_08.png,run,South-East,se,08,Flight toward left contact,65,abdesamed_run_se_07.png,abdesamed_run_se_01.png
+abdesamed_run_e_01.png,run,East,e,01,Left initial contact,65,abdesamed_run_e_08.png,abdesamed_run_e_02.png
+abdesamed_run_e_02.png,run,East,e,02,Left compression,65,abdesamed_run_e_01.png,abdesamed_run_e_03.png
+abdesamed_run_e_03.png,run,East,e,03,Left push-off,65,abdesamed_run_e_02.png,abdesamed_run_e_04.png
+abdesamed_run_e_04.png,run,East,e,04,Flight toward right contact,65,abdesamed_run_e_03.png,abdesamed_run_e_05.png
+abdesamed_run_e_05.png,run,East,e,05,Right initial contact,65,abdesamed_run_e_04.png,abdesamed_run_e_06.png
+abdesamed_run_e_06.png,run,East,e,06,Right compression,65,abdesamed_run_e_05.png,abdesamed_run_e_07.png
+abdesamed_run_e_07.png,run,East,e,07,Right push-off,65,abdesamed_run_e_06.png,abdesamed_run_e_08.png
+abdesamed_run_e_08.png,run,East,e,08,Flight toward left contact,65,abdesamed_run_e_07.png,abdesamed_run_e_01.png
+abdesamed_run_ne_01.png,run,North-East,ne,01,Left initial contact,65,abdesamed_run_ne_08.png,abdesamed_run_ne_02.png
+abdesamed_run_ne_02.png,run,North-East,ne,02,Left compression,65,abdesamed_run_ne_01.png,abdesamed_run_ne_03.png
+abdesamed_run_ne_03.png,run,North-East,ne,03,Left push-off,65,abdesamed_run_ne_02.png,abdesamed_run_ne_04.png
+abdesamed_run_ne_04.png,run,North-East,ne,04,Flight toward right contact,65,abdesamed_run_ne_03.png,abdesamed_run_ne_05.png
+abdesamed_run_ne_05.png,run,North-East,ne,05,Right initial contact,65,abdesamed_run_ne_04.png,abdesamed_run_ne_06.png
+abdesamed_run_ne_06.png,run,North-East,ne,06,Right compression,65,abdesamed_run_ne_05.png,abdesamed_run_ne_07.png
+abdesamed_run_ne_07.png,run,North-East,ne,07,Right push-off,65,abdesamed_run_ne_06.png,abdesamed_run_ne_08.png
+abdesamed_run_ne_08.png,run,North-East,ne,08,Flight toward left contact,65,abdesamed_run_ne_07.png,abdesamed_run_ne_01.png
+abdesamed_run_n_01.png,run,North,n,01,Left initial contact,65,abdesamed_run_n_08.png,abdesamed_run_n_02.png
+abdesamed_run_n_02.png,run,North,n,02,Left compression,65,abdesamed_run_n_01.png,abdesamed_run_n_03.png
+abdesamed_run_n_03.png,run,North,n,03,Left push-off,65,abdesamed_run_n_02.png,abdesamed_run_n_04.png
+abdesamed_run_n_04.png,run,North,n,04,Flight toward right contact,65,abdesamed_run_n_03.png,abdesamed_run_n_05.png
+abdesamed_run_n_05.png,run,North,n,05,Right initial contact,65,abdesamed_run_n_04.png,abdesamed_run_n_06.png
+abdesamed_run_n_06.png,run,North,n,06,Right compression,65,abdesamed_run_n_05.png,abdesamed_run_n_07.png
+abdesamed_run_n_07.png,run,North,n,07,Right push-off,65,abdesamed_run_n_06.png,abdesamed_run_n_08.png
+abdesamed_run_n_08.png,run,North,n,08,Flight toward left contact,65,abdesamed_run_n_07.png,abdesamed_run_n_01.png
+abdesamed_run_nw_01.png,run,North-West,nw,01,Left initial contact,65,abdesamed_run_nw_08.png,abdesamed_run_nw_02.png
+abdesamed_run_nw_02.png,run,North-West,nw,02,Left compression,65,abdesamed_run_nw_01.png,abdesamed_run_nw_03.png
+abdesamed_run_nw_03.png,run,North-West,nw,03,Left push-off,65,abdesamed_run_nw_02.png,abdesamed_run_nw_04.png
+abdesamed_run_nw_04.png,run,North-West,nw,04,Flight toward right contact,65,abdesamed_run_nw_03.png,abdesamed_run_nw_05.png
+abdesamed_run_nw_05.png,run,North-West,nw,05,Right initial contact,65,abdesamed_run_nw_04.png,abdesamed_run_nw_06.png
+abdesamed_run_nw_06.png,run,North-West,nw,06,Right compression,65,abdesamed_run_nw_05.png,abdesamed_run_nw_07.png
+abdesamed_run_nw_07.png,run,North-West,nw,07,Right push-off,65,abdesamed_run_nw_06.png,abdesamed_run_nw_08.png
+abdesamed_run_nw_08.png,run,North-West,nw,08,Flight toward left contact,65,abdesamed_run_nw_07.png,abdesamed_run_nw_01.png
+abdesamed_run_w_01.png,run,West,w,01,Left initial contact,65,abdesamed_run_w_08.png,abdesamed_run_w_02.png
+abdesamed_run_w_02.png,run,West,w,02,Left compression,65,abdesamed_run_w_01.png,abdesamed_run_w_03.png
+abdesamed_run_w_03.png,run,West,w,03,Left push-off,65,abdesamed_run_w_02.png,abdesamed_run_w_04.png
+abdesamed_run_w_04.png,run,West,w,04,Flight toward right contact,65,abdesamed_run_w_03.png,abdesamed_run_w_05.png
+abdesamed_run_w_05.png,run,West,w,05,Right initial contact,65,abdesamed_run_w_04.png,abdesamed_run_w_06.png
+abdesamed_run_w_06.png,run,West,w,06,Right compression,65,abdesamed_run_w_05.png,abdesamed_run_w_07.png
+abdesamed_run_w_07.png,run,West,w,07,Right push-off,65,abdesamed_run_w_06.png,abdesamed_run_w_08.png
+abdesamed_run_w_08.png,run,West,w,08,Flight toward left contact,65,abdesamed_run_w_07.png,abdesamed_run_w_01.png
+abdesamed_run_sw_01.png,run,South-West,sw,01,Left initial contact,65,abdesamed_run_sw_08.png,abdesamed_run_sw_02.png
+abdesamed_run_sw_02.png,run,South-West,sw,02,Left compression,65,abdesamed_run_sw_01.png,abdesamed_run_sw_03.png
+abdesamed_run_sw_03.png,run,South-West,sw,03,Left push-off,65,abdesamed_run_sw_02.png,abdesamed_run_sw_04.png
+abdesamed_run_sw_04.png,run,South-West,sw,04,Flight toward right contact,65,abdesamed_run_sw_03.png,abdesamed_run_sw_05.png
+abdesamed_run_sw_05.png,run,South-West,sw,05,Right initial contact,65,abdesamed_run_sw_04.png,abdesamed_run_sw_06.png
+abdesamed_run_sw_06.png,run,South-West,sw,06,Right compression,65,abdesamed_run_sw_05.png,abdesamed_run_sw_07.png
+abdesamed_run_sw_07.png,run,South-West,sw,07,Right push-off,65,abdesamed_run_sw_06.png,abdesamed_run_sw_08.png
+abdesamed_run_sw_08.png,run,South-West,sw,08,Flight toward left contact,65,abdesamed_run_sw_07.png,abdesamed_run_sw_01.png

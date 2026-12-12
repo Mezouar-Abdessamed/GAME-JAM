@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yasser Sprite Test</title><link rel="stylesheet" href="./styles.css"></head>
+<body><main><h1>Yasser <span>Resonance Mage / Disruptor</span></h1>
+<section class="stage"><canvas id="canvas" width="384" height="384" aria-label="Yasser sprite animation"></canvas><p id="status">Loading assets…</p></section>
+<section class="controls">
+<label>Direction<select id="direction"></select></label><label>Animation<select id="animation"></select></label>
+<label>Layered effect<select id="effect"><option value="">None</option><option value="sonic_break">Sonic Break effects</option><option value="last_echo">Last Echo effects</option><option value="particles">Particles</option></select></label>
+<label>Speed <input id="speed" type="range" min="0.4" max="2.5" step="0.1" value="1"><output id="speedValue">1.0×</output></label>
+<button id="restart">Restart</button><button id="pause">Pause</button></section>
+<p class="hint">This demo plays the individual transparent PNG frames listed in sprites.json. Start the folder with a local web server; browser modules and fetch do not run reliably from file://.</p>
+</main><script type="module">
+import { Yasser } from "./yasser.js";
+const canvas=document.querySelector("#canvas"),ctx=canvas.getContext("2d");
+const status=document.querySelector("#status"),dir=document.querySelector("#direction"),anim=document.querySelector("#animation"),effect=document.querySelector("#effect");
+const speed=document.querySelector("#speed"),speedValue=document.querySelector("#speedValue");
+const y=new Yasser({basePath:"./",onError:e=>{status.textContent=e.message;console.error(e)}});
+await y.load();
+for(const d of y.manifest.directions){const o=document.createElement("option");o.value=d;o.textContent=d;dir.append(o)}
+for(const a of Object.keys(y.manifest.animations)){const o=document.createElement("option");o.value=a;o.textContent=a.replaceAll("_"," ");anim.append(o)}
+dir.addEventListener("change",()=>y.setDirection(dir.value));
+anim.addEventListener("change",()=>y.setAnimation(anim.value));
+speed.addEventListener("input",()=>{y.setSpeed(Number(speed.value));speedValue.value=Number(speed.value).toFixed(1)+"×"});
+document.querySelector("#restart").addEventListener("click",()=>y.setAnimation(anim.value,true).play());
+document.querySelector("#pause").addEventListener("click",e=>{if(y.playing){y.pause();e.target.textContent="Play"}else{y.play();e.target.textContent="Pause"}});
+let last=0;function loop(now){const dt=Math.min(100,now-last);last=now;y.update(dt);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.fillStyle="#111a28";ctx.fillRect(0,0,canvas.width,canvas.height);y.draw(ctx,128,128,128,128);if(effect.value)y.drawEffect(ctx,effect.value,Math.floor(now/240)%y.manifest.effects[effect.value].frames.length,128,128,128,128);const s=y.state;status.textContent=`${s.animation} / ${s.direction} · ${s.frameIndex+1}/${s.frameCount} frames`;requestAnimationFrame(loop)}requestAnimationFrame(loop);
+</script></body></html>

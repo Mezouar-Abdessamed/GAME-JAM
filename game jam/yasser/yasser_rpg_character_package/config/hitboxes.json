@@ -1,0 +1,24 @@
+{
+  "characterId": "yasser",
+  "status": "UNCONFIGURED — no hitbox measurements or gameplay collision data in source pack",
+  "hurtboxes": [],
+  "attackHitboxes": [],
+  "collisionBoxes": [],
+  "schemaExample": {
+    "id": "example_only_not_active",
+    "animation": "light_attack",
+    "activeFrames": [
+      2,
+      3
+    ],
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0,
+    "damage": null
+  },
+  "notes": [
+    "The schema example is documentation only and is not an active hitbox.",
+    "Measure hitboxes against the final in-game sprite scale."
+  ]
+}

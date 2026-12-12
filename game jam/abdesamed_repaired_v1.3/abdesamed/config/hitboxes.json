@@ -1,0 +1,11 @@
+{
+  "characterId": "abdesamed",
+  "coordinateSpace": "160x160 frame pixels",
+  "hurtbox": null,
+  "collisionBox": null,
+  "attacks": [],
+  "status": "not_configured",
+  "notes": [
+    "No hitbox geometry or activation-frame data supplied. Must be authored and playtested in-game."
+  ]
+}

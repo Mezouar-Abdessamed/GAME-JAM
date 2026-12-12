@@ -1,0 +1,16 @@
+{
+  "characterId": "manar_crimson_bloom",
+  "status": "UNASSIGNED — source package contains no canonical character stats",
+  "values": {
+    "maxHp": null,
+    "maxMana": null,
+    "attack": null,
+    "defense": null,
+    "movementSpeed": null,
+    "jumpVelocity": null,
+    "gravity": null,
+    "criticalChance": null,
+    "criticalMultiplier": null
+  },
+  "notes": "Null values are intentional. Do not treat combat_data.template.json illustrative values as canonical RPG balance."
+}

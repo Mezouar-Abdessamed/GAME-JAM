@@ -1,0 +1,86 @@
+{
+  "characterId": "manar_crimson_bloom",
+  "status": "PARTIAL_SINGLE_ORIENTATION",
+  "facings": {
+    "left": {
+      "source": "MISSING",
+      "mirrorFallbackAllowed": false
+    },
+    "right": {
+      "source": "MISSING_INDEPENDENT_ART",
+      "mirrorFallbackAllowed": false
+    }
+  },
+  "availableSingleViewAnimations": [
+    "idle",
+    "walking",
+    "running",
+    "jump",
+    "land",
+    "turn",
+    "light_attack",
+    "heavy_attack",
+    "hurt",
+    "knockback",
+    "knockdown",
+    "get_up",
+    "victory",
+    "crimson_petals",
+    "roses_embrace",
+    "thorn_prison",
+    "rose_vine_attack_generated",
+    "damage_recovery_generated"
+  ],
+  "movement": {
+    "walkSpeed": 2.2,
+    "runSpeed": 4.4,
+    "jumpVelocity": null,
+    "gravity": null
+  },
+  "moves": {
+    "light_attack": {
+      "animation": "light_attack",
+      "damage": null,
+      "hitboxes": null
+    },
+    "heavy_attack": {
+      "animation": "heavy_attack",
+      "damage": null,
+      "hitboxes": null
+    },
+    "special_1": {
+      "animation": "crimson_petals",
+      "damage": null,
+      "hitboxes": null
+    },
+    "special_2": {
+      "animation": "roses_embrace",
+      "damage": null,
+      "hitboxes": null
+    },
+    "special_3": {
+      "animation": "thorn_prison",
+      "damage": null,
+      "hitboxes": null
+    }
+  },
+  "states": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "rise",
+    "fall",
+    "land",
+    "attack",
+    "block",
+    "dodge",
+    "hurt",
+    "knockback",
+    "knockdown",
+    "get_up",
+    "death",
+    "victory"
+  ],
+  "notes": "combat_data.template.json is illustrative only; its timing/hitboxes are not accepted as production data."
+}

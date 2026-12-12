@@ -1,0 +1,108 @@
+{
+  "characterId": "abdesamed",
+  "name": "Abdesamed",
+  "alias": "Frostbound",
+  "version": "1.3.0",
+  "frameSize": {
+    "width": 160,
+    "height": 160
+  },
+  "coordinateConvention": {
+    "origin": "bottom-center",
+    "pivot": [
+      80,
+      150
+    ],
+    "groundLine": 150,
+    "note": "Provisional shared frame convention; verify per frame in art review."
+  },
+  "overworld": {
+    "directions": [
+      "up",
+      "up-right",
+      "right",
+      "down-right",
+      "down",
+      "down-left",
+      "left",
+      "up-left"
+    ],
+    "availableActions": [
+      "idle",
+      "walk",
+      "run",
+      "attack",
+      "skill1_ice_crown",
+      "skill2_hollow_dream",
+      "hurt",
+      "die"
+    ],
+    "missingActions": [
+      "turn",
+      "jump",
+      "land",
+      "interact",
+      "talk",
+      "pickup"
+    ],
+    "frameCountsPerDirection": {
+      "idle": 8,
+      "walk": 13,
+      "run": 8,
+      "attack": 13,
+      "hurt": 11,
+      "die": 10,
+      "skill1_ice_crown": 17,
+      "skill2_hollow_dream": 17
+    },
+    "frameSynthesis": "Run uses procedural stride frames; other expanded clips use shape interpolation.",
+    "loopingActions": [
+      "idle",
+      "walk",
+      "run"
+    ],
+    "oneShotActions": [
+      "attack",
+      "hurt",
+      "die",
+      "skill1_ice_crown",
+      "skill2_hollow_dream"
+    ]
+  },
+  "combat": {
+    "facings": [
+      "left",
+      "right"
+    ],
+    "requiredActions": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "rise",
+      "fall",
+      "land",
+      "light_attack",
+      "heavy_attack",
+      "combo_1",
+      "combo_2",
+      "combo_3",
+      "special_1",
+      "special_2",
+      "special_3",
+      "block",
+      "dodge",
+      "roll",
+      "hurt",
+      "knockback",
+      "knockdown",
+      "get_up",
+      "death",
+      "victory",
+      "combat_entrance",
+      "combat_exit"
+    ],
+    "availableActions": []
+  },
+  "status": "expanded_top_down_key_pose_animation; side_combat_and_missing_actions_incomplete"
+}

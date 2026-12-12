@@ -1,0 +1,7 @@
+{
+  "name": "yasser-rpg-character-package",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-native Yasser RPG package with original top-down assets, combat key-pose prototype, static pose references and modular runtime"
+}

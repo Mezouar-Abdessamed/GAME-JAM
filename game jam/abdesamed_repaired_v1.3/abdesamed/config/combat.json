@@ -1,0 +1,12 @@
+{
+  "characterId": "abdesamed",
+  "status": "not_arted",
+  "facing": [
+    "left",
+    "right"
+  ],
+  "animations": {},
+  "notes": [
+    "No side-view combat animation frames exist in the source archive. Do not map top-down directional frames to combat states."
+  ]
+}

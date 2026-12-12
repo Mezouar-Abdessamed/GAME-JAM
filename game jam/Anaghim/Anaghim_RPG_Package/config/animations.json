@@ -1,0 +1,355 @@
+{
+  "idle": {
+    "down": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down",
+      "facing": null,
+      "frames": [
+        "frames/idle/down/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "down-left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-left",
+      "facing": null,
+      "frames": [
+        "frames/idle/down-left/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "left",
+      "facing": null,
+      "frames": [
+        "frames/idle/left/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "up-left": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-left",
+      "facing": null,
+      "frames": [
+        "frames/idle/up-left/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "up": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up",
+      "facing": null,
+      "frames": [
+        "frames/idle/up/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "up-right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "up-right",
+      "facing": null,
+      "frames": [
+        "frames/idle/up-right/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "right",
+      "facing": null,
+      "frames": [
+        "frames/idle/right/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    },
+    "down-right": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "down-right",
+      "facing": null,
+      "frames": [
+        "frames/idle/down-right/frame_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 500,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "complete",
+      "notes": "Single still pose; direction-specific idle illustration."
+    }
+  },
+  "walk": {
+    "side": {
+      "mode": "combat",
+      "action": "walk",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/walk/side/frame_00.png",
+        "frames/walk/side/frame_01.png",
+        "frames/walk/side/frame_02.png",
+        "frames/walk/side/frame_03.png",
+        "frames/walk/side/frame_04.png",
+        "frames/walk/side/frame_05.png",
+        "frames/walk/side/frame_06.png",
+        "frames/walk/side/frame_07.png",
+        "frames/walk/side/frame_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 120,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "run": {
+    "side": {
+      "mode": "combat",
+      "action": "run",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/run/side/frame_00.png",
+        "frames/run/side/frame_01.png",
+        "frames/run/side/frame_02.png",
+        "frames/run/side/frame_03.png",
+        "frames/run/side/frame_04.png",
+        "frames/run/side/frame_05.png",
+        "frames/run/side/frame_06.png",
+        "frames/run/side/frame_07.png",
+        "frames/run/side/frame_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 120,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "attack": {
+    "side": {
+      "mode": "combat",
+      "action": "attack",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/attack/side/frame_00.png",
+        "frames/attack/side/frame_01.png",
+        "frames/attack/side/frame_02.png",
+        "frames/attack/side/frame_03.png",
+        "frames/attack/side/frame_04.png",
+        "frames/attack/side/frame_05.png",
+        "frames/attack/side/frame_06.png",
+        "frames/attack/side/frame_07.png",
+        "frames/attack/side/frame_08.png",
+        "frames/attack/side/frame_09.png"
+      ],
+      "frameCount": 10,
+      "frameDurationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "sonic_break": {
+    "side": {
+      "mode": "combat",
+      "action": "sonic_break",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/sonic_break/side/frame_00.png",
+        "frames/sonic_break/side/frame_01.png",
+        "frames/sonic_break/side/frame_02.png",
+        "frames/sonic_break/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "last_echo": {
+    "side": {
+      "mode": "combat",
+      "action": "last_echo",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/last_echo/side/frame_00.png",
+        "frames/last_echo/side/frame_01.png",
+        "frames/last_echo/side/frame_02.png",
+        "frames/last_echo/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "hurt": {
+    "side": {
+      "mode": "combat",
+      "action": "hurt",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/hurt/side/frame_00.png",
+        "frames/hurt/side/frame_01.png",
+        "frames/hurt/side/frame_02.png",
+        "frames/hurt/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 180,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  },
+  "die": {
+    "side": {
+      "mode": "combat",
+      "action": "die",
+      "direction": null,
+      "facing": "right",
+      "frames": [
+        "frames/die/side/frame_00.png",
+        "frames/die/side/frame_01.png",
+        "frames/die/side/frame_02.png",
+        "frames/die/side/frame_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 180,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 120
+      },
+      "groundLine": 128,
+      "sourceType": "authored",
+      "status": "partial",
+      "notes": "Existing side-view source sequence; direction coverage and full action requirements remain incomplete."
+    }
+  }
+}

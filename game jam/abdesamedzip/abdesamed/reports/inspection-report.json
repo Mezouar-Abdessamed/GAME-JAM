@@ -1,0 +1,249 @@
+{
+  "character": "Abdesamed / Frostbound",
+  "archive": {
+    "entries": 384,
+    "png_files": 379,
+    "frame_png_files": 376,
+    "total_uncompressed_bytes": 12505735
+  },
+  "inspection_date": "2026-12-11",
+  "status": "PARTIAL \u2014 useful top-down source pack; not a complete dual-mode production character",
+  "image_validation": {
+    "frame_dimensions": "160x160 for all 376 frames",
+    "frame_color_mode": "RGBA for all PNGs",
+    "transparent_pixels_present": "all 376 frame PNGs",
+    "manifest_frame_paths_missing": 0,
+    "exact_duplicate_frames_within_animation_direction_sequences": 80,
+    "unique_frames_by_animation_direction": {
+      "skill1_ice_crown/up": 5,
+      "skill1_ice_crown/up-right": 5,
+      "skill1_ice_crown/right": 5,
+      "skill1_ice_crown/down-right": 5,
+      "skill1_ice_crown/down": 5,
+      "skill1_ice_crown/down-left": 5,
+      "skill1_ice_crown/left": 5,
+      "skill1_ice_crown/up-left": 5,
+      "die/up": 3,
+      "die/up-right": 3,
+      "die/right": 3,
+      "die/down-right": 3,
+      "die/down": 3,
+      "die/down-left": 3,
+      "die/left": 3,
+      "die/up-left": 3,
+      "idle/up": 4,
+      "idle/up-right": 4,
+      "idle/right": 4,
+      "idle/down-right": 4,
+      "idle/down": 4,
+      "idle/down-left": 4,
+      "idle/left": 4,
+      "idle/up-left": 4,
+      "skill2_hollow_dream/up": 5,
+      "skill2_hollow_dream/up-right": 5,
+      "skill2_hollow_dream/right": 5,
+      "skill2_hollow_dream/down-right": 5,
+      "skill2_hollow_dream/down": 5,
+      "skill2_hollow_dream/down-left": 5,
+      "skill2_hollow_dream/left": 5,
+      "skill2_hollow_dream/up-left": 5,
+      "attack/up": 5,
+      "attack/up-right": 5,
+      "attack/right": 5,
+      "attack/down-right": 5,
+      "attack/down": 5,
+      "attack/down-left": 5,
+      "attack/left": 5,
+      "attack/up-left": 5,
+      "hurt/up": 3,
+      "hurt/up-right": 3,
+      "hurt/right": 3,
+      "hurt/down-right": 3,
+      "hurt/down": 3,
+      "hurt/down-left": 3,
+      "hurt/left": 3,
+      "hurt/up-left": 3,
+      "walk/up": 6,
+      "walk/up-right": 6,
+      "walk/right": 6,
+      "walk/down-right": 6,
+      "walk/down": 6,
+      "walk/down-left": 6,
+      "walk/left": 6,
+      "walk/up-left": 6,
+      "run/up": 6,
+      "run/up-right": 6,
+      "run/right": 6,
+      "run/down-right": 6,
+      "run/down": 6,
+      "run/down-left": 6,
+      "run/left": 6,
+      "run/up-left": 6
+    }
+  },
+  "animations": {
+    "idle": {
+      "directions": 8,
+      "frames_per_direction": 4,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 4
+    },
+    "walk": {
+      "directions": 8,
+      "frames_per_direction": 6,
+      "frame_duration_ms": [
+        130
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 6
+    },
+    "run": {
+      "directions": 8,
+      "frames_per_direction": 6,
+      "frame_duration_ms": [
+        130
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 6
+    },
+    "attack": {
+      "directions": 8,
+      "frames_per_direction": 6,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 5
+    },
+    "skill1_ice_crown": {
+      "directions": 8,
+      "frames_per_direction": 8,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 5
+    },
+    "skill2_hollow_dream": {
+      "directions": 8,
+      "frames_per_direction": 8,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        true
+      ],
+      "unique_frames_min_per_direction": 5
+    },
+    "hurt": {
+      "directions": 8,
+      "frames_per_direction": 3,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        false
+      ],
+      "unique_frames_min_per_direction": 3
+    },
+    "die": {
+      "directions": 8,
+      "frames_per_direction": 6,
+      "frame_duration_ms": [
+        180
+      ],
+      "loop_values": [
+        false
+      ],
+      "unique_frames_min_per_direction": 3
+    }
+  },
+  "top_down_missing": [
+    "turn",
+    "jump",
+    "land",
+    "interact",
+    "talk",
+    "pickup"
+  ],
+  "side_scrolling_combat_missing": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "rise",
+    "fall",
+    "land",
+    "light_attack",
+    "heavy_attack",
+    "combo1",
+    "combo2",
+    "combo3",
+    "special1",
+    "special2",
+    "block",
+    "dodge",
+    "roll",
+    "hurt",
+    "knockback",
+    "knockdown",
+    "get_up",
+    "death",
+    "victory",
+    "combat_entrance",
+    "combat_exit"
+  ],
+  "other_missing_assets": [
+    "turn/interaction/talk/pickup art",
+    "dedicated side-view left/right art",
+    "separately authored attack combo art",
+    "jump/fall/landing art",
+    "block/dodge/knockback/knockdown/get-up art",
+    "skill and impact VFX separated as independent assets",
+    "weapon/equipment sprites and UI skill icons",
+    "audio files"
+  ],
+  "existing_nonframe_assets": [
+    "README.md",
+    "sprites.json",
+    "abdesamed.js",
+    "demo.html",
+    "styles.css",
+    "preview.png",
+    "atlases/abdesamed_key_pose_atlas.png",
+    "portraits/abdesamed_portrait.png"
+  ],
+  "tests": {
+    "manifest_json_parse": "PASS",
+    "all_manifest_paths_exist": "PASS",
+    "runtime_javascript_node_syntax": "PASS",
+    "browser_preview_manual_execution": "NOT RUN \u2014 requires serving over HTTP in a browser",
+    "visual_art_consistency": "NOT FULLY AUTOMATABLE \u2014 manual review required"
+  },
+  "quality_notes": [
+    "Source README states that multi-frame sequences were expanded from key poses using deterministic integer-pixel offsets/bobs; these are not hand-authored in-between frames.",
+    "Exact duplicate pixel frames occur within animation-direction sequences; some sequences therefore have fewer unique images than declared frames.",
+    "The source provides eight directions for all eight existing animation families, but those are top-down orientations, not side-view combat frames.",
+    "No numeric RPG stats, hitbox geometry, ability balance values, or original audio/equipment data were supplied; added config files leave unknown values null/empty rather than inventing them."
+  ],
+  "generated_additions": [
+    "config/*.json",
+    "runtime/*.js",
+    "preview/index.html",
+    "reports/inspection-report.json",
+    "reports/inspection-report.md"
+  ]
+}

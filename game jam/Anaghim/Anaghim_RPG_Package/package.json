@@ -1,0 +1,11 @@
+{
+  "name": "anaghim-rpg-character-assets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-based RPG character asset package and validation scaffold; artwork coverage is partial.",
+  "scripts": {
+    "test": "node tests/runtime-smoke.test.mjs"
+  },
+  "dependencies": {}
+}

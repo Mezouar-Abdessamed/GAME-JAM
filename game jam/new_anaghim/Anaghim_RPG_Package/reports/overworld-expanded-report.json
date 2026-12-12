@@ -1,0 +1,37 @@
+{
+  "status": "EXPANDED OVERWORLD PROTOTYPE",
+  "addedFrames": 192,
+  "addedActions": {
+    "jump": {
+      "directions": 8,
+      "framesPerDirection": 6,
+      "total": 48
+    },
+    "land": {
+      "directions": 8,
+      "framesPerDirection": 6,
+      "total": 48
+    },
+    "hurt": {
+      "directions": 8,
+      "framesPerDirection": 6,
+      "total": 48
+    },
+    "death": {
+      "directions": 8,
+      "framesPerDirection": 6,
+      "total": 48
+    }
+  },
+  "totalAdded": 192,
+  "method": "Pixel-preserving action transforms applied to each matching direction-specific original idle pose.",
+  "limitations": [
+    "Not hand-redrawn limb animation",
+    "Walk/run remain procedural bob/sway loops from prior revision",
+    "Production polish requires sprite artist redraw of feet, arms, hair and cloth"
+  ],
+  "validation": {
+    "allFrames128x128RGBA": true,
+    "allPathsPresent": true
+  }
+}

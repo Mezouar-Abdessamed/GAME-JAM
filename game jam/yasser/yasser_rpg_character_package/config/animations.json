@@ -1,0 +1,639 @@
+{
+  "idle": {
+    "down": {
+      "frames": [
+        "frames/idle/down/frame_00.png",
+        "frames/idle/down/frame_01.png",
+        "frames/idle/down/frame_02.png",
+        "frames/idle/down/frame_03.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "down-left": {
+      "frames": [
+        "frames/idle/down-left/frame_00.png",
+        "frames/idle/down-left/frame_01.png",
+        "frames/idle/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "left": {
+      "frames": [
+        "frames/idle/left/frame_00.png",
+        "frames/idle/left/frame_01.png",
+        "frames/idle/left/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "up-left": {
+      "frames": [
+        "frames/idle/up-left/frame_00.png",
+        "frames/idle/up-left/frame_01.png",
+        "frames/idle/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "up": {
+      "frames": [
+        "frames/idle/up/frame_00.png",
+        "frames/idle/up/frame_01.png",
+        "frames/idle/up/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "up-right": {
+      "frames": [
+        "frames/idle/up-right/frame_00.png",
+        "frames/idle/up-right/frame_01.png",
+        "frames/idle/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "right": {
+      "frames": [
+        "frames/idle/right/frame_00.png",
+        "frames/idle/right/frame_01.png",
+        "frames/idle/right/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    },
+    "down-right": {
+      "frames": [
+        "frames/idle/down-right/frame_00.png",
+        "frames/idle/down-right/frame_01.png",
+        "frames/idle/down-right/frame_02.png"
+      ],
+      "frameDurationMs": 150,
+      "loop": true,
+      "targetFrames": 6
+    }
+  },
+  "walk": {
+    "down": {
+      "frames": [
+        "frames/walk/down/frame_00.png",
+        "frames/walk/down/frame_01.png",
+        "frames/walk/down/frame_02.png",
+        "frames/walk/down/frame_03.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "down-left": {
+      "frames": [
+        "frames/walk/down-left/frame_00.png",
+        "frames/walk/down-left/frame_01.png",
+        "frames/walk/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "left": {
+      "frames": [
+        "frames/walk/left/frame_00.png",
+        "frames/walk/left/frame_01.png",
+        "frames/walk/left/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up-left": {
+      "frames": [
+        "frames/walk/up-left/frame_00.png",
+        "frames/walk/up-left/frame_01.png",
+        "frames/walk/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up": {
+      "frames": [
+        "frames/walk/up/frame_00.png",
+        "frames/walk/up/frame_01.png",
+        "frames/walk/up/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up-right": {
+      "frames": [
+        "frames/walk/up-right/frame_00.png",
+        "frames/walk/up-right/frame_01.png",
+        "frames/walk/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "right": {
+      "frames": [
+        "frames/walk/right/frame_00.png",
+        "frames/walk/right/frame_01.png",
+        "frames/walk/right/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "down-right": {
+      "frames": [
+        "frames/walk/down-right/frame_00.png",
+        "frames/walk/down-right/frame_01.png",
+        "frames/walk/down-right/frame_02.png"
+      ],
+      "frameDurationMs": 105,
+      "loop": true,
+      "targetFrames": 8
+    }
+  },
+  "run": {
+    "down": {
+      "frames": [
+        "frames/run/down/frame_00.png",
+        "frames/run/down/frame_01.png",
+        "frames/run/down/frame_02.png",
+        "frames/run/down/frame_03.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "down-left": {
+      "frames": [
+        "frames/run/down-left/frame_00.png",
+        "frames/run/down-left/frame_01.png",
+        "frames/run/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "left": {
+      "frames": [
+        "frames/run/left/frame_00.png",
+        "frames/run/left/frame_01.png",
+        "frames/run/left/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up-left": {
+      "frames": [
+        "frames/run/up-left/frame_00.png",
+        "frames/run/up-left/frame_01.png",
+        "frames/run/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up": {
+      "frames": [
+        "frames/run/up/frame_00.png",
+        "frames/run/up/frame_01.png",
+        "frames/run/up/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "up-right": {
+      "frames": [
+        "frames/run/up-right/frame_00.png",
+        "frames/run/up-right/frame_01.png",
+        "frames/run/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "right": {
+      "frames": [
+        "frames/run/right/frame_00.png",
+        "frames/run/right/frame_01.png",
+        "frames/run/right/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    },
+    "down-right": {
+      "frames": [
+        "frames/run/down-right/frame_00.png",
+        "frames/run/down-right/frame_01.png",
+        "frames/run/down-right/frame_02.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": true,
+      "targetFrames": 8
+    }
+  },
+  "attack": {
+    "down": {
+      "frames": [
+        "frames/attack/down/frame_00.png",
+        "frames/attack/down/frame_01.png",
+        "frames/attack/down/frame_02.png",
+        "frames/attack/down/frame_03.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "down-left": {
+      "frames": [
+        "frames/attack/down-left/frame_00.png",
+        "frames/attack/down-left/frame_01.png",
+        "frames/attack/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "left": {
+      "frames": [
+        "frames/attack/left/frame_00.png",
+        "frames/attack/left/frame_01.png",
+        "frames/attack/left/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "up-left": {
+      "frames": [
+        "frames/attack/up-left/frame_00.png",
+        "frames/attack/up-left/frame_01.png",
+        "frames/attack/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "up": {
+      "frames": [
+        "frames/attack/up/frame_00.png",
+        "frames/attack/up/frame_01.png",
+        "frames/attack/up/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "up-right": {
+      "frames": [
+        "frames/attack/up-right/frame_00.png",
+        "frames/attack/up-right/frame_01.png",
+        "frames/attack/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "right": {
+      "frames": [
+        "frames/attack/right/frame_00.png",
+        "frames/attack/right/frame_01.png",
+        "frames/attack/right/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    },
+    "down-right": {
+      "frames": [
+        "frames/attack/down-right/frame_00.png",
+        "frames/attack/down-right/frame_01.png",
+        "frames/attack/down-right/frame_02.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "targetFrames": 6
+    }
+  },
+  "sonic_break": {
+    "down": {
+      "frames": [
+        "frames/sonic_break/down/frame_00.png",
+        "frames/sonic_break/down/frame_01.png",
+        "frames/sonic_break/down/frame_02.png",
+        "frames/sonic_break/down/frame_03.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "down-left": {
+      "frames": [
+        "frames/sonic_break/down-left/frame_00.png",
+        "frames/sonic_break/down-left/frame_01_keypose.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "left": {
+      "frames": [
+        "frames/sonic_break/left/frame_00.png",
+        "frames/sonic_break/left/frame_01.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "up-left": {
+      "frames": [
+        "frames/sonic_break/up-left/frame_00.png",
+        "frames/sonic_break/up-left/frame_01.png",
+        "frames/sonic_break/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "up": {
+      "frames": [
+        "frames/sonic_break/up/frame_00.png",
+        "frames/sonic_break/up/frame_01_keypose.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "up-right": {
+      "frames": [
+        "frames/sonic_break/up-right/frame_00.png",
+        "frames/sonic_break/up-right/frame_01_keypose.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "right": {
+      "frames": [
+        "frames/sonic_break/right/frame_00.png",
+        "frames/sonic_break/right/frame_01.png",
+        "frames/sonic_break/right/frame_02.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    },
+    "down-right": {
+      "frames": [
+        "frames/sonic_break/down-right/frame_00.png",
+        "frames/sonic_break/down-right/frame_01_keypose.png"
+      ],
+      "frameDurationMs": 95,
+      "loop": false,
+      "targetFrames": 10
+    }
+  },
+  "hurt": {
+    "down": {
+      "frames": [
+        "frames/hurt/down/frame_00.png",
+        "frames/hurt/down/frame_01.png",
+        "frames/hurt/down/frame_02.png",
+        "frames/hurt/down/frame_03.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "down-left": {
+      "frames": [
+        "frames/hurt/down-left/frame_00.png",
+        "frames/hurt/down-left/frame_01.png",
+        "frames/hurt/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "left": {
+      "frames": [
+        "frames/hurt/left/frame_00.png",
+        "frames/hurt/left/frame_01.png",
+        "frames/hurt/left/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "up-left": {
+      "frames": [
+        "frames/hurt/up-left/frame_00.png",
+        "frames/hurt/up-left/frame_01.png",
+        "frames/hurt/up-left/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "up": {
+      "frames": [
+        "frames/hurt/up/frame_00.png",
+        "frames/hurt/up/frame_01.png",
+        "frames/hurt/up/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "up-right": {
+      "frames": [
+        "frames/hurt/up-right/frame_00.png",
+        "frames/hurt/up-right/frame_01.png",
+        "frames/hurt/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "right": {
+      "frames": [
+        "frames/hurt/right/frame_00.png",
+        "frames/hurt/right/frame_01.png",
+        "frames/hurt/right/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    },
+    "down-right": {
+      "frames": [
+        "frames/hurt/down-right/frame_00.png",
+        "frames/hurt/down-right/frame_01.png",
+        "frames/hurt/down-right/frame_02.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "targetFrames": 4
+    }
+  },
+  "die": {
+    "down": {
+      "frames": [
+        "frames/die/down/frame_00.png",
+        "frames/die/down/frame_01.png",
+        "frames/die/down/frame_02.png",
+        "frames/die/down/frame_03.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "down-left": {
+      "frames": [
+        "frames/die/down-left/frame_00.png",
+        "frames/die/down-left/frame_01.png",
+        "frames/die/down-left/frame_02.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "left": {
+      "frames": [
+        "frames/die/left/frame_00.png",
+        "frames/die/left/frame_01.png",
+        "frames/die/left/frame_02.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "up-left": {
+      "frames": [
+        "frames/die/up-left/frame_00.png",
+        "frames/die/up-left/frame_01.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "up": {
+      "frames": [
+        "frames/die/up/frame_00.png",
+        "frames/die/up/frame_01.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "up-right": {
+      "frames": [
+        "frames/die/up-right/frame_00.png",
+        "frames/die/up-right/frame_01.png",
+        "frames/die/up-right/frame_02.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "right": {
+      "frames": [
+        "frames/die/right/frame_00.png",
+        "frames/die/right/frame_01.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    },
+    "down-right": {
+      "frames": [
+        "frames/die/down-right/frame_00_keypose.png"
+      ],
+      "frameDurationMs": 135,
+      "loop": false,
+      "targetFrames": 8
+    }
+  },
+  "last_echo": {
+    "down": {
+      "frames": [
+        "frames/last_echo/down/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "down-left": {
+      "frames": [
+        "frames/last_echo/down-left/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "left": {
+      "frames": [
+        "frames/last_echo/left/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "up-left": {
+      "frames": [
+        "frames/last_echo/up-left/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "up": {
+      "frames": [
+        "frames/last_echo/up/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "up-right": {
+      "frames": [
+        "frames/last_echo/up-right/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "right": {
+      "frames": [
+        "frames/last_echo/right/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    },
+    "down-right": {
+      "frames": [
+        "frames/last_echo/down-right/frame_00.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": true,
+      "targetFrames": 10
+    }
+  }
+}

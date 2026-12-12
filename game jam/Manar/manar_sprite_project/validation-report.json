@@ -1,0 +1,538 @@
+{
+  "project": "Manar — Crimson Bloom",
+  "generatedAt": "2026-12-12",
+  "scope": "Inspection and technical completion pass over the supplied ZIP; original files preserved.",
+  "productionAcceptance": "NOT ACCEPTED — required directional and combat-facing artwork is absent or not verifiable.",
+  "inventory": {
+    "originalZipEntries": 174,
+    "originalFiles": 174,
+    "originalPngs": 159,
+    "originalJson": 5,
+    "originalHtml": 1,
+    "originalJavaScript": 2,
+    "originalCss": 1,
+    "originalWebp": 3,
+    "originalUncompressedBytes": 22843963
+  },
+  "checks": {
+    "zipReadable": "PASS",
+    "allPngsDecode": "PASS",
+    "pngDecodeErrors": [],
+    "runtimeFrameCanvas192x192": "PASS",
+    "framePathsResolve": "PASS",
+    "missingFramePaths": [],
+    "exactDuplicateRuntimeFrames": "PASS_NONE_FOUND",
+    "duplicateGroups": [],
+    "pngTransparency": "156 of 159 original PNGs are RGBA with non-opaque alpha; 3 RGB files are generated/reference contact-sheet style images, not runtime frames.",
+    "jsonConfigs": "PASS — all 13 JSON files in the final package parse successfully",
+    "javascriptSyntax": "PASS — all 6 JavaScript files in the final package pass node --check (including existing preview and integration scripts)",
+    "runtimeSmokeTest": "PASS — frame stepping/path resolution, diagonal normalization, north-facing selection, combat facing, and explicit missing-direction results tested in Node.",
+    "browserPreview": "NOT VERIFIED IN THIS RUN — Chromium navigation to both file:// and localhost preview URLs was blocked by the execution environment. Existing package includes index.html and preview.js; historical validation file claims a data-URL browser test, but that was not independently reproduced.",
+    "visualReview": "PARTIAL — contact sheet reviewed. Existing source art is a single/limited oblique view, not a true 8-direction top-down set. Generated sequences show visible style/pose deviations and need manual frame-by-frame cleanup. Rose ability crops include adjacent art/background fragments in several frames.",
+    "combatHitboxes": "NOT VALIDATED — original combat_data.template.json explicitly labels sample hitboxes as starter-only."
+  },
+  "existingPlayableSequences": [
+    {
+      "animation": "idle",
+      "frameCount": 6,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "walking",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "running",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "jump",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "generated",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Generated supplemental sequence; manual visual identity/edge review required."
+    },
+    {
+      "animation": "land",
+      "frameCount": 3,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "turn",
+      "frameCount": 3,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "light_attack",
+      "frameCount": 6,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "generated",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Generated supplemental sequence; manual visual identity/edge review required."
+    },
+    {
+      "animation": "heavy_attack",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "generated",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Generated supplemental sequence; manual visual identity/edge review required."
+    },
+    {
+      "animation": "hurt",
+      "frameCount": 3,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "knockback",
+      "frameCount": 4,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "knockdown",
+      "frameCount": 3,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "get_up",
+      "frameCount": 3,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "victory",
+      "frameCount": 4,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "crimson_petals",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "roses_embrace",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "thorn_prison",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "source_extracted",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Single-view source extraction; not an eight-way or independently faced combat animation."
+    },
+    {
+      "animation": "rose_vine_attack_generated",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "generated",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Generated supplemental sequence; manual visual identity/edge review required."
+    },
+    {
+      "animation": "damage_recovery_generated",
+      "frameCount": 8,
+      "dimensions": [
+        [
+          192,
+          192
+        ]
+      ],
+      "allFramesHaveAlpha": true,
+      "exactDuplicateFrames": false,
+      "sourceType": "generated",
+      "direction": "not authored/verified",
+      "facing": "not authored/verified",
+      "status": "PARTIAL",
+      "notes": "Generated supplemental sequence; manual visual identity/edge review required."
+    }
+  ],
+  "overworldDirectionalCoverage": {
+    "north": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "northeast": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "east": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "southeast": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "south": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "southwest": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "west": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "northwest": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    }
+  },
+  "combatDirectionalCoverage": {
+    "left": {
+      "idle": "MISSING_INDEPENDENT_ART",
+      "walk": "MISSING_INDEPENDENT_ART",
+      "run": "MISSING_INDEPENDENT_ART",
+      "jump": "MISSING_INDEPENDENT_ART",
+      "rise": "MISSING_INDEPENDENT_ART",
+      "fall": "MISSING_INDEPENDENT_ART",
+      "land": "MISSING_INDEPENDENT_ART",
+      "light_attack": "MISSING_INDEPENDENT_ART",
+      "heavy_attack": "MISSING_INDEPENDENT_ART",
+      "combo_1": "MISSING_INDEPENDENT_ART",
+      "combo_2": "MISSING_INDEPENDENT_ART",
+      "combo_3": "MISSING_INDEPENDENT_ART",
+      "special_1": "MISSING_INDEPENDENT_ART",
+      "special_2": "MISSING_INDEPENDENT_ART",
+      "special_3": "MISSING_INDEPENDENT_ART",
+      "block": "MISSING_INDEPENDENT_ART",
+      "dodge": "MISSING_INDEPENDENT_ART",
+      "roll": "MISSING_INDEPENDENT_ART",
+      "hurt": "MISSING_INDEPENDENT_ART",
+      "knockback": "MISSING_INDEPENDENT_ART",
+      "knockdown": "MISSING_INDEPENDENT_ART",
+      "get_up": "MISSING_INDEPENDENT_ART",
+      "death": "MISSING_INDEPENDENT_ART",
+      "victory": "MISSING_INDEPENDENT_ART",
+      "combat_entrance": "MISSING_INDEPENDENT_ART",
+      "combat_exit": "MISSING_INDEPENDENT_ART"
+    },
+    "right": {
+      "idle": "MISSING_INDEPENDENT_ART",
+      "walk": "MISSING_INDEPENDENT_ART",
+      "run": "MISSING_INDEPENDENT_ART",
+      "jump": "MISSING_INDEPENDENT_ART",
+      "rise": "MISSING_INDEPENDENT_ART",
+      "fall": "MISSING_INDEPENDENT_ART",
+      "land": "MISSING_INDEPENDENT_ART",
+      "light_attack": "MISSING_INDEPENDENT_ART",
+      "heavy_attack": "MISSING_INDEPENDENT_ART",
+      "combo_1": "MISSING_INDEPENDENT_ART",
+      "combo_2": "MISSING_INDEPENDENT_ART",
+      "combo_3": "MISSING_INDEPENDENT_ART",
+      "special_1": "MISSING_INDEPENDENT_ART",
+      "special_2": "MISSING_INDEPENDENT_ART",
+      "special_3": "MISSING_INDEPENDENT_ART",
+      "block": "MISSING_INDEPENDENT_ART",
+      "dodge": "MISSING_INDEPENDENT_ART",
+      "roll": "MISSING_INDEPENDENT_ART",
+      "hurt": "MISSING_INDEPENDENT_ART",
+      "knockback": "MISSING_INDEPENDENT_ART",
+      "knockdown": "MISSING_INDEPENDENT_ART",
+      "get_up": "MISSING_INDEPENDENT_ART",
+      "death": "MISSING_INDEPENDENT_ART",
+      "victory": "MISSING_INDEPENDENT_ART",
+      "combat_entrance": "MISSING_INDEPENDENT_ART",
+      "combat_exit": "MISSING_INDEPENDENT_ART"
+    }
+  },
+  "referenceOnly": {
+    "22 plant/magic effect crops": "REFERENCE ONLY — no temporal sequence is asserted by source metadata.",
+    "raw composite atlas": "REFERENCE ONLY — source is RGB/composite artwork, not frame exports.",
+    "generated_jump_attack_damage_sheet.png": "REFERENCE ONLY — generated composite source strip; derived frame crops are separate and require visual cleanup."
+  },
+  "manualWorkRequired": [
+    "Create independently illustrated eight-way top-down idle/walk/run and required interaction/damage/death animations.",
+    "Create independently illustrated left- and right-facing combat artwork; do not mirror asymmetric details.",
+    "Author missing combat movement/defense/death/entrance/exit sequences and attack combos.",
+    "Review generated jump/attack/recovery frames for identity consistency and edge artifacts.",
+    "Re-extract/clean rose ability frames where neighboring artwork leaks into cells.",
+    "Artistically calibrate per-family pivots, ground lines, weapon anchors and hitboxes.",
+    "Define canonical character stats, ability damage/mana/cooldowns and game balance.",
+    "Run browser preview in the target browser after extraction and test integration in the actual game."
+  ],
+  "newFiles": [
+    "README.original.md",
+    "config/character.json",
+    "config/stats.json",
+    "config/abilities.json",
+    "config/animations.json",
+    "config/overworld.json",
+    "config/combat.json",
+    "config/hitboxes.json",
+    "runtime/character-loader.js",
+    "runtime/animation-controller.js",
+    "runtime/direction-controller.js",
+    "runtime/state-controller.js",
+    "runtime/index.js",
+    "validation-report.json",
+    "validation-report.html"
+  ]
+}

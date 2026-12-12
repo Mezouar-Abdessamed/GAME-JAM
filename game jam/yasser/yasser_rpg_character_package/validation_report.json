@@ -1,0 +1,503 @@
+{
+  "package": "Yasser RPG Character Package",
+  "sourceZip": "yasser_sprite_pack(2).zip",
+  "status": "PARTIAL \u2014 usable top-down prototype; not production-complete for both modes",
+  "inspection": {
+    "zipEntries": 189,
+    "filesExtracted": 189,
+    "pngFiles": 183,
+    "characterFrames": 173,
+    "effects": 6,
+    "effectGroups": [
+      "sonic_break",
+      "last_echo",
+      "particles"
+    ],
+    "frameSize": "128x128",
+    "frameFormat": "RGBA",
+    "allFramesHaveTransparency": true,
+    "allFramesSameDimensions": true,
+    "allFramesRGBA": true,
+    "exactDuplicateCharacterFrames": 0,
+    "manifestAssetReferences": 179,
+    "missingManifestPaths": [],
+    "corruptPngs": []
+  },
+  "completed": {
+    "sourceAssetsPreserved": true,
+    "eightDirectionTopDownClips": [
+      "idle",
+      "walk",
+      "run",
+      "attack",
+      "sonic_break",
+      "hurt",
+      "die",
+      "last_echo"
+    ],
+    "portrait": true,
+    "magicEffects": true,
+    "sourceManifest": true,
+    "originalLoaderAndDemoPreserved": true,
+    "addedConfigFiles": [
+      "character.json",
+      "stats.json",
+      "abilities.json",
+      "animations.json",
+      "overworld.json",
+      "combat.json",
+      "hitboxes.json"
+    ],
+    "addedRuntimeModules": [
+      "character-loader.js",
+      "animation-controller.js",
+      "direction-controller.js",
+      "state-controller.js"
+    ],
+    "addedFrameInspectionPreview": "preview/index.html",
+    "jsonFilesValid": true,
+    "javascriptSyntaxChecks": true
+  },
+  "actualFrameCounts": {
+    "idle": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 3,
+      "up": 3,
+      "up-right": 3,
+      "right": 3,
+      "down-right": 3
+    },
+    "walk": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 3,
+      "up": 3,
+      "up-right": 3,
+      "right": 3,
+      "down-right": 3
+    },
+    "run": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 3,
+      "up": 3,
+      "up-right": 3,
+      "right": 3,
+      "down-right": 3
+    },
+    "attack": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 3,
+      "up": 3,
+      "up-right": 3,
+      "right": 3,
+      "down-right": 3
+    },
+    "sonic_break": {
+      "down": 4,
+      "down-left": 2,
+      "left": 2,
+      "up-left": 3,
+      "up": 2,
+      "up-right": 2,
+      "right": 3,
+      "down-right": 2
+    },
+    "hurt": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 3,
+      "up": 3,
+      "up-right": 3,
+      "right": 3,
+      "down-right": 3
+    },
+    "die": {
+      "down": 4,
+      "down-left": 3,
+      "left": 3,
+      "up-left": 2,
+      "up": 2,
+      "up-right": 3,
+      "right": 2,
+      "down-right": 1
+    },
+    "last_echo": {
+      "down": 1,
+      "down-left": 1,
+      "left": 1,
+      "up-left": 1,
+      "up": 1,
+      "up-right": 1,
+      "right": 1,
+      "down-right": 1
+    }
+  },
+  "frameTargetsFromSource": {
+    "idle": 6,
+    "walk": 8,
+    "run": 8,
+    "attack": 6,
+    "sonic_break": 10,
+    "last_echo": 10,
+    "hurt": 4,
+    "die": 8
+  },
+  "missingTopDownAnimations": [
+    "turn",
+    "jump",
+    "land",
+    "interact",
+    "talk",
+    "pickup"
+  ],
+  "missingSideScrollCombatAnimations": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "rise",
+    "fall",
+    "land",
+    "light_attack",
+    "heavy_attack",
+    "combo_1",
+    "combo_2",
+    "combo_3",
+    "special_1",
+    "special_2",
+    "special_3",
+    "block",
+    "dodge",
+    "roll",
+    "hurt",
+    "knockback",
+    "knockdown",
+    "get_up",
+    "death",
+    "victory",
+    "combat_entrance",
+    "combat_exit"
+  ],
+  "incomplete": {
+    "shortSequences": "Most top-down clips have 2\u20134 actual frames, below the source atlas labels/target counts.",
+    "last_echo": "One character key pose per direction; separate effects are supplied.",
+    "stats": "No source numeric stats; config values are null.",
+    "hitboxes": "No measured hitboxes/hurtboxes/collision boxes; arrays empty.",
+    "combat": "No side-view artwork, so combat mode cannot be visually implemented honestly."
+  },
+  "tests": {
+    "pngDecode": "PASS",
+    "frameDimensions": "PASS",
+    "rgbaAndAlpha": "PASS",
+    "manifestPaths": "PASS",
+    "exactDuplicateFrameScan": "PASS \u2014 none found",
+    "jsonParse": "PASS",
+    "nodeSyntax": "PASS",
+    "browserAutomation": "NOT RUN \u2014 no browser automation executed",
+    "manualVisualQuality": "NOT CERTIFIED \u2014 visual inspection only; no hand-drawn in-between frames created",
+    "runtimeSmoke": "PASS \u2014 frame advance, looping and direction switching",
+    "eightWayDirectionQuantization": "PASS \u2014 all 8 cardinal/diagonal vectors",
+    "httpServing": "PASS \u2014 preview, manifest and runtime module returned HTTP 200"
+  },
+  "knownIssues": [
+    "The source ZIP itself is a top-down art prototype, not a complete two-mode RPG character.",
+    "The original preview was generated but not browser-automated; the added preview is also not claimed as browser-tested.",
+    "Some source atlas row labels imply higher frame targets than the individual PNGs actually contain."
+  ],
+  "manualArtRequired": [
+    "Create genuine missing top-down directional animations.",
+    "Create a complete side-view left/right combat sprite set with distinct poses and consistent character identity.",
+    "Create weapon/action-specific poses, impact frames, defense, knockdown, recovery, victory and transitions."
+  ],
+  "combatPrototype": {
+    "generatedSideViewSheet": "combat/source/generated_sideview_sheet.png",
+    "clipsAdded": [
+      "idle",
+      "walk",
+      "run",
+      "jump_keyposes",
+      "light_attack",
+      "heavy_attack",
+      "block",
+      "dodge",
+      "hurt",
+      "knockdown",
+      "get_up"
+    ],
+    "facings": [
+      "left",
+      "right"
+    ],
+    "framesAdded": 64,
+    "runtime": "runtime/combat-controller.js",
+    "verified": "PNG files saved; combat JSON parses; controller JavaScript syntax checked separately",
+    "limitations": [
+      "Key poses are not fully animated cycles",
+      "left-facing art is mirrored",
+      "many requested states remain missing",
+      "no hitbox timing verified"
+    ]
+  },
+  "overallStatus": "PARTIAL \u2014 top-down foundation plus generated side-view combat prototype; not production complete",
+  "packageVersion": "1.2.0",
+  "addedThisPass": {
+    "staticCombatReferencePoses": 16,
+    "poseConfig": "config/pose-library.json",
+    "sourceSheet": "combat/source/generated_pose_library_sheet.png",
+    "readmeUpdated": true
+  },
+  "productionStatus": "PARTIAL \u2014 browser integration prototype; requires substantial original animation art and game-design values before production release",
+  "limitations": [
+    "The 16 added pose-library images are static single-frame references, not animations.",
+    "The side-view combat sequences remain generated key-pose prototypes, not polished continuous animation cycles.",
+    "Mirrored left-facing frames require manual review for asymmetric coat/accessory details.",
+    "Top-down turn/jump/land/interact/talk/pickup animation cycles are missing.",
+    "Combat rise/fall/land, combo stages, special abilities as full clips, roll, knockback, death, victory, entrance and exit remain missing or incomplete.",
+    "Numeric RPG statistics, ability balance values and measured hitboxes must be supplied by game design; unknown values remain null/unconfigured.",
+    "Visual certification and automated real-browser testing have not been performed."
+  ],
+  "poseLibrary": {
+    "combat_ready": {
+      "label": "Combat ready stance",
+      "file": "combat/pose_library/combat_ready.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "neutral stance reference",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "back_view": {
+      "label": "Back-facing turn",
+      "file": "combat/pose_library/back_view.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "turn/exit pose reference",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "crouch": {
+      "label": "Low crouch",
+      "file": "combat/pose_library/crouch.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "crouch/roll anticipation reference",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "jump_attack": {
+      "label": "Airborne strike",
+      "file": "combat/pose_library/jump_attack.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "jump attack key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "recoil": {
+      "label": "Airborne recoil",
+      "file": "combat/pose_library/recoil.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "knockback key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "ground_slam": {
+      "label": "Ground slam",
+      "file": "combat/pose_library/ground_slam.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "special ability impact key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "tumble": {
+      "label": "Tumble",
+      "file": "combat/pose_library/tumble.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "roll/dodge key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "air_hit": {
+      "label": "Air hit",
+      "file": "combat/pose_library/air_hit.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "damage reaction key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "kneel_hurt": {
+      "label": "Kneeling hurt",
+      "file": "combat/pose_library/kneel_hurt.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "hurt/recovery key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "low_recovery": {
+      "label": "Low recovery",
+      "file": "combat/pose_library/low_recovery.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "get-up transition key pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "victory": {
+      "label": "Victory",
+      "file": "combat/pose_library/victory.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "victory pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "knockdown": {
+      "label": "Knockdown",
+      "file": "combat/pose_library/knockdown.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "downed state pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "cast_forward": {
+      "label": "Forward casting",
+      "file": "combat/pose_library/cast_forward.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "special ability casting pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "talk_gesture": {
+      "label": "Talking gesture",
+      "file": "combat/pose_library/talk_gesture.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "NPC interaction pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "pickup": {
+      "label": "Pickup gesture",
+      "file": "combat/pose_library/pickup.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "item pickup pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    },
+    "turn_away": {
+      "label": "Turn away",
+      "file": "combat/pose_library/turn_away.png",
+      "frameSize": {
+        "width": 192,
+        "height": 256
+      },
+      "frameCount": 1,
+      "type": "static_key_pose",
+      "suggestedUse": "combat exit/turn pose",
+      "productionNote": "Single generated pose reference only; not an animation clip."
+    }
+  },
+  "finalPassChecks": {
+    "jsonFilesChecked": 11,
+    "jsonParse": "PASS",
+    "pngFilesChecked": 265,
+    "pngDecode": "PASS",
+    "newPosePngsHaveAlpha": true,
+    "badJson": [],
+    "badPng": [],
+    "nonRgbaPngs": [],
+    "manifestReferences": "PASS \u2014 all top-down and combat frame paths exist",
+    "runtimeSmoke": "PASS \u2014 top-down frame advancement, combat frame advancement, six direction vectors",
+    "httpServing": "PASS \u2014 preview, sprites manifest, combat config and new pose image returned HTTP 200",
+    "browserAutomation": "NOT RUN \u2014 browser automation tooling unavailable",
+    "visualAnimationCertification": "NOT CERTIFIED \u2014 generated sequences are key poses; human visual review and hand-authored in-betweens required"
+  },
+  "deliverableSummary": {
+    "archiveFiles": 286,
+    "newStaticPoseReferences": 16,
+    "combatAnimationsRemainPrototype": true,
+    "productionComplete": false
+  },
+  "version": "1.3.0",
+  "directional_positioning": {
+    "combat_reference_poses": "8 independently illustrated references (4 poses x 2 facings)",
+    "combat_reference_canvas": "192x256 transparent PNG",
+    "left_right_mirroring": "new references are independently illustrated; legacy animation sequences remain mirrored placeholders",
+    "overworld_directions_declared": [
+      "down",
+      "down-left",
+      "left",
+      "up-left",
+      "up",
+      "up-right",
+      "right",
+      "down-right"
+    ],
+    "overworld_animation_quality": "not certified as complete; existing directional cycles have limited frame counts",
+    "remaining": "full independently illustrated multi-frame cycles, including in-betweens, foot/pivot validation and hitbox alignment"
+  },
+  "checks": {
+    "directional_reference_files": "8 reference PNGs generated; all share canvas size and transparency"
+  }
+}

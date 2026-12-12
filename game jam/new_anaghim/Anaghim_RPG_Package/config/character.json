@@ -1,0 +1,27 @@
+{
+  "id": "anaghim",
+  "name": "Anaghim",
+  "description": "Character design documented by the supplied package: long black hair, hazel eyes, a modest layered lavender-purple gown with gold details, and violet magic.",
+  "artwork": {
+    "portrait": "portraits/anaghim_portrait.png",
+    "preview": "preview.png",
+    "sourceAtlas": "atlases/anaghim_generated_atlas.png"
+  },
+  "dimensions": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "unit": "pixels"
+  },
+  "defaultMode": "overworld",
+  "movement": {
+    "overworldWalkSpeed": 90,
+    "overworldRunSpeed": 150,
+    "combatWalkSpeed": 110,
+    "combatRunSpeed": 180
+  },
+  "assetPolicy": {
+    "missingAnimations": "report-and-stop",
+    "mirroring": "disabled-by-default",
+    "generatedArtwork": "not included"
+  }
+}

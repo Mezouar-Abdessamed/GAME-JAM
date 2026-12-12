@@ -1,0 +1,8 @@
+{
+  "characterId": "manar_crimson_bloom",
+  "coordinateSystem": "192x192 frame canvas, origin top-left",
+  "status": "UNVALIDATED_TEMPLATE_ONLY",
+  "hurtboxes": [],
+  "attacks": [],
+  "notes": "No canonical hitbox design exists. Existing combat_data.template.json contains sample hitboxes only and requires frame-by-frame visual and gameplay calibration."
+}

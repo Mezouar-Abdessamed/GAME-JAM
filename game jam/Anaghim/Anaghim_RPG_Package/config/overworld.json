@@ -1,0 +1,148 @@
+{
+  "directions": [
+    "north",
+    "northeast",
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest"
+  ],
+  "directionAssetMapping": {
+    "north": "up",
+    "northeast": "up-right",
+    "east": "right",
+    "southeast": "down-right",
+    "south": "down",
+    "southwest": "down-left",
+    "west": "left",
+    "northwest": "up-left"
+  },
+  "walkSpeed": 90,
+  "runSpeed": 150,
+  "diagonalSpeedNormalization": true,
+  "preserveLastFacingOnStop": true,
+  "animations": {
+    "idle": {
+      "north": "complete",
+      "northeast": "complete",
+      "east": "complete",
+      "southeast": "complete",
+      "south": "complete",
+      "southwest": "complete",
+      "west": "complete",
+      "northwest": "complete",
+      "assetPaths": {
+        "north": "frames/idle/up/frame_00.png",
+        "northeast": "frames/idle/up-right/frame_00.png",
+        "east": "frames/idle/right/frame_00.png",
+        "southeast": "frames/idle/down-right/frame_00.png",
+        "south": "frames/idle/down/frame_00.png",
+        "southwest": "frames/idle/down-left/frame_00.png",
+        "west": "frames/idle/left/frame_00.png",
+        "northwest": "frames/idle/up-left/frame_00.png"
+      }
+    },
+    "walk": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "run": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "turn": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "jump": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "land": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "interact": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "talk": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "pickup": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "hurt": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    },
+    "death": {
+      "north": "missing",
+      "northeast": "missing",
+      "east": "missing",
+      "southeast": "missing",
+      "south": "missing",
+      "southwest": "missing",
+      "west": "missing",
+      "northwest": "missing"
+    }
+  }
+}
