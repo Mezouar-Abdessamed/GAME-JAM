@@ -4,17 +4,20 @@ import { clamp, doorOpen, shapeAt, toggleDoor } from "./department-geometry.js";
 import { drawLights, footSurface, lightsFor } from "./department-details.js";
 import { createFootsteps } from "./department-audio.js";
 import { loadCampus, loadMap, floors, resolveSpawn } from "./department-map.js";
-import { CAMPUS, CAMPUS_START } from "./department-campus.js";
-import { createActorRenderer, drawMap } from "./department-renderer.js";
+import { CAMPUS, CAMPUS_START, campusGuide } from "./department-campus.js";
+import { createInteriorCamera } from "./department-camera.js";
+import { createActorRenderer, drawMap, removeExteriorBackdrop } from "./department-renderer.js";
 import { findInteraction, interactionLabel } from "./department-interactions.js";
 import { createMovement, keyName, moveKeys, playerScale } from "./department-movement.js";
 
 const $ = id => document.getElementById(id);
-const canvas = document.querySelector("canvas");
+const canvas = document.querySelector(".scene > canvas");
 const ctx = canvas.getContext("2d", {alpha: false});
 const maps = [];
 const player = {x: 0, y: 0, direction: "down", animation: "idle", elapsed: 0, stride: 0};
 const actors = [player];
+const guide = {...campusGuide, direction: "down", animation: "idle", elapsed: 0};
+const campusActors = [guide, player];
 const camera = {x: 0, y: 0};
 const steps = createFootsteps();
 const keys = new Set();
@@ -131,13 +134,19 @@ function viewport(delta) {
     canvas.width = pixelsX;
     canvas.height = pixelsY;
   }
-  const {data} = maps[floor];
+  const {data, fitCamera} = maps[floor];
   const scale = zoom * (data.player?.zoom ?? 1);
+  const blend = snap ? 1 : 1 - Math.exp(-delta * 10);
+  if (fitCamera) {
+    const screen = {width: pixelsX / ratio, height: pixelsY / ratio, scale};
+    const view = fitCamera(screen, player, movement, blend);
+    snap = false;
+    return {...screen, ...view, deviceScale: view.scale * ratio};
+  }
   const maxX = data.width - width / scale;
   const maxY = data.height - height / scale;
   const targetX = maxX < 0 ? maxX / 2 : clamp(player.x + movement.leadX - width / scale / 2, 0, maxX);
   const targetY = maxY < 0 ? maxY / 2 : clamp(player.y + movement.leadY - height / scale / 2, 0, maxY);
-  const blend = snap ? 1 : 1 - Math.exp(-delta * 10);
   camera.x += (targetX - camera.x) * blend;
   camera.y += (targetY - camera.y) * blend;
   snap = false;
@@ -169,7 +178,13 @@ function updateOverview(map) {
   const {data, artwork} = map;
   if (overviewMap !== map) {
     $("overview-title").textContent = data.name;
-    $("overview-image").src = artwork.src;
+    const preview = $("overview-image");
+    const scale = Math.min(1, 720 / artwork.width);
+    preview.width = Math.round(artwork.width * scale);
+    preview.height = Math.round(artwork.height * scale);
+    const previewCtx = preview.getContext("2d");
+    previewCtx.imageSmoothingQuality = "high";
+    previewCtx.drawImage(artwork, 0, 0, preview.width, preview.height);
     const destinations = [...data.stairs, ...(data.portals ?? [])];
     $("map-stairs").replaceChildren(...destinations.map(({points, label}) => {
       const marker = document.createElement("i");
@@ -179,6 +194,7 @@ function updateOverview(map) {
       return marker;
     }));
     overviewMap = map;
+    $("overview").hidden = false;
   }
   setMapPoint($("map-player"), data, player.x, player.y);
 }
@@ -200,7 +216,7 @@ function updateInterface(map, time) {
       interactionLabel(data, activeInteraction);
     if ($("prompt-label").textContent !== label) $("prompt-label").textContent = label;
   }
-  if (!$("overview").hidden) updateOverview(map);
+  updateOverview(map);
 }
 
 function frame(time) {
@@ -217,22 +233,24 @@ function frame(time) {
   }
   const view = viewport(delta);
   const map = maps[floor];
-  ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.fillStyle = "#080e29";
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  if (floor === CAMPUS && !$("pause-menu").open && !reducedMotion.matches) guide.elapsed += delta * 1000;
+  if (!map.fitCamera || view.needsBackdrop) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.fillStyle = map.fitCamera ? "#000" : "#080e29";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  }
   ctx.setTransform(view.deviceScale, 0, 0, view.deviceScale, -view.x * view.deviceScale, -view.y * view.deviceScale);
   ctx.imageSmoothingEnabled = false;
   drawMap(ctx, map);
-  renderActors(ctx, map, actors);
+  renderActors(ctx, map, floor === CAMPUS ? campusActors : actors, time);
   drawLights(ctx, lightsFor(map.data), view, time / 1000, reducedMotion.matches);
   updateInterface(map, time);
   requestAnimationFrame(frame);
 }
 
-function showOverview(open) {
-  $("overview").hidden = !open;
-  $("map").setAttribute("aria-expanded", open);
-  if (open) overviewMap = null;
+function expandOverview(expanded) {
+  $("overview").classList.toggle("expanded", expanded);
+  $("map").setAttribute("aria-expanded", expanded);
 }
 
 async function main() {
@@ -240,13 +258,19 @@ async function main() {
   const requestedCharacter = new URLSearchParams(location.search).get("character");
   const initialCharacter = Array.from(picker.options).find(option => option.value === requestedCharacter)
     ?? picker.options[0];
-  const [initialPack, loaded, campus] = await Promise.all([
+  const [initialPack, loaded, campus, guidePack] = await Promise.all([
     loadDepartmentCharacter(initialCharacter.value),
-    Promise.all(floors.map(loadMap)), loadCampus()
+    Promise.all(floors.map(loadMap)), loadCampus(), loadDepartmentCharacter("guide")
   ]);
   player.spritePack = initialPack;
+  guide.spritePack = guidePack;
+  guide.scale = playerScale(campus.data);
   renderActors = createActorRenderer(initialPack);
-  maps.push(...loaded);
+  for (const map of loaded) {
+    map.artwork = removeExteriorBackdrop(map.artwork);
+    map.fitCamera = createInteriorCamera(map.artwork, map.data);
+    maps.push(map);
+  }
   maps[CAMPUS] = campus;
   if (!place(CAMPUS, CAMPUS_START, "up")) throw Error("The campus entrance is unavailable.");
   let currentCharacter = initialCharacter.value;
@@ -280,7 +304,7 @@ async function main() {
   function togglePause() {
     if (pause.open) { pause.close(); return; }
     keys.clear();
-    showOverview(false);
+    expandOverview(false);
     pause.showModal();
   }
   $("pause").onclick = togglePause;
@@ -297,7 +321,7 @@ async function main() {
       else await document.documentElement.requestFullscreen();
     } catch { $("fullscreen").disabled = true; }
   };
-  $("map").onclick = () => showOverview($("overview").hidden);
+  $("map").onclick = () => expandOverview(!$("overview").classList.contains("expanded"));
   $("prompt").onclick = () => { interact(); canvas.focus(); };
   $("close-inspection").onclick = () => { closeInspection(); canvas.focus(); };
   $("sound").disabled = !steps.available;
@@ -321,7 +345,7 @@ async function main() {
     if (event.target.matches("input, select, textarea")) return;
     if (key === "escape") {
       if (inspected) closeInspection();
-      else if (!$("overview").hidden) showOverview(false);
+      else if ($("overview").classList.contains("expanded")) expandOverview(false);
       else if (!event.repeat) togglePause();
     }
     if (key === "m" && !event.repeat) $("map").click();

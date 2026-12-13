@@ -107,7 +107,7 @@ export function createEditor(canvas, maps, changeFloor, testMovement) {
 
   function check() {
     try {
-      validateMap(data(), map().artwork.naturalWidth, map().artwork.naturalHeight, index);
+      validateMap(data(), map().source.width, map().source.height, index);
       $("editor-warnings").textContent = mapWarnings(data(), maps).join(" ");
       return true;
     } catch (error) {
@@ -401,7 +401,7 @@ export function createEditor(canvas, maps, changeFloor, testMovement) {
       const saved = loadDraft(destination.path);
       if (!saved) { state.message = "No browser draft for this scene"; return; }
       const restored = upgradeMap(saved, target, destination.source);
-      validateMap(restored, destination.artwork.naturalWidth, destination.artwork.naturalHeight, target);
+      validateMap(restored, destination.source.width, destination.source.height, target);
       const doorArt = await prepareDoorArt(restored);
       const before = {index:target, data:structuredClone(destination.data), doorArt:destination.doorArt};
       Object.assign(destination, {data:restored, doorArt});
@@ -439,7 +439,7 @@ export function createEditor(canvas, maps, changeFloor, testMovement) {
     try {
       const destination = maps[target];
       const imported = upgradeMap(JSON.parse(await file.text()), target, destination.source);
-      validateMap(imported, destination.artwork.naturalWidth, destination.artwork.naturalHeight, target);
+      validateMap(imported, destination.source.width, destination.source.height, target);
       const doorArt = await prepareDoorArt(imported);
       const before = {index:target, data:structuredClone(destination.data), doorArt:destination.doorArt};
       Object.assign(destination, {data:imported, doorArt});

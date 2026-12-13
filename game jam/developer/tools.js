@@ -101,7 +101,7 @@ async function main() {
     ctx.imageSmoothingEnabled = false;
     drawMap(ctx, active);
     const overlay = !editor.testing || debug;
-    const masks = editor.testing ? drawActors(ctx, active, actors) : [];
+    const masks = editor.testing ? drawActors(ctx, active, actors, time) : [];
     if (editor.testing) drawLights(ctx, lightsFor(data), {...view, width, height}, time / 1000, reducedMotion.matches);
     if (overlay) drawOverlay(ctx, data, editor, editor.testing ? {player, radius: footRadius(data)} : null);
     const action = editor.testing ? targetAt(data) : null;

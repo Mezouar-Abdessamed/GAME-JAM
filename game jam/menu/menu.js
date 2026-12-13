@@ -6,6 +6,8 @@ const LOAD_TIMEOUT_MS = 45000; // show the game anyway after this long
 
 const stage = document.querySelector(".stage");
 const goodbye = document.getElementById("goodbye");
+const loading = document.getElementById("loading");
+const loadingVideo = document.getElementById("loading-video");
 const buttons = [...document.querySelectorAll("nav button")];
 let audio;
 let starting = false;
@@ -67,10 +69,7 @@ buttons.forEach(button => {
   button.addEventListener("click", () => blip(880));
 });
 
-// ---------- Start: load the game in the background, keep the music ----------
-// A normal page change would cut the music off, so the game loads inside a
-// hidden frame. The music stops only once the map is ready, then the game
-// is revealed.
+// ---------- Start: play the loading video while the map loads ----------
 function isMapReady(frame) {
   try {
     const doc = frame.contentDocument;
@@ -84,6 +83,8 @@ function isMapReady(frame) {
 }
 
 function showGame(frame) {
+  loading.hidden = true;
+  frame.inert = false;
   frame.classList.add("ready");
   document.body.classList.add("in-game");
   try {
@@ -94,34 +95,69 @@ function showGame(frame) {
   stopMusic();
 }
 
-function startGame() {
-  const loading = document.createElement("p");
-  loading.id = "loading";
-  loading.textContent = "Loading…";
-  document.body.append(loading);
+function playLoadingVideo() {
+  return new Promise(resolve => {
+    const events = new AbortController();
+    const options = { once: true, signal: events.signal };
+    const timeout = setTimeout(finish, LOAD_TIMEOUT_MS);
+
+    function finish() {
+      clearTimeout(timeout);
+      events.abort();
+      loadingVideo.pause();
+      resolve();
+    }
+
+    loadingVideo.addEventListener("ended", finish, options);
+    loadingVideo.addEventListener("error", finish, options);
+    loadingVideo.play().catch(finish);
+  });
+}
+
+function waitForGame(frame) {
+  return new Promise(resolve => {
+    const began = performance.now();
+    const poll = setInterval(() => {
+      if (isMapReady(frame) || performance.now() - began > LOAD_TIMEOUT_MS) {
+        clearInterval(poll);
+        setTimeout(resolve, 300); // let the first frame paint
+      }
+    }, 100);
+  });
+}
+
+async function startGame(character) {
+  loading.hidden = false;
+  const videoFinished = playLoadingVideo();
 
   const frame = document.createElement("iframe");
   frame.id = "game";
   frame.title = "Pass or Perish";
   frame.allow = "fullscreen; autoplay";
   frame.allowFullscreen = true;
-  frame.src = GAME_URL;
+  frame.inert = true;
+  frame.src = `${GAME_URL}?character=${encodeURIComponent(character)}`;
   document.body.append(frame);
 
-  const began = performance.now();
-  const poll = setInterval(() => {
-    if (isMapReady(frame) || performance.now() - began > LOAD_TIMEOUT_MS) {
-      clearInterval(poll);
-      setTimeout(() => showGame(frame), 300); // let the first frame paint
-    }
-  }, 100);
+  await Promise.all([videoFinished, waitForGame(frame)]);
+  showGame(frame);
 }
 
 document.getElementById("start").addEventListener("click", () => {
   if (starting) return;
   starting = true;
+  stage.inert = true;
   stage.classList.add("leaving");
-  startGame();
+  openCharacterSelect({
+    sound: blip,
+    onConfirm: startGame,
+    onBack() {
+      starting = false;
+      stage.inert = false;
+      stage.classList.remove("leaving");
+      document.getElementById("start").focus();
+    }
+  });
 });
 
 // Options has no action on purpose

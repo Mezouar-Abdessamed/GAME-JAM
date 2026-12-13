@@ -109,17 +109,24 @@ nav button:active {
 
 #loading {
   position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 12%;
-  text-align: center;
-  color: #ead6b4;
-  font-size: 2rem;
-  pointer-events: none;
-  opacity: 0;
-  animation: loading-in .5s .6s forwards;
+  inset: 0;
+  z-index: 1;
+  background: #000;
 }
-@keyframes loading-in { to { opacity: .85; } }
 
-body.in-game .stage,
-body.in-game #loading { display: none; }
+#loading-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#loading-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+body.in-game .stage { display: none; }

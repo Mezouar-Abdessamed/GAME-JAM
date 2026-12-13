@@ -1,6 +1,8 @@
 import { canStand, overlapPolygons, validPolygon } from "./department-geometry.js";
 import { campusData, CAMPUS, groundExit } from "./department-campus.js";
 import { floorLights } from "./department-details.js";
+import { alignDoorFrames } from "./department-door-frames.js";
+import { addWallOcclusion } from "./department-wall-occlusion.js";
 
 export const floors = ["ground_floor", "first_floor", "second_floor"];
 export const directions = ["down", "down_left", "left", "up_left", "up", "up_right", "right", "down_right"];
@@ -10,7 +12,8 @@ export const layers = {
   interactions: "#aea4f9", lights: "#ffc280"
 };
 const draftKey = path => `department-geometry-v1:${path}`;
-const backgroundFor = floor => floor === CAMPUS ? campusData.background : floors[floor] + ".jpeg";
+const floorBackgrounds = ["ground_floor.jpeg", "first_floor.png", "second_floor.png"];
+const backgroundFor = floor => floor === CAMPUS ? campusData.background : floorBackgrounds[floor];
 
 export const newId = () => crypto.randomUUID();
 export function rectangle(x, y, w, h) {
@@ -20,6 +23,7 @@ export function rectangle(x, y, w, h) {
 export function upgradeMap(data, floor, source) {
   data.floor ??= floor;
   data.background ??= source?.background ?? backgroundFor(floor);
+  if (data.background === floors[floor] + ".jpeg") data.background = backgroundFor(floor);
   data.nonwalk ??= [];
   if (Array.isArray(data.solid)) {
     const openings = data.solid.filter(item => /atrium opening and railing/i.test(item.label));
@@ -186,6 +190,8 @@ function image(name) {
 export async function loadCampus() {
   const data = upgradeMap(structuredClone(campusData), CAMPUS);
   const artwork = await image(data.background);
+  alignDoorFrames(data);
+  addWallOcclusion(data);
   validateMap(data, artwork.naturalWidth, artwork.naturalHeight, CAMPUS);
   return {path: "campus", artwork, data, source: data, doorArt: new Map()};
 }
@@ -202,12 +208,100 @@ export async function prepareDoorArt(data) {
   return new Map(pairs);
 }
 
+// The newer floor exports keep the gameplay coordinates but change the east-side artwork.
+const floorPassages = [
+  {
+    imageSize: [1670, 942],
+    mapSize: [2688, 1516],
+    id: "east-lobby-arch",
+    label: "East lobby archway",
+    doorway: true,
+    walk: [[1020, 892], [1049, 884], [1061, 872], [1114, 866], [1155, 866], [1155, 921], [1110, 921],
+           [1081, 925], [1020, 925]],
+    cover: [{
+      id: "cover-east-lobby-arch",
+      label: "East lobby archway",
+      points: [[1026, 871], [1027, 812], [1029, 803], [1036, 794], [1047, 788], [1061, 787], [1080, 789],
+               [1095, 795], [1108, 805], [1118, 817], [1125, 835], [1130, 854], [1131, 923], [1123, 927],
+               [1114, 930], [1091, 930], [1092, 852], [1089, 838], [1082, 826], [1075, 817], [1067, 810],
+               [1061, 806], [1053, 805], [1047, 808], [1043, 817], [1043, 873], [1038, 881], [1034, 885],
+               [1028, 883]],
+      depth: 931,
+      depthPath: [[1026, 885], [1045, 885], [1064, 903], [1087, 926], [1131, 931]]
+    }]
+  },
+  {
+    imageSize: [1671, 941],
+    mapSize: [2688, 1512],
+    id: "east-balcony-arch",
+    label: "East balcony archway",
+    doorway: true,
+    walk: [[1007, 895], [1034, 895], [1053, 900], [1067, 886], [1085, 877], [1147, 877], [1147, 935],
+           [1114, 939], [1069, 943], [1010, 932]],
+    cover: [{
+      id: "cover-east-balcony-arch",
+      label: "East balcony archway",
+      points: [[1038, 885], [1038, 832], [1040, 821], [1047, 812], [1059, 807], [1078, 801], [1088, 803],
+               [1104, 812], [1115, 823], [1125, 838], [1132, 856], [1137, 878], [1141, 903], [1141, 942],
+               [1100, 946], [1101, 889], [1099, 874], [1093, 857], [1086, 845], [1078, 835], [1069, 829],
+               [1061, 827], [1055, 829], [1050, 835], [1049, 882], [1045, 890], [1041, 892]],
+      depth: 946,
+      depthPath: [[1038, 896], [1057, 895], [1076, 916], [1100, 945], [1141, 946]]
+    }]
+  },
+  {
+    imageSize: [1672, 941],
+    mapSize: [2630, 1472],
+    id: "east-library-passage",
+    label: "East library passage",
+    walk: [[1027, 903], [1058, 907], [1099, 905], [1146, 901], [1146, 925], [1120, 928], [1084, 932],
+           [1054, 946], [1032, 946]],
+    cover: [{
+      id: "cover-east-library-corner",
+      label: "East library corner pier",
+      points: [[1039, 819], [1043, 808], [1051, 802], [1076, 802], [1085, 807], [1090, 816], [1090, 884],
+               [1086, 895], [1079, 903], [1052, 903], [1044, 899], [1040, 888]],
+      depth: 905
+    }, {
+      id: "cover-east-library-balustrade",
+      label: "East library passage balustrade",
+      points: [[1063, 982], [1073, 968], [1079, 953], [1080, 942], [1089, 936], [1097, 934], [1111, 934],
+               [1120, 939], [1126, 947], [1126, 967], [1120, 979], [1111, 989], [1097, 995], [1059, 991]],
+      depth: 991,
+      depthPath: [[1059, 991], [1073, 978], [1085, 961], [1100, 959], [1126, 967]]
+    }]
+  }
+];
+
+export function prepareFloorGeometry(data, floor, artworkWidth, artworkHeight) {
+  const source = upgradeMap(data, floor);
+  const passage = floorPassages[floor];
+  if (passage && artworkWidth === passage.imageSize[0] && artworkHeight === passage.imageSize[1]) {
+    const {id, label, walk, cover, doorway} = passage;
+    const shapes = {
+      walk: [{id: `walk-${id}`, label, points: walk}],
+      cover,
+      doors: doorway ? [{id: `door-${id}`, label, points: walk, mode: "passage"}] : []
+    };
+    for (const [layer, entries] of Object.entries(shapes)) {
+      const missing = entries.filter(item => !source[layer].some(shape => shape.id === item.id));
+      source[layer].push(...structuredClone(missing));
+    }
+    alignDoorFrames(source);
+    addWallOcclusion(source);
+    validateMap(source, ...passage.mapSize, floor);
+  } else {
+    validateMap(source, artworkWidth, artworkHeight, floor);
+  }
+  return source;
+}
+
 export async function loadMap(path, floor) {
   const response = await fetch(new URL(path + ".json", folder));
   if (!response.ok) throw Error(`Could not load ${path}.json (HTTP ${response.status}).`);
-  const source = upgradeMap(await response.json(), floor);
-  const artwork = await image(path + ".jpeg");
-  validateMap(source, artwork.naturalWidth, artwork.naturalHeight, floor);
+  const data = await response.json();
+  const artwork = await image(backgroundFor(floor));
+  const source = prepareFloorGeometry(data, floor, artwork.naturalWidth, artwork.naturalHeight);
   return {path, artwork, data: source, source, doorArt: await prepareDoorArt(source)};
 }
 

@@ -3,13 +3,18 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { bounds, canInspect, canReach, canStand, contains, doorOpen, invalidateGeometry, moveFeet, toggleDoor, validPolygon } from "./department-geometry.js";
-import { floors, mapWarnings, rectangle, resolveSpawn, upgradeMap, validateMap } from "./department-map.js";
-import { actorBounds, depthAt, maskApplies } from "./department-renderer.js";
+import { floors, mapWarnings, prepareFloorGeometry, rectangle, resolveSpawn, upgradeMap, validateMap } from "./department-map.js";
+import { actorBounds, createWallProjection, depthAt, maskApplies, wallProjectedY } from "./department-renderer.js";
 import { createMovement } from "./department-movement.js";
+import { campusData, CAMPUS } from "./department-campus.js";
+import { alignDoorFrames } from "./department-door-frames.js";
+import { addWallOcclusion } from "./department-wall-occlusion.js";
 
+const artworkSizes = [[1670,942], [1671,941], [1672,941]];
 const assets = floors.map((path, floor) => {
   const base = new URL(`./departement%20map/${path}`, import.meta.url);
-  const data = JSON.parse(readFileSync(new URL(base.href + ".json"), "utf8"));
+  const source = JSON.parse(readFileSync(new URL(base.href + ".json"), "utf8"));
+  const data = prepareFloorGeometry(source, floor, ...artworkSizes[floor]);
   return {data, floor, base};
 });
 
@@ -32,24 +37,239 @@ function reachable(data, ids = ["entry", "east-wing"]) {
   return visited;
 }
 
-test("The painted partitions keep the indoor wings separate", () => {
+test("The side passages connect each floor entrance to the east wing", () => {
   for (const {data} of assets) {
     const [[ex,ey]] = data.spawns.find(item => item.id === "east-wing").points;
-    assert(!reachable(data, ["entry"]).some(([x,y]) => Math.hypot(ex-x, ey-y) < 12), data.name);
+    assert(reachable(data, ["entry"]).some(([x,y]) => Math.hypot(ex-x, ey-y) < 12), data.name);
   }
 });
 
-const originalHashes = ["3e28b523197bc642d833c86998180e6818bf1a07d604a91da071f73f07a889cf",
-  "acaee60193365df683899ff361371f98c5b559d3e2bdfd38d8f62c165fb2d747",
-  "f54a4f5ea43b5634ba2482a017b9dec69730746f100ea288042ac4eb8d470d63"];
+test("The new ground-floor arch is walk-through and masks the frame around the opening", () => {
+  const {data} = assets[0];
+  const west = [1016,900], east = [1165,900];
+  const door = data.doors.find(item => item.id === "door-east-lobby-arch");
+  assert(doorOpen(data, door));
+  assert(canReach(data, ...west, ...east));
+  assert(canReach(data, ...east, ...west));
+  assert(!canStand(data, 1104, 851));
+  assert(!canStand(data, 1104, 943));
+
+  const arch = data.cover.find(item => item.id === "cover-east-lobby-arch");
+  assert(contains(arch, 1107, 880));
+  assert(!contains(arch, 1066, 861));
+  const sprite = {left:1051, top:799, right:1109, bottom:901};
+  assert(maskApplies({item:arch, ...bounds(arch)}, {x:1080,y:900}, sprite));
+  assert(!maskApplies({item:arch, ...bounds(arch)}, {x:1080,y:937}, sprite));
+});
+
+test("The first-floor arch matches the opening on the new balcony artwork", () => {
+  const {data} = assets[1];
+  const door = data.doors.find(item => item.id === "door-east-balcony-arch");
+  assert(doorOpen(data, door));
+  assert(canReach(data, 1017, 918, 1167, 918));
+  assert(canReach(data, 1167, 918, 1017, 918));
+  assert(!canStand(data, 1101, 863));
+  assert(!canStand(data, 1100, 950));
+
+  const arch = data.cover.find(item => item.id === "cover-east-balcony-arch");
+  assert(contains(arch, 1110, 898));
+  assert(!contains(arch, 1076, 886));
+  const sprite = {left:1065, top:817, right:1120, bottom:921};
+  assert(maskApplies({item:arch, ...bounds(arch)}, {x:1097,y:918}, sprite));
+  assert(!maskApplies({item:arch, ...bounds(arch)}, {x:1097,y:949}, sprite));
+});
+
+test("The second-floor path follows the open tiles between the library walls", () => {
+  const {data} = assets[2];
+  assert(canReach(data, 1017, 918, 1167, 918));
+  assert(canReach(data, 1167, 918, 1017, 918));
+  assert(!canStand(data, 1101, 863));
+  assert(!canStand(data, 1100, 950));
+  assert(!data.doors.some(door => contains(door, 1099, 918)));
+
+  const pier = data.cover.find(item => item.id === "cover-east-library-corner");
+  const sprite = {left:1046, top:818, right:1103, bottom:921};
+  assert(!maskApplies({item:pier, ...bounds(pier)}, {x:1080,y:918}, sprite));
+});
+
+test("Every doorway has frame occlusion behind its threshold in either direction", () => {
+  const campus = upgradeMap(structuredClone(campusData), CAMPUS);
+  alignDoorFrames(campus);
+  validateMap(campus, 1536, 1024, CAMPUS);
+  assert(campus.cover.some(mask => mask.id === "cover-door-campus-gate"));
+
+  for (const {data} of assets) {
+    for (const passage of [...data.doors, ...data.stairs]) {
+      const maskId = passage.id.startsWith("door-east-")
+        ? "cover-" + passage.id.slice("door-".length)
+        : "cover-door-" + passage.id;
+      const frame = data.cover.find(mask => mask.id === maskId);
+      assert(frame, data.name + ": " + passage.label);
+      const region = bounds(frame);
+      const x = (region.left + region.right) / 2;
+      const depth = depthAt(frame, x);
+      const sprite = {left: x - 32, right: x + 32, top: region.top - 5, bottom: depth + 6};
+      assert(maskApplies({item: frame, ...region}, {x, y: depth - 1}, sprite));
+      assert(!maskApplies({item: frame, ...region}, {x, y: depth + 1}, sprite));
+    }
+  }
+});
+
+test("Wall masks use depth on all maps and leave adjacent openings clear", () => {
+  const campus = upgradeMap(structuredClone(campusData), CAMPUS);
+  const walkBefore = structuredClone(campus.walk);
+  addWallOcclusion(campus);
+  validateMap(campus, 1536, 1024, CAMPUS);
+  assert.deepEqual(campus.walk, walkBefore);
+
+  const cases = [
+    [assets[0].data, "lab-south-divider-west", [1889, 1025], [1930, 1027]],
+    [assets[1].data, "south-room-divider", [1904, 1090], [1862, 1090]],
+    [assets[2].data, "library-hall-divider", [1868, 1004], [1827, 1004]],
+    [campus, "department-east-front", [1095, 510], [952, 541]]
+  ];
+  for (const [data, id, wallPixel, adjacentPixel] of cases) {
+    const item = data.cover.find(mask => mask.id === "cover-wall-" + id);
+    assert(contains(item, ...wallPixel), data.name);
+    assert(!contains(item, ...adjacentPixel), data.name);
+    const region = bounds(item);
+    const [x, y] = wallPixel;
+    const depth = depthAt(item, x);
+    const sprite = {left: x - 24, top: y - 36, right: x + 24, bottom: depth + 1};
+    assert(maskApplies({item, ...region}, {x, y: depth - 1}, sprite));
+    assert(!maskApplies({item, ...region}, {x, y: depth + 1}, sprite));
+  }
+});
+
+test("The lobby foreground pillars cover the feet and leave the head above the wall", () => {
+  const {data} = assets[0];
+  for (const [side, x] of [["west", 542], ["east", 833]]) {
+    const pillar = data.cover.find(item => item.id === "cover-wall-lobby-front-pillar-" + side);
+    const mask = {item: pillar, ...bounds(pillar)};
+    const sprite = {left: x - 28, top: 1098, right: x + 28, bottom: 1180};
+    assert(canStand(data, x, 1178));
+    assert(maskApplies(mask, {x, y: 1178}, sprite));
+    assert(contains(pillar, x, 1177));
+    assert(!contains(pillar, x, 1110));
+    assert(!maskApplies(mask, {x, y: 1216}, sprite));
+  }
+});
+
+test("Front crowns and wall faces clip only the overlapping part of the sprite", () => {
+  const cases = [
+    [assets[0].data, "wing-front-west-pillar", [1444, 1180]],
+    [assets[1].data, "balcony-front-east-pillar", [831, 1178]],
+    [assets[2].data, "balcony-front-east-pillar", [816, 1144]]
+  ];
+  for (const [data, id, [x, y]] of cases) {
+    const item = data.cover.find(mask => mask.id === "cover-wall-" + id);
+    const region = bounds(item);
+    const head = [x, region.top - 15];
+    assert(contains(item, x, y));
+    assert(!contains(item, ...head));
+    assert(maskApplies({item, ...region}, {x, y},
+      {left: x - 27, top: head[1], right: x + 27, bottom: y + 2}));
+    assert(!maskApplies({item, ...region}, {x, y: depthAt(item, x) + 1},
+      {left: x - 27, top: head[1], right: x + 27, bottom: depthAt(item, x) + 3}));
+    assert(data.cover.some(mask => mask.id === "cover-wall-wing-front-stone"));
+  }
+
+  const campus = upgradeMap(structuredClone(campusData), CAMPUS);
+  addWallOcclusion(campus);
+  const retaining = campus.cover.find(mask => mask.id === "cover-wall-west-courtyard-retaining-wall");
+  assert(contains(retaining, 485, 509));
+  assert(!contains(retaining, 485, 522));
+  assert(campus.cover.some(mask => mask.id === "cover-wall-south-pool-annex"));
+});
+
+test("Partial wall contact aligns the sprite with the stone while keeping the walk boundary", () => {
+  const contacts = [
+    [0, 691, 1193, 1207],
+    [0, 1428, 929, 941],
+    [1, 700, 1195, 1208],
+    [2, 680, 1153, 1165]
+  ];
+  for (const [floor, x, y, minimum] of contacts) {
+    const {data} = assets[floor];
+    assert(canStand(data, x, y), data.name);
+    const renderY = wallProjectedY(data, {x, y});
+    assert(renderY >= minimum, `${data.name} at ${x},${y}: ${renderY}`);
+    assert(!canReach(data, x, y, x, renderY), data.name);
+  }
+
+  const {data} = assets[0];
+  for (const [x, y] of [[691, 1150], [833, 1178], [283, 1092], [1660, 919]]) {
+    assert.equal(wallProjectedY(data, {x, y}), y, `Position ${x},${y}`);
+  }
+  const aboveEntrance = data.cover.find(item => item.id === "cover-wall-entrance-west-parapet");
+  const silhouette = {item: aboveEntrance, ...bounds(aboveEntrance)};
+  assert(maskApplies(silhouette, {x: 283, y: 1092},
+    {left: 255, right: 311, top: 1016, bottom: 1093}));
+  assert(!contains(aboveEntrance, 283, 1120));
+});
+
+test("Wall projection stays tied to contact and transitions without a jump", () => {
+  const {data} = assets[0];
+  assert.equal(wallProjectedY(data, {x:691, y:1175}), 1175);
+
+  const projection = createWallProjection();
+  const actor = {x:791, y:1183};
+  const dt = 1000 / 60;
+  const originalY = actor.y;
+  assert.equal(projection(data, actor, originalY + 28, 0), originalY + 28);
+
+  actor.x += 2;
+  const first = projection(data, actor, originalY, dt);
+  assert(first < originalY + 28 && first >= originalY + 25.5);
+  let previous = first;
+  for (let frame = 2; frame <= 30; frame++) {
+    const current = projection(data, actor, originalY, frame * dt);
+    assert(current <= previous && previous - current <= 2.500001);
+    previous = current;
+  }
+  assert.equal(previous, originalY);
+
+  actor.x += 100;
+  assert.equal(projection(data, actor, originalY + 12, 31 * dt), originalY + 12);
+  assert.equal(projection(assets[1].data, actor, originalY, 32 * dt), originalY);
+});
+
+test("Approaching walls and passing their corners bounds visual changes without moving the hitbox", () => {
+  const dt = 1000 / 60;
+  for (const [floor, x, y, key] of [
+    [0, 691, 1150, "arrowdown"], [0, 800, 1168, "arrowright"],
+    [1, 1060, 918, "arrowright"], [2, 1025, 918, "arrowright"]
+  ]) {
+    const {data} = assets[floor];
+    const player = {x, y, scale:1, direction:"down", stride:0, elapsed:0, animation:"idle"};
+    const movement = createMovement();
+    const projection = createWallProjection();
+    const keys = new Set([key]);
+    let offset = projection(data, player, wallProjectedY(data, player), 0) - player.y;
+    for (let frame = 1; frame <= 60; frame++) {
+      movement.update(data, player, keys, dt / 1000, false);
+      const ground = [player.x, player.y];
+      const target = wallProjectedY(data, player);
+      const next = projection(data, player, target, frame * dt) - player.y;
+      assert(Math.abs(next - offset) <= 2.500001, data.name);
+      assert.deepEqual([player.x, player.y], ground);
+      assert(canStand(data, ...ground), data.name);
+      offset = next;
+    }
+  }
+});
+
+const originalHashes = ["71cd0a5daeeee8f8793aea0e9312de9a20e3648f7a9f0e794e5829ec8ea23406",
+  "3eda313d304831fa3f988bbb038f579aaaea4e93a9939541edf251a43e2ef964",
+  "bc196ba2aa3476b014039a0539d35ba96f4369ceb865dd1ea7fdd790e08d6c23"];
 
 for (const {data, floor, base} of assets) {
   test(`${data.name}: unchanged artwork, valid map and safe landings`, () => {
-    const hash = createHash("sha256").update(readFileSync(new URL(base.href + ".jpeg"))).digest("hex");
+    const hash = createHash("sha256").update(readFileSync(new URL(data.background, base))).digest("hex");
     assert.equal(hash, originalHashes[floor]);
     const [width, height] = [[2688,1516], [2688,1512], [2630,1472]][floor];
     validateMap(data, width, height, floor);
-    assert.deepEqual(mapWarnings(data, assets), []);
+    assert.deepEqual(mapWarnings(data, [...assets, {data: campusData}]), []);
     for (const {points: [[x,y]]} of data.spawns) assert(canStand(data, x, y));
   });
 
@@ -61,7 +281,7 @@ for (const {data, floor, base} of assets) {
     const corridors = data.doors.filter(door => door.mode === "passage" && door.label !== "Main entrance");
     for (const door of corridors) {
       const {left, top, right, bottom} = bounds(door);
-      const horizontal = /classroom doorway|librarian office/i.test(door.label);
+      const horizontal = /classroom doorway|librarian office|east (lobby|balcony) archway/i.test(door.label);
       const starts = cells.filter(([x,y]) => contains(door,x,y) && (horizontal ? x <= (left + right)/2 - 4 : y <= (top + bottom)/2 - 4));
       const exits = cells.filter(([x,y]) => contains(door,x,y) && (horizontal ? x >= (left + right)/2 + 4 : y >= (top + bottom)/2 + 4));
       assert(starts.some(([x,y]) => exits.some(([ex,ey]) => Math.hypot(x-ex,y-ey) < 45 && canReach(data,x,y,ex,ey))),

@@ -8,37 +8,36 @@
 <link rel="stylesheet" href="department-walk.css">
 <link rel="stylesheet" href="department-book-options.css">
 </head>
-<body>
-<main>
-  <header>
-    <h1>Explore the Department</h1>
-    <div class="actions game-actions">
-      <label>Character
-        <select id="character" disabled>
-          <option value="abdesamed-new">Mucha</option>
-          <option value="manar">Manar</option>
-          <option value="yasser">Yasser</option>
-          <option value="anaghim">Anaghim</option>
-        </select>
-      </label>
-      <button id="map" aria-controls="overview" aria-expanded="false">Map <kbd>M</kbd></button>
-      <button id="pause" aria-haspopup="dialog">Pause <kbd>Esc</kbd></button>
-    </div>
-  </header>
+<body class="play-view">
+<main aria-label="Explore the Department">
   <div class="scene">
     <canvas tabindex="0" aria-label="Playable department map"></canvas>
     <div class="location">
       <output id="status" aria-live="polite">Loading maps and character…</output>
       <span id="area" hidden></span>
     </div>
-    <aside id="overview" aria-label="Current floor overview" hidden>
-      <div class="overview-header"><strong id="overview-title"></strong><span><span id="map-character">Mucha</span> <i></i></span></div>
-      <div class="map-preview">
-        <img id="overview-image" alt="">
-        <div id="map-stairs"></div>
-        <i id="map-player"></i>
+    <div class="game-hud">
+      <div class="actions game-actions">
+        <label>Character
+          <select id="character" disabled>
+            <option value="abdesamed-new">Corazon</option>
+            <option value="manar">Manar</option>
+            <option value="yasser">Yasser</option>
+            <option value="anaghim">Anaghim</option>
+          </select>
+        </label>
+        <button id="map" aria-controls="overview" aria-expanded="false">Map <kbd>M</kbd></button>
+        <button id="pause" aria-haspopup="dialog">Pause <kbd>Esc</kbd></button>
       </div>
-    </aside>
+      <aside id="overview" aria-label="Current map" hidden>
+        <div class="overview-header"><strong id="overview-title"></strong><span><span id="map-character">Corazon</span> <i></i></span></div>
+        <div class="map-preview">
+          <canvas id="overview-image" aria-hidden="true"></canvas>
+          <div id="map-stairs"></div>
+          <i id="map-player"></i>
+        </div>
+      </aside>
+    </div>
     <button id="prompt" hidden><kbd>E</kbd><span id="prompt-label"></span></button>
     <article id="inspection" aria-live="polite" hidden>
       <div class="inspection-header">
@@ -63,7 +62,6 @@
       </select></label>
       <button id="restart">Return to campus entrance</button>
     </div>
-    <p><kbd>WASD</kbd> or <kbd>Arrows</kbd> Move · <kbd>Shift</kbd> Run · <kbd>E</kbd> Interact · <kbd>M</kbd> Map</p>
   </div>
     <div class="options-book" hidden>
       <div class="book-page book-page-left" aria-hidden="true"><span>?</span></div>
@@ -97,12 +95,6 @@
       </section>
     </div>
   </dialog>
-  <footer aria-label="Controls">
-    <span><kbd>WASD</kbd> <kbd>Arrows</kbd> Move</span>
-    <span><kbd>Shift</kbd> Run</span>
-    <span><kbd>E</kbd> Interact</span>
-    <span><kbd>M</kbd> Map</span>
-  </footer>
 </main>
 <script type="module" src="department-walk.js"></script>
 </body>

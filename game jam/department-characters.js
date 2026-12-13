@@ -2,6 +2,7 @@ import { Abdesamed, frameDuration } from "./abdesamedzip/abdesamed/abdesamed.js"
 
 // Visible height of Manar's neutral down-facing pose, measured from the PNG alpha.
 const manarHeight = 103;
+const characterRenderScale = 0.75;
 const characters = {
   manar: {
     folder: "./Manar/directional/",
@@ -18,6 +19,9 @@ const characters = {
   anaghim: {
     folder: "./Anaghim_RPG_Character_Package_Overworld_Expanded/Anaghim_RPG_Package/",
     manifestFile: "map-gait.json", ground: 124, visibleHeight: 115
+  },
+  guide: {
+    folder: "./guide_idle/", ground: 188, visibleHeight: 164, animations: ["idle"]
   }
 };
 const packs = new Map();
@@ -39,12 +43,13 @@ export function loadDepartmentCharacter(id) {
 async function loadPack(id) {
   const character = characters[id];
   const root = new URL(character.folder, import.meta.url);
-  const {manifest, frames} = await Abdesamed.load(root.href, character.manifestFile ?? "sprites.json", movement);
-  const spriteScale = manarHeight / character.visibleHeight;
+  const animations = character.animations ?? movement;
+  const {manifest, frames} = await Abdesamed.load(root.href, character.manifestFile ?? "sprites.json", animations);
+  const spriteScale = manarHeight * characterRenderScale / character.visibleHeight;
   const width = (manifest.frameWidth ?? manifest.frameSize.width) * spriteScale;
   const height = (manifest.frameHeight ?? manifest.frameSize.height) * spriteScale;
   const anchor = {x: width / 2, y: character.ground * spriteScale};
-  const poses = Object.fromEntries(movement.map(animation => [
+  const poses = Object.fromEntries(animations.map(animation => [
     animation, Object.fromEntries(manifest.directions.map(direction => {
       const images = frames.get(`${animation}/${direction}`);
       if (!images?.length) throw new Error(`Missing ${id} pose: ${animation}/${direction}`);

@@ -4,6 +4,7 @@ const circle = (label, x, y, radius) => ({label, points:[[x,y]], radius});
 
 export const CAMPUS = 3;
 export const CAMPUS_START = "south-avenue";
+export const campusGuide = {x: 862, y: 548};
 export const campusGate = {
   ...polygon("Enter department", [[916,535],[930,526],[950,538],[978,546],[980,564],[957,565],[935,556]]),
   destination: 0, spawn: "from-campus", facing: "up", cooldown: .55
