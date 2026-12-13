@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pass or Perish</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&display=swap">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <main class="stage">
+    <h1><img class="logo" src="assets/logo.png" alt="Pass or Perish"></h1>
+    <nav aria-label="Main menu">
+      <button id="start" type="button">Start</button>
+      <button id="options" type="button">Options</button>
+      <button id="exit" type="button">Exit</button>
+    </nav>
+  </main>
+  <div id="goodbye" hidden>
+    <p>Thanks for playing. You can close this tab now.</p>
+    <button id="back" type="button">Back to menu</button>
+  </div>
+  <div id="loading" hidden>
+    <video id="loading-video" src="../loading.mp4" preload="auto" muted playsinline aria-hidden="true"></video>
+    <p id="loading-status" role="status">Loading&hellip;</p>
+  </div>
+  <script src="menu.js"></script>
+</body>
+</html>
