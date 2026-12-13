@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <script>if (performance.getEntriesByType("navigation")[0]?.type === "reload") location.replace("menu/index.html");</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="menu/loading.css">
 <title>Explore the Department</title>
 <link rel="stylesheet" href="department-walk.css">
 <link rel="stylesheet" href="department-book-options.css">
@@ -20,7 +21,7 @@
       <div class="actions game-actions">
         <label>Character
           <select id="character" disabled>
-            <option value="abdesamed-new">Mucha</option>
+            <option value="abdesamed-new">Corazon</option>
             <option value="manar">Manar</option>
             <option value="yasser">Yasser</option>
             <option value="anaghim">Anaghim</option>
@@ -30,7 +31,7 @@
         <button id="pause" aria-haspopup="dialog">Pause <kbd>Esc</kbd></button>
       </div>
       <aside id="overview" aria-label="Current map" hidden>
-        <div class="overview-header"><strong id="overview-title"></strong><span><span id="map-character">Mucha</span> <i></i></span></div>
+        <div class="overview-header"><strong id="overview-title"></strong><span><span id="map-character">Corazon</span> <i></i></span></div>
         <div class="map-preview">
           <canvas id="overview-image" aria-hidden="true"></canvas>
           <div id="map-stairs"></div>
@@ -54,7 +55,7 @@
     <div class="pause-options">
       <button id="resume" autofocus>Resume</button>
       <button id="book-options">Options</button>
-      <button id="sound" aria-pressed="false">Sound off</button>
+      <button id="sound" aria-pressed="true">Sound on</button>
       <button id="fullscreen">Toggle fullscreen</button>
       <label>Camera zoom <select id="zoom">
         <option value=".75">75%</option><option value="1" selected>100%</option>
@@ -85,7 +86,7 @@
       <section class="book-panel" data-screen="sounds" aria-labelledby="book-sounds-title" hidden>
         <h2 id="book-sounds-title">Sounds</h2>
         <label>Music Volume <output>Unavailable</output><input type="range" disabled></label>
-        <label>SFX Volume <output id="book-sfx-value" for="book-sfx">100%</output><input id="book-sfx" type="range" min="0" max="100" value="100"></label>
+        <label>Game Volume <output id="book-sfx-value" for="book-sfx">100%</output><input id="book-sfx" type="range" min="0" max="100" value="100"></label>
         <button data-back>Back</button>
       </section>
       <section class="book-panel" data-screen="controls" aria-labelledby="book-controls-title" hidden>
@@ -96,6 +97,8 @@
     </div>
   </dialog>
 </main>
+<script src="menu/campfire.js"></script>
+<script>if(window===parent)campScreen.show()</script>
 <script type="module" src="department-walk.js"></script>
 </body>
 </html>

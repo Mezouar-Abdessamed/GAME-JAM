@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="menu/loading.css">
+<title>Side Fight | Pass or Perish</title>
+<link rel="stylesheet" href="death-menu.css">
+<style>
+body{margin:0;background:#0c0616;display:grid;place-items:center;height:100dvh;color:#ffe5bb}
+canvas{width:min(100vw,177.777vh)}
+p{position:absolute;background:#180d26;padding:1em;font:22px Georgia}
+</style>
+<canvas width="1280" height="720" aria-label="Side Fight"></canvas>
+<p hidden></p>
+<nav id="death" aria-label="You died" hidden>
+  <button type="button" aria-label="Restart"></button>
+  <button type="button" aria-label="Exit game" title="Exit game"></button>
+</nav>
+<script src="menu/campfire.js"></script>
+<script>campScreen.show()</script>
+<script type="module" src="side-fight.js"></script>
+</html>

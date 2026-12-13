@@ -235,17 +235,22 @@ export function createActorRenderer(pack) {
       const sprite = actorBounds(spritePack.manifest, {...actor, y: drawY});
       if (!buffers.has(spritePack)) buffers.set(spritePack, new Map());
       const sizes = buffers.get(spritePack);
-      if (!sizes.has(scale)) {
-        const buffer = canvasOf(sprite.width, sprite.height);
+      // Keep high-resolution sprites detailed when the camera magnifies the map.
+      // Integer tiers bound the cache while the camera eases between zoom levels.
+      const density = spritePack.highResolution ? Math.min(4, Math.max(1, Math.ceil(ctx.getTransform().a))) : 1;
+      const key = scale + "/" + density;
+      if (!sizes.has(key)) {
+        const buffer = canvasOf(sprite.width * density, sprite.height * density);
         const surface = buffer.getContext("2d");
         surface.imageSmoothingEnabled = false;
-        sizes.set(scale, {buffer, surface});
+        surface.scale(density, density);
+        sizes.set(key, {buffer, surface});
       }
-      const {buffer, surface} = sizes.get(scale);
+      const {buffer, surface} = sizes.get(key);
       const x = Math.round(actor.x), y = Math.round(drawY);
       const {left, top} = sprite;
       const fx = x - left, fy = y - top;
-      surface.clearRect(0, 0, buffer.width, buffer.height);
+      surface.clearRect(0, 0, sprite.width, sprite.height);
       surface.save();
       surface.translate(fx, fy);
       surface.scale(scale, scale);
@@ -261,7 +266,7 @@ export function createActorRenderer(pack) {
         visible.push(mask.item.id ?? mask.item.label);
       }
       surface.globalCompositeOperation = "source-over";
-      ctx.drawImage(buffer, left, top);
+      ctx.drawImage(buffer, left, top, sprite.width, sprite.height);
     }
     return visible;
   };

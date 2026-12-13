@@ -6,6 +6,8 @@ const CELL = 96;
 const cache = new WeakMap();
 const doorStates = new WeakMap();
 
+export function resetDoors(map) { doorStates.delete(map); }
+
 export function doorOpen(map, door) {
   return door.mode === "passage" || Boolean(door.mode === "hinged" && !door.locked && doorStates.get(map)?.has(door.id));
 }

@@ -1,0 +1,49 @@
+﻿#death {
+  position:fixed;
+  inset:0;
+  margin:auto;
+  width:min(100vw,177.777dvh);
+  aspect-ratio:16/9;
+
+  max-height:100dvh;
+  background:var(--art) center/100% 100% no-repeat;
+  container-type:size;
+  height:min(56.25vw,100dvh);
+  animation:reveal .36s ease-out both;
+}
+@keyframes reveal {
+  from {opacity:0;filter:brightness(.4)}
+  to {opacity:1;filter:brightness(1)}
+}
+#death button {
+  position:absolute;
+  background:none;
+  border:0;
+  padding:0;
+  cursor:pointer;
+  transition:scale .12s,filter .12s;
+}
+#death button::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:var(--art);
+  background-size:100cqw 100cqh;
+  background-position:var(--offset);
+  background-repeat:no-repeat;
+  clip-path:polygon(0 50%,6% 38%,10% 6%,42% 13%,50% 0,58% 13%,90% 6%,94% 38%,100% 50%,94% 63%,90% 96%,58% 87%,50% 100%,42% 87%,10% 96%,6% 63%);
+}
+#death button:hover,#death button:focus-visible,#death button.selected {
+  outline:none;
+  scale:1.08;
+  filter: brightness(1.25) drop-shadow(0 0 .9cqw #b45cff);
+  z-index:1;
+}
+#death button:active,#death button.pressed {
+  scale:.95;
+  filter:brightness(.85);
+}
+@media(prefers-reduced-motion:reduce){
+  #death {animation:none}
+  #death button {transition:none}
+}
