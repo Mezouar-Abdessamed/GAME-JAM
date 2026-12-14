@@ -1,6 +1,6 @@
 const GAME_URL = "../department-walk.html";
 const MUSIC_URL = "assets/Sea_of_Sorrow.mp3";
-const MUSIC_VOLUME = 0.5;      // 0 to 1
+
 const LOAD_TIMEOUT_MS = 45000; // show the game anyway after this long
 
 const stage = document.querySelector(".stage");
@@ -16,7 +16,25 @@ let starting = false;
 // ---------- Menu music ----------
 const music = new Audio(MUSIC_URL);
 music.loop = true;
-music.volume = MUSIC_VOLUME;
+const settings=document.getElementById("settings");
+const options=document.getElementById("options");
+function bindVolume(id,key,update){
+  const slider=document.getElementById(id);
+  const output=slider.parentElement.querySelector("output");
+  function apply(){
+    output.value=slider.value+"%";
+    update(slider.valueAsNumber/100);
+  }
+  try{slider.value=localStorage.getItem(key)??slider.defaultValue}catch{}
+  apply();
+  slider.oninput=()=>{
+    apply();
+    try{localStorage.setItem(key,slider.value)}catch{}
+  };
+}
+let effectLevel=1;
+bindVolume("menu-volume","menu.musicVolume",level=>music.volume=level);
+bindVolume("game-volume","department.sfxVolume",level=>effectLevel=level);
 music.preload = "auto";
 
 // Browsers block sound until the first click or key press, so if autoplay
@@ -34,12 +52,13 @@ startMusic();
 
 // ---------- Short synth blip for the buttons ----------
 function blip(frequency) {
+  if(!effectLevel || !window.AudioContext)return;
   audio ??= new AudioContext();
   const tone = audio.createOscillator();
   const volume = audio.createGain();
   tone.type = "square";
   tone.frequency.value = frequency;
-  volume.gain.setValueAtTime(0.04, audio.currentTime);
+  volume.gain.setValueAtTime(0.04*effectLevel, audio.currentTime);
   volume.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.1);
   tone.connect(volume).connect(audio.destination);
   tone.start();
@@ -59,9 +78,9 @@ buttons.forEach(button => {
 function isMapReady(frame) {
   try {
     const doc = frame.contentDocument;
-    const picker = doc?.getElementById("character");
+
     const status = doc?.getElementById("status")?.textContent;
-    if (picker && !picker.disabled) return true;      // maps and character loaded
+    if (doc?.body?.dataset.gameReady==="true") return true;      // maps and character loaded
     return Boolean(status) && !/^Loading/.test(status); // the game reported an error
   } catch {
     return false;
@@ -129,7 +148,9 @@ document.getElementById("start").addEventListener("click", () => {
   });
 });
 
-// Options has no action on purpose
+options.onclick=()=>settings.showModal();
+settings.addEventListener("close",()=>options.focus());
+settings.querySelector("button").onclick=()=>blip(880);
 
 document.getElementById("exit").addEventListener("click", () => {
   window.close();
@@ -143,7 +164,7 @@ document.getElementById("back").addEventListener("click", () => {
 
 document.addEventListener("keydown", event => {
   const step = { ArrowUp: -1, ArrowDown: 1, KeyW: -1, KeyS: 1 }[event.code];
-  if (!step || !goodbye.hidden || starting) return;
+  if (!step || !goodbye.hidden || settings.open || starting) return;
   event.preventDefault();
   const current = buttons.indexOf(document.activeElement);
   const next = current < 0 ? 0 : (current + step + buttons.length) % buttons.length;
@@ -160,4 +181,4 @@ window.addEventListener("pageshow",event=>{
     startMusic();
   }
 });
-document.getElementById("fight").onclick = () => {removeUnlock();music.pause();audio?.suspend();campScreen.show();location.assign("../side-fight.html");};
+

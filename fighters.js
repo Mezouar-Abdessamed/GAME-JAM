@@ -171,7 +171,11 @@ export function missile(c,b,t){
   if(b.origin===undefined || b.wait>0)return;
   if(b.snow)return ice.drawSnowball(c,b,t);
   c.save();c.translate(b.x,b.y);
-  c.lineWidth=2;c.strokeStyle=b.color;c.shadowColor=b.color;c.shadowBlur=9;
+  c.lineWidth=2;c.strokeStyle=b.color;
+  // One halo per projectile, rather than a separate blur for every petal or ring.
+  const aura=c.createRadialGradient(0,0,2,0,0,41);
+  aura.addColorStop(0,b.color+"95");aura.addColorStop(1,b.color+"00");
+  c.fillStyle=aura;c.fillRect(-41,-41,82,82);
   if(b.id==="manar"){
     for(let i=0;i<9;i++)petal(c,-i*9,Math.sin(t*22+i)*13,t*12+i);
     for(let i=0;i<6;i++){c.rotate(Math.PI/3);petal(c,9,0,.8);}
@@ -212,11 +216,12 @@ export function field(c,p,t,y){
   }
   if(p.id==="anaghim"){
     if(p.crown>7.16){
-      c.shadowColor=p.color;c.shadowBlur=12;c.strokeStyle="#f7d5ff";c.lineWidth=5;
+      c.strokeStyle=p.color;c.lineWidth=9;
       const x=1000+Math.floor((8-p.crown)/.28)*55;
       c.beginPath();c.moveTo(x,120);
       for(let i=1;i<=16;i++)c.lineTo(x+Math.sin(i*17+Math.floor(t*16))*49,120+29*i);
-      c.stroke();
+      c.stroke();c.strokeStyle="#f7d5ff";c.lineWidth=4;c.stroke();
+      c.lineWidth=3;c.strokeStyle=p.color;
     }
     if(p.dream>3)for(let i=0;i<8;i++)
       ring(c,1050,y-(i*35+t*210)%280,130+48*Math.sin(i+t*4),25,.19*Math.sin(t*8+i));

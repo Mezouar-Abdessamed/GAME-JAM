@@ -47,10 +47,9 @@ nav button {
   cursor: pointer;
   transition: scale .12s, filter .12s, color .12s;
 }
-#start   { top: 58.4%; }
-#fight { top: 68.9%; }
-#options { top: 79.3%; }
-#exit { top: 89%; }
+#start { top: 60%; }
+#options { top: 71.5%; }
+#exit { top: 83%; }
 
 nav button:hover,
 nav button:focus-visible {
@@ -121,3 +120,33 @@ body.in-game .stage { display: none; }
   }
   .logo { width: 71dvh; left: 50%; translate: -50% 0; top: calc(50% - 29dvh); }
 }
+
+#settings {
+  width:min(390px,90vw);max-height:90dvh;margin:auto;
+  color:#ffe4b2;background:radial-gradient(ellipse at top,#462462,#19092c 82%);
+  border:2px solid #efaef6;border-radius:6px;
+  box-shadow:0 0 0 3px #38194d,0 0 0 5px #10061d,0 0 38px #b560e579;
+  font:600 19px Georgia,serif;scrollbar-width:thin;
+}
+#settings::backdrop {background:#0e0321b8;backdrop-filter:blur(4px)}
+#settings h2 {
+  padding:21px 0;text-align:center;font:700 34px Georgia,serif;text-shadow:0 2px 4px #140724;
+  background:linear-gradient(#17082b66,#160922ef),url("assets/background.jpg") center 45%/cover;
+  border-bottom:2px solid #e0ad7a;
+}
+#settings h2::before,#settings h2::after {content:"\2726";margin:0 15px;font-size:20px;color:#ffc4ef}
+#settings form {padding:22px 26px 16px;display:grid;gap:17px}
+#settings label,#settings dl {display:grid;grid-template-columns:1fr auto;gap:8px}
+#settings output {color:#ecc6ff;font-size:17px}
+#settings input {grid-column:1/-1;width:100%;accent-color:#ec9ef9;cursor:pointer}
+#settings details {border-block:1px solid #85539b;padding:12px 0}
+#settings summary {cursor:pointer}
+#settings dl {margin-top:12px;font:14px/1.35 system-ui;color:#f3deff}
+#settings dd {text-align:right;color:#ffdcaa}
+#settings button {
+  justify-self:center;width:min(216px,100%);height:50px;border:none;cursor:pointer;
+  background:transparent url("assets/button.png") center/100% 100% no-repeat;
+  font:600 20px Georgia,serif;color:inherit;transition:scale .12s,filter .12s;
+}
+#settings button:is(:hover,:focus-visible){scale:1.06;filter:brightness(1.25) drop-shadow(0 0 7px #ad58ef)}
+#settings :focus-visible {outline:2px solid #efb6ff;outline-offset:3px}

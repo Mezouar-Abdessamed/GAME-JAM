@@ -1,6 +1,18 @@
+import {createGuidance} from "./department-navigation.js";
+import { talkToGuard } from "./department-guard.js";
+import {finale,endingFor} from "./department-finale.js";
+import {newRun,showStats,resolveFight,chooseReward} from "./department-progress.js";
+let stats=newRun();
+let celebrating=false;
+let headingHome=false;
+const stairWarnings=[
+  "The steps fall silent. LINUS still holds the key.",
+  "The stairs twist back. AL-KHAWARIZMI's curse remains."
+];
+import {createStudents,updateStudents,loadStudentArt} from "./department-students.js";
 import {song,cue,sound,volume,approach} from "./game-sound.js";
 import {takeExam} from "./department-exams.js";
-import {loadBoss, nearbyBoss, openEncounter} from "./department-bosses.js";
+import {drawBossMarker, loadBoss, nearbyBoss, openEncounter} from "./department-bosses.js";
 import { installBookOptions } from "./department-book-options.js";
 import { loadDepartmentCharacter } from "./department-characters.js";
 import { clamp, resetDoors, doorOpen, shapeAt, toggleDoor } from "./department-geometry.js";
@@ -17,10 +29,17 @@ const $ = id => document.getElementById(id);
 const canvas = document.querySelector(".scene > canvas");
 const ctx = canvas.getContext("2d", {alpha: false});
 const maps = [];
+const guidance=createGuidance();
 const player = {x: 0, y: 0, direction: "down", animation: "idle", elapsed: 0, stride: 0};
 let fighting=false;
+let talking=false, guardHeard=false;
 const guide = {...campusGuide, direction: "down", animation: "idle", elapsed: 0};
 const campusActors = [guide, player];
+const whispers=[
+  "Something is watching your every move...",
+  "Every step follows an algorithm...",
+  "You can feel her presence..."
+];
 const camera = {x: 0, y: 0};
 const steps = createFootsteps();
 let started=false;
@@ -45,10 +64,34 @@ let zoom = 1, stairCooldown = 0, stairLatch = false;
 let activeInteraction = null;
 let inspected = null;
 let overviewMap = null;
+const scene=canvas.closest(".scene");
+let arrivalPending=false;
+let titleAnimation;
 
-function report(message) {
+function finishArrival(){
+  arrivalPending=false;
+  titleAnimation?.cancel();
+  titleAnimation=null;
+  $("status").hidden=true;
+  scene.classList.remove("arriving");
+}
+
+function announceFloor(data){
+  // The start menu preloads this frame behind its own loading screen.
+  if(!arrivalPending || transition || campScreen.visible || window.frameElement?.inert)return;
+  arrivalPending=false;
+  const title=$("status");
+  title.textContent=data.name;
+  title.hidden=false;
+  titleAnimation=title.animate([
+    {opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.66},{opacity:0}
+  ],{duration:reducedMotion.matches?1400:2200,fill:"forwards"});
+  titleAnimation.onfinish=finishArrival;
+}
+
+function report(message,duration=1700) {
   note = message;
-  noteUntil = performance.now() + 1700;
+  noteUntil = performance.now() + duration;
 }
 
 function closeInspection() {
@@ -62,6 +105,9 @@ function place(index, name = "entry", facing = "down") {
     report(`Missing or blocked spawn: ${name}`);
     return false;
   }
+  finishArrival();
+  arrivalPending=true;
+  scene.classList.add("arriving");
   floor = index;
   exploreMusic();
   [player.x, player.y] = spawn.points[0];
@@ -92,8 +138,13 @@ function land(stair) {
 }
 
 function restartAdventure(){
+  guardHeard=false;
+  headingHome=false;
+  for(const map of maps)for(const student of map.students)student.cheering=false;
+  stats=newRun();
+  showStats(stats);
   for(const map of maps){
-    if(map.boss)Object.assign(map.boss,{dead:false,failed:false,fall:0,elapsed:0});
+    if(map.boss)Object.assign(map.boss,{dead:false,failed:false,fall:0,elapsed:0,warned:false});
     resetDoors(map.data);
   }
   overviewMap=null;
@@ -111,13 +162,20 @@ async function challenge(item){
   try{
     song(floor===CAMPUS?"campus":"hall",.07);
     cue("spell",.23);
-    const result=item.failed?"fight":await takeExam(item.name);
+    const result=item.failed?"fight":await takeExam(item.name,stats);
     if(result==="cancel")return;
     if(result==="fight"){
       item.failed=true;
       song("");
-      const outcome=await new Promise(resolve=>openEncounter(item,player.hero,resolve));
-      if(outcome==="defeat"){
+      const fight=await new Promise(resolve=>openEncounter(item,player.hero,stats,resolve));
+      const outcome=resolveFight(stats,fight.outcome,fight.hp);
+      showStats(stats);
+      if(outcome==="respawn"){
+        travelTo({destination:CAMPUS,spawn:CAMPUS_START,facing:"up",cooldown:0});
+        report("Life lost. Progress saved.");
+        return;
+      }
+      if(outcome==="restart"){
         restartAdventure();
         report("Defeated - Back at the campus entrance");
         return;
@@ -129,8 +187,19 @@ async function challenge(item){
     item.dead=true;
     item.fall=reducedMotion.matches?1:0;
     overviewMap=null;
-    report(maps.slice(0,3).every(m=>m.boss.dead)?"All three professors defeated!":item.name+" defeated");
+    celebrating=true;
+    if(!reducedMotion.matches)await new Promise(resolve=>setTimeout(resolve,1100));
+    if(endingFor(maps.slice(0,3).map(m=>m.boss))){
+      headingHome=true;
+      for(const map of maps)for(const student of map.students)student.cheering=true;
+      report("The last curse has faded. Follow the compass outside.",4200);
+      cue("bloom",.26);
+    }else{
+      await chooseReward(stats,item.name);
+      report(item.name+" defeated");
+    }
   }finally{
+    celebrating=false;
     fighting=false;
     exploreMusic();
     previous=undefined;
@@ -140,16 +209,39 @@ async function challenge(item){
 }
 
 function interact() {
-  if (fighting || transition || $("pause-menu").open) return;
+  if (talking || fighting || transition || $("pause-menu").open) return;
   if (inspected) {
     closeInspection();
     return;
   }
   if (!activeInteraction) return;
+  finishArrival();
   const {type, item} = activeInteraction;
+  if(type==="guard" || (type==="portal" && floor===CAMPUS && !guardHeard)){
+    talking=true;
+    keys.clear();
+    movement.reset();
+    player.animation="idle";
+    player.elapsed=0;
+    expandOverview(false);
+    $("prompt").hidden=true;
+    talkToGuard(player.hero,player.name,()=>{
+      talking=false;
+      guardHeard=true;
+      keys.clear();
+      canvas.focus();
+      if(type==="portal")travelTo(item);
+    });
+    return;
+  }
   if(type==="boss"){
     if(item.dead || !nearbyBoss(maps[floor],player))return;
     challenge(item);
+    return;
+  }
+  if(type==="stairs" && item.destination>floor && !maps[floor].boss.dead){
+    report(stairWarnings[floor],2800);
+    cue("warp",.16,.65);
     return;
   }
   if (type === "stairs" || type === "portal") {
@@ -189,7 +281,36 @@ function advanceTransition(delta) {
     land(transition.item);
     transition.changed = true;
   }
-  if (transition.elapsed >= 2 * half) {transition=null;campScreen.hide();}
+  if (transition.elapsed >= 2 * half) {
+    transition=null;
+    campScreen.hide();
+    if(headingHome && floor===CAMPUS)honorGraduate();
+  }
+}
+
+async function honorGraduate(){
+  fighting=true;
+  celebrating=true;
+  keys.clear();
+  movement.reset();
+  finishArrival();
+  expandOverview(false);
+  scene.classList.add("arriving");
+  try{
+    // Let the player see the campus before the certificate appears.
+    await new Promise(resolve=>setTimeout(resolve,reducedMotion.matches?250:1300));
+    celebrating=false;
+    await finale({bosses:maps.slice(0,3).map(m=>m.boss),crowd:maps[0].students,
+      hero:player.hero,pack:player.spritePack,name:player.name});
+    restartAdventure();
+  }finally{
+    scene.classList.remove("arriving");
+    celebrating=false;
+    fighting=false;
+    keys.clear();
+    previous=undefined;
+    canvas.focus();
+  }
 }
 
 function viewport(delta) {
@@ -202,7 +323,9 @@ function viewport(delta) {
     canvas.height = pixelsY;
   }
   const {data, fitCamera} = maps[floor];
-  const scale = zoom * (data.player?.zoom ?? 1);
+  const scale = floor===CAMPUS
+    ? Math.max(width/data.width,height/data.height,zoom*Math.max(data.player.zoom,height/475,width/840))
+    : zoom * (data.player?.zoom ?? 1);
   const blend = snap ? 1 : 1 - Math.exp(-delta * 10);
   if (fitCamera) {
     const screen = {width: pixelsX / ratio, height: pixelsY / ratio, scale};
@@ -213,7 +336,11 @@ function viewport(delta) {
   const maxX = data.width - width / scale;
   const maxY = data.height - height / scale;
   const targetX = maxX < 0 ? maxX / 2 : clamp(player.x + movement.leadX - width / scale / 2, 0, maxX);
-  const targetY = maxY < 0 ? maxY / 2 : clamp(player.y + movement.leadY - height / scale / 2, 0, maxY);
+  // Frame the guard and the player together on the initial approach.
+  const avenue = clamp(1-Math.abs(player.x-guide.x)/150,0,1);
+  const approachOffset = avenue * clamp((player.y-guide.y-100)/110,0,1);
+  const focusY = height/scale * (.58 + .09*approachOffset);
+  const targetY = maxY < 0 ? maxY / 2 : clamp(player.y + movement.leadY - focusY, 0, maxY);
   camera.x += (targetX - camera.x) * blend;
   camera.y += (targetY - camera.y) * blend;
   snap = false;
@@ -260,9 +387,10 @@ function updateOverview(map) {
       marker.title = label;
       return marker;
     }));
-    if(map.boss && !map.boss.dead){
+    if(map.boss){
       const marker=document.createElement("i");
-      marker.className="boss-marker";
+      marker.className=map.boss.dead?"cleared-marker":"boss-marker";
+      if(map.boss.dead)marker.textContent="\u2713";
       marker.title=map.boss.name;
       setMapPoint(marker,data,map.boss.x,map.boss.y);
       $("map-stairs").append(marker);
@@ -275,18 +403,27 @@ function updateOverview(map) {
 
 function updateInterface(map, time) {
   const {data} = map;
-  const area = time < noteUntil ? note : areaAt(data);
-  if ($("status").textContent !== data.name) $("status").textContent = data.name;
+  const boss=map.boss;
+  if(boss && !boss.dead && !boss.warned && !transition && !fighting && !$("pause-menu").open &&
+      time>=noteUntil && Math.hypot(player.x-boss.x,player.y-boss.y)<180){
+    boss.warned=true;
+    report(whispers[floor]);
+  }
+  announceFloor(data);
+  const area = time < noteUntil && !scene.classList.contains("arriving") ? note : "";
+
   if ($("area").textContent !== area) $("area").textContent = area;
   $("area").hidden = !area;
   activeInteraction = null;
-  if (!transition && !inspected && !$("pause-menu").open) {
+  if (!talking && !fighting && !transition && !inspected && !$("pause-menu").open) {
     const ready = !stairLatch && stairCooldown <= 0;
     activeInteraction = nearbyBoss(map,player) ?? findInteraction(data, player, ready);
+    if(!activeInteraction && floor===CAMPUS && Math.hypot(player.x-guide.x,player.y-guide.y)<=48)
+      activeInteraction={type:"guard",item:guide};
   }
   $("prompt").hidden = !activeInteraction;
   if (activeInteraction) {
-    const label = activeInteraction.type==="boss" ? (activeInteraction.item.failed?"Fight ":"Take exam - ")+activeInteraction.item.name : activeInteraction.type === "portal" ? activeInteraction.item.label :
+    const label = headingHome && activeInteraction.type==="portal" ? "Step outside" : activeInteraction.type==="guard" ? "Talk to guard" : activeInteraction.type==="boss" ? (activeInteraction.item.failed?"Fight ":"Take exam - ")+activeInteraction.item.name : activeInteraction.type === "portal" ? activeInteraction.item.label :
       interactionLabel(data, activeInteraction);
     if ($("prompt-label").textContent !== label) $("prompt-label").textContent = label;
   }
@@ -294,11 +431,11 @@ function updateInterface(map, time) {
 }
 
 function frame(time) {
-  if(fighting){ requestAnimationFrame(frame); return; }
+  if(fighting&&!celebrating){ requestAnimationFrame(frame); return; }
   const elapsed = (time - (previous ?? time)) / 1000;
   const delta = Math.min(.05, elapsed);
   previous = time;
-  if (!$("pause-menu").open) {
+  if (!talking && !fighting && !$("pause-menu").open) {
     if (transition) advanceTransition(delta);
     else {
       stairCooldown = Math.max(0, stairCooldown - delta);
@@ -319,30 +456,40 @@ function frame(time) {
   drawMap(ctx, map);
   if(map.boss?.dead && !$("pause-menu").open)map.boss.fall=Math.min(1,map.boss.fall+delta);
   if(map.boss && !$("pause-menu").open && !reducedMotion.matches)map.boss.elapsed+=delta*1000;
-  renderActors(ctx, map, floor === CAMPUS ? campusActors : map.actors, time);
+  updateInterface(map, time);
+  guidance.update(ctx,maps,floor,guardHeard,player,time,delta,reducedMotion.matches,activeInteraction,
+    talking || fighting || transition || inspected || $("pause-menu").open);
+  if(!talking && !transition && !$("pause-menu").open && !reducedMotion.matches)
+    updateStudents(map.students,player,delta);
+  const visible=map.students.filter(s=>s.x>view.x-40 && s.x<view.x+view.width/view.scale+40 &&
+    s.y>view.y-15 && s.y<view.y+view.height/view.scale+95);
+  renderActors(ctx,map,[...visible,...map.actors],time);
+  if(!headingHome)drawBossMarker(ctx,floor===CAMPUS ? guide : map.boss);
   drawLights(ctx, lightsFor(map.data), view, time / 1000, reducedMotion.matches);
   const professor=map.boss;
   approach(professor && !professor.dead && !transition && !$("pause-menu").open
     ? Math.hypot(player.x-professor.x,player.y-professor.y) : Infinity);
-  updateInterface(map, time);
   requestAnimationFrame(frame);
 }
 
 function expandOverview(expanded) {
+  if(expanded)finishArrival();
   $("overview").classList.toggle("expanded", expanded);
   $("map").setAttribute("aria-expanded", expanded);
 }
 
 async function main() {
-  const picker = $("character");
-  const requestedCharacter = new URLSearchParams(location.search).get("character");
-  const initialCharacter = Array.from(picker.options).find(option => option.value === requestedCharacter)
-    ?? picker.options[0];
-  const [initialPack, loaded, campus, guidePack, npcs] = await Promise.all([
-    loadDepartmentCharacter(initialCharacter.value),
-    Promise.all(floors.map(loadMap)), loadCampus(), loadDepartmentCharacter("guide"), Promise.all(floors.map((_,i)=>loadBoss(i)))
+  const names=new Map([
+    ["abdesamed-new","CORAZON"],["manar","ASTRAEA"],["yasser","AZEAL"],["anaghim","MEL"]
   ]);
-  player.hero=initialCharacter.value;
+  const requested=new URLSearchParams(location.search).get("character");
+  player.hero=names.has(requested)?requested:"abdesamed-new";
+  player.name=names.get(player.hero);
+  const [initialPack, loaded, campus, guidePack, npcs] = await Promise.all([
+    loadDepartmentCharacter(player.hero),
+    Promise.all(floors.map(loadMap)), loadCampus(), loadDepartmentCharacter("guide"), Promise.all(floors.map((_,i)=>loadBoss(i))),loadStudentArt()
+  ]);
+
   player.spritePack = initialPack;
   guide.spritePack = guidePack;
   guide.scale = playerScale(campus.data);
@@ -351,51 +498,28 @@ async function main() {
     map.artwork = removeExteriorBackdrop(map.artwork);
     map.fitCamera = createInteriorCamera(map.artwork, map.data);
     map.boss=npcs[maps.length];
+    map.students=createStudents(map.data,maps.length);
     map.actors=[map.boss,player];
     maps.push(map);
   }
+  campus.students=createStudents(campus.data,CAMPUS);
+  campus.actors=campusActors;
   maps[CAMPUS] = campus;
   if (!place(CAMPUS, CAMPUS_START, "up")) throw Error("The campus entrance is unavailable.");
-  let currentCharacter = initialCharacter.value;
-  let characterRequest = 0;
-  picker.value = currentCharacter;
-  $("map-character").textContent = initialCharacter.textContent;
-  picker.disabled = false;
-  picker.onchange = async () => {
-    if(transition || fighting)return;
-    const request = ++characterRequest;
-    const id = picker.value;
-    const name = picker.selectedOptions[0].textContent;
-    keys.clear();
-    canvas.focus();
-    try {
-      campScreen.show();
-      const pack = await loadDepartmentCharacter(id);
-      if (request !== characterRequest) return;
-      if(fighting){picker.value=currentCharacter;return;}
-      player.hero=id;
-      player.spritePack = pack;
-      player.elapsed = player.stride = 0;
-      currentCharacter = id;
-      $("map-character").textContent = name;
-    } catch (error) {
-      if (request !== characterRequest) return;
-      picker.value = currentCharacter;
-      report(`Could not load ${name}`);
-      console.error(error);
-    }finally{
-      if(request===characterRequest)campScreen.hide();
-    }
-  };
+  $("map-character").textContent=player.name;
   $("zoom").onchange = event => { zoom = Number(event.target.value); snap = true; };
   const pause = $("pause-menu");
-  installBookOptions(pause, {setVolume(v){steps.setVolume(v);volume(v)}});
+  const backFromBook=installBookOptions(pause, {setVolume(v){steps.setVolume(v);volume(v)}});
   window.addEventListener("keydown",beginSound);
   window.addEventListener("pointerdown",beginSound);
   function togglePause() {
+    if(fighting || talking || transition)return;
     if (pause.open) { pause.close(); return; }
+    finishArrival();
     keys.clear();
+    movement.reset();
     expandOverview(false);
+    $("pause-context").textContent=player.name+"  \u2726  "+maps[floor].data.name;
     pause.showModal();
   }
   $("pause").onclick = togglePause;
@@ -413,7 +537,8 @@ async function main() {
     } catch { $("fullscreen").disabled = true; }
   };
   $("map").onclick = () => expandOverview(!$("overview").classList.contains("expanded"));
-  $("prompt").onclick = () => { interact(); if(!fighting)canvas.focus(); };
+  $("guidance").onclick=()=>{guidance.reveal();canvas.focus()};
+  $("prompt").onclick = () => { interact(); if(!talking && !fighting)canvas.focus(); };
   $("close-inspection").onclick = () => { closeInspection(); canvas.focus(); };
   $("sound").disabled = !steps.available;
   $("sound").onclick = async event => {
@@ -433,13 +558,20 @@ async function main() {
   };
   window.addEventListener("keydown", event => {
     const key = keyName(event);
-    if(fighting || pause.open || campScreen.visible) return;
-    if (event.target.matches("input, select, textarea")) return;
-    if (key === "escape") {
-      if (inspected) closeInspection();
-      else if ($("overview").classList.contains("expanded")) expandOverview(false);
-      else if (!event.repeat) togglePause();
+    if(talking || fighting || transition || campScreen.visible) return;
+    if(key==="escape" || event.code==="Escape"){
+      // Consume the opening key before the browser can cancel the new dialog.
+      event.preventDefault();
+      if(event.repeat)return;
+      if(pause.open && backFromBook())return;
+      if(inspected)closeInspection();
+      else togglePause();
+      return;
     }
+    if(pause.open)return;
+    if (event.target.matches?.("input, select, textarea")) return;
+    if((key==="q" || key==="r") && !event.repeat && !$("guidance").hidden)guidance.reveal();
+
     if (key === "m" && !event.repeat) $("map").click();
     if (moveKeys.has(key)) {
       event.preventDefault();
@@ -452,5 +584,6 @@ async function main() {
   document.addEventListener("visibilitychange", () => keys.clear());
   requestAnimationFrame(frame);
   campScreen.hide();
+  document.body.dataset.gameReady="true";
 }
-main().catch(error => { campScreen.hide(); $("status").textContent = error.message; console.error(error); });
+main().catch(error => { finishArrival(); $("status").hidden=false; campScreen.hide(); $("status").textContent = error.message; console.error(error); });

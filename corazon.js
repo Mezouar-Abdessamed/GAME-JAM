@@ -1,6 +1,20 @@
-﻿export function flake(c,r,angle){
+﻿// Reuse a high resolution crystal for trails and frost particles.
+let crystal;
+export function flake(c,r,angle){
+  if(!crystal){
+    crystal=document.createElement("canvas");
+    crystal.width=crystal.height=96;
+    const brush=crystal.getContext("2d");
+    brush.translate(48,48);
+    makeCrystal(brush,40);
+  }
+  c.save();c.rotate(angle);
+  const size=r*1.2;
+  c.drawImage(crystal,-size,-size,size*2,size*2);
+  c.restore();
+}
+function makeCrystal(c,r){
   c.save();
-  c.rotate(angle);
   c.lineCap="round";
   c.lineJoin="round";
   c.beginPath();
@@ -35,7 +49,7 @@ export function crown(c,x,y,elapsed){
   const grow=Math.min(1,elapsed*6);
   c.globalAlpha=Math.min(1,(.55-elapsed)*10);
   c.scale(grow,grow);
-  c.shadowBlur=9;c.shadowColor="#43cfff";
+  if(grow<.03){c.restore();return;}
   c.strokeStyle="#e3ffff";c.lineWidth=3;
   c.beginPath();c.ellipse(0,0,52,10,0,0,Math.PI*2);c.stroke();
   for(let i=-2;i<=2;i++)shard(c,i*20,7-i*i*2,10,49-Math.abs(i)*10,i*6);
@@ -74,7 +88,7 @@ export function drawSnowball(c,b,t){
     flake(c,11-i*.65,t*4+i);
     c.restore();
   }
-  c.shadowColor="#57eaff";c.shadowBlur=12;
+  c.fillStyle="#57eaff44";c.beginPath();c.arc(0,0,29,0,Math.PI*2);c.fill();
   c.fillStyle="#1359b6d9";c.strokeStyle="#94f8ff";c.lineWidth=2;
   c.beginPath();c.arc(0,0,23,0,Math.PI*2);c.fill();c.stroke();
   c.shadowBlur=0;

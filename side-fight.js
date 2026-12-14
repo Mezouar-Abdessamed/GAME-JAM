@@ -2,6 +2,9 @@ import {song,cue,sound,volume} from "./game-sound.js";
 import {initDeathMenu} from "./death-menu.js";
 import * as fighters from "./fighters.js";
 const encounter=parent!==window && new URLSearchParams(location.search).get("encounter")==="1";
+const runParams=new URLSearchParams(location.search);
+const startHP=encounter?Number(runParams.get("hp"))||100:100;
+const lives=encounter?Number(runParams.get("lp"))||0:0;
 const solo=encounter || new URLSearchParams(location.search).get("mode")!=="team";
 import {FightEffects} from "./fight-effects.js";
 const fx=new FightEffects();
@@ -12,25 +15,29 @@ function battleMusic(){
   song({LINUS:"linus",AKASHA:"akasha","AL-KHAWARIZMI":"algorithms"}[boss.name],.26);
 }
 
-const ctx = document.querySelector("canvas").getContext("2d");
+const ctx = document.querySelector("canvas").getContext("2d",{alpha:false});
 import {bosses} from "./rivals.js";
 const requestedBoss=new URLSearchParams(location.search).get("boss");
 let boss=bosses.find(b=>b.name===requestedBoss)||bosses[1];
 const roster = [
-  ["abdesamed-new","Corazon","#87edff"],
-  ["manar","Manar","#ff89aa"],
-  ["yasser","Yasser","#ffcf68"],
-  ["anaghim","Anaghim","#ca95ff"]
+  ["abdesamed-new","CORAZON","#87edff"],
+  ["manar","ASTRAEA","#ff89aa"],
+  ["yasser","AZEAL","#ffcf68"],
+  ["anaghim","MEL","#ca95ff"]
 ].map(([id,name,color],i)=>({id,name,color,home:solo?260:120+i*188}));
 const team=solo?[roster.find(p=>p.id===new URLSearchParams(location.search).get("hero"))||roster[0]]:roster;
 let loaded=false;
+let intro=0;
+let last=0,accumulator=0;
+const introLength=matchMedia("(prefers-reduced-motion: reduce)").matches?1.1:2.1;
+const attempts=Number(runParams.get("ec"))||0;
 const keys = new Set();
 const bolts = [];
 const floor = 598, maxHP = 1400;
 let active, hp, state, time, bossTime, flash;
 
 function leave(outcome="retreat"){
-  if(encounter)parent.postMessage({type:"encounter-end",boss:boss.name,outcome},location.origin);
+  if(encounter)parent.postMessage({type:"encounter-end",boss:boss.name,outcome,hp:active?.hp},location.origin);
   else location.assign("menu/index.html");
 }
 function restartAfterLoss(){
@@ -39,19 +46,20 @@ function restartAfterLoss(){
   battleMusic();
   state="";
 }
-function exitGame(){
-  const goodbye=new URL("menu/index.html#goodbye",location.href);
-  window.top.close();
-  setTimeout(()=>window.top.location.replace(goodbye.href),300);
+function returnToMenu(){
+  song("");
+  window.top.location.replace(new URL("menu/index.html",location.href).href);
 }
-const death=initDeathMenu(fx,restartAfterLoss,exitGame);
+const death=initDeathMenu(fx,restartAfterLoss,returnToMenu);
 function reset(){
   song("");
   death.hide();
-  team.forEach((p,i)=>Object.assign(p,{x:p.home,hp:100,z:0,v:0,cool:i*.23,hit:0,walking:false,shot:0,heal:0,crown:0,dream:0}));
+  team.forEach((p,i)=>Object.assign(p,{x:p.home,hp:startHP,z:0,v:0,cool:i*.23,hit:0,walking:false,shot:0,heal:0,crown:0,dream:0}));
   active=team[0];
   hp=maxHP;
   state=encounter?"":"Ready";
+  accumulator=0;
+  intro=encounter?introLength:0;
   time=bossTime=flash=0;
   boss.reset();
   fx.reset();
@@ -59,10 +67,35 @@ function reset(){
   keys.clear();
 }
 reset();
+const battlePause=document.getElementById("battle-pause");
+const retreat=document.getElementById("leave-fight");
+if(!encounter)retreat.textContent="Main menu";
+function pauseFight(){
+  if(!loaded || state)return;
+  keys.clear();
+  state="Paused";
+  battlePause.showModal();
+}
+function resumeFight(){
+  if(state!=="Paused")return;
+  battlePause.close();
+  state="";
+  last=performance.now();
+  accumulator=0;
+}
+battlePause.oncancel=e=>{e.preventDefault();resumeFight()};
+document.getElementById("continue-fight").onclick=resumeFight;
+retreat.onclick=()=>leave();
 addEventListener("keydown",e=>{
   const k=e.code;
-  if(encounter && state==="Victory")return;
-  if(k==="Escape" && state!=="Defeat"){leave();return;}
+  if(encounter && (state==="Victory"||state==="Life lost"))return;
+  if((k==="Escape" || k==="KeyP") && loaded && (!state || state==="Paused")){
+    e.preventDefault();
+    if(!e.repeat)state==="Paused"?resumeFight():pauseFight();
+    return;
+  }
+  if(state==="Paused")return;
+  if(k==="Escape" && !encounter && (state==="Ready" || state==="Victory" || !loaded)){leave();return;}
   if(!loaded)return;
   if(state==="Defeat"){
     if(k==="Space")e.preventDefault();
@@ -90,8 +123,13 @@ addEventListener("keydown",e=>{
   fx.input(k);
   if(k==="KeyM")sound(!fx.muted);
   if(!encounter && k==="KeyR") reset();
-  if(k==="KeyP" && (!state || state==="Paused")) state=state?"":"Paused";
-  if(state==="Ready" && ["Space","Enter","KeyJ"].includes(k)){state="";battleMusic();}
+
+  if(state==="Ready" && ["Space","Enter","KeyJ"].includes(k)){state="";intro=introLength;battleMusic();return}
+  if(intro>0){
+    // Keep held movement/attack keys through the title without firing skills early.
+    if(["KeyA","KeyD","ArrowRight","ArrowLeft","Space","KeyJ"].includes(k))keys.add(k);
+    return;
+  }
   if(state) return;
   keys.add(k);
   if(k==="KeyQ" || k==="KeyE") {
@@ -101,13 +139,12 @@ addEventListener("keydown",e=>{
     }
     fighters.skill(active,k,team,bolts,fx,floor);
   }
-  const next=team[Number(e.key)-1];
-  if(next?.hp) active=next;
+
   if(["KeyW","ArrowUp","KeyK"].includes(k) && !active.z) active.v=790;
   if(k==="Space" || k==="KeyJ") cast(active);
 });
 addEventListener("keyup",e=>keys.delete(e.code));
-addEventListener("blur",()=>{keys.clear(); if(!state) state="Paused";});
+addEventListener("blur",()=>{keys.clear(); pauseFight();});
 
 function cast(p){
   if(p.cool>0 || p.crown>7.5 || p.dream>5.55) return;
@@ -161,7 +198,10 @@ function update(dt){
       state="Defeat";
       keys.clear();
       song("");cue("warp",.36,.55);
-      death.show(boss);
+      if(lives>0){
+        state="Life lost";
+        setTimeout(()=>leave("defeat"),1800);
+      }else death.show(boss);
       return;
     }
   }
@@ -177,6 +217,8 @@ function update(dt){
       if(b.damage>8) fx.tone(320,90,.13,.23,0,"triangle");
       if(!hp){
         state="Victory";
+        bolts.length=0;
+        keys.clear();
         song("");cue("heal",.36);
         if(encounter)setTimeout(()=>leave("victory"),1500);
         fx.impact(1,"#ffdb85");
@@ -195,7 +237,8 @@ function label(str,x,y,size,color=gold){
   ctx.textAlign="center";
   ctx.font="bold "+size+"px Georgia";
   ctx.fillStyle=color;
-  ctx.fillText(str,x,y);
+  ctx.lineWidth=3.5;ctx.lineJoin="round";ctx.strokeStyle="#160c24";
+  ctx.strokeText(str,x,y);ctx.fillText(str,x,y);
 }
 function oval(x,y,w,h,color){
   ctx.fillStyle=color;
@@ -204,56 +247,69 @@ function oval(x,y,w,h,color){
   ctx.fill();
 }
 function bar(x,y,w,value,color){
-  box(x-2,y-2,w+4,16,"#ad885d");
-  box(x,y,w,12,"#301c38");
-  box(x,y,w*value,12,color);
+  box(x-2,y-2,w+4,12,"#150c24");
+  box(x,y,w,8,"#39233b");
+  box(x,y,w*value,8,color);
+  box(x,y,w*value,2,"#ffffff70");
+  for(const edge of [x,x+w]){
+    ctx.save();ctx.translate(edge,y+4);ctx.rotate(Math.PI/4);
+    box(-4,-4,8,8,gold);ctx.restore();
+  }
 }
 function draw(){
-  ctx.clearRect(0,0,1280,720);
   fx.begin(ctx,boss);
-  box(0,0,1280,720,"#150c2938");
-  const shade=ctx.createLinearGradient(0,522,0,720);
-  shade.addColorStop(0,"#13072000");
-  shade.addColorStop(.45,"#170c28ea");
-  shade.addColorStop(1,"#090415");
-  box(0,522,1280,198,shade);
-  ctx.save();
-  if(hp && team.some(p=>p.hp && p.id==="abdesamed-new" && p.crown>6.6)) ctx.filter="hue-rotate(-65deg) brightness(1.3)";
-  boss.draw(ctx,state==="Ready" && fx.motion?fx.clock:bossTime,floor,hp/maxHP,flash);
-  ctx.restore();
+  const frozen=hp>0 && team.some(p=>p.hp && p.id==="abdesamed-new" && p.crown>6.6);
+  boss.draw(ctx,state==="Ready" && fx.motion?fx.clock:bossTime,floor,hp/maxHP,flash,frozen);
   if(hp) for(const p of team) if(p.hp) fighters.field(ctx,p,time,floor);
   for(const p of [...team.filter(p=>p!==active),active]){
     if(!p.hp && !solo) continue;
     oval(p.x,floor,67,14,p===active?p.color:"#070419aa");
     ctx.save();
-    ctx.filter=p.hit>0?"brightness(2)":"none";
+    if(p.hit>0)ctx.globalAlpha=.66+.34*Math.abs(Math.cos(p.hit*26));
     fighters.hero(ctx,p,state==="Ready" && fx.motion?fx.clock:time,floor,fx.motion);
     ctx.restore();
     if(!solo && p===active) label("▼",p.x,floor-p.z-292,24,p.color);
   }
   for(const b of bolts) fighters.missile(ctx,b,time);
   fx.end(ctx,active.hp<=25);
-  box(0,0,1280,119,"#11071de6");
-  box(0,119,1280,2,gold);
-  const status=n=>n>0?Math.ceil(n)+"s":"Ready";
-  const [q,e]=active.skills;
+  if(intro>0 && !state){
+    ctx.save();
+    ctx.globalAlpha=Math.min(1,intro/.52,(introLength-intro)/.22);
+    label(boss.name,640,105,54);
+    ctx.restore();
+    return;
+  }
+  ctx.save();
+  if(!state)ctx.globalAlpha=Math.min(1,time*4);
   if(solo){
-    label(active.name,112,48,27,active.color);
-    bar(40,68,523,active.hp/100,active.color);
-
-    label("Q   "+q+"   "+status(active.crown),305,48,17,active.crown?gold:active.color);
-    label("E   "+e+"   "+status(active.dream),528,48,17,active.dream?gold:active.color);
+    label(active.name,118,44,24,active.color);
+    bar(42,59,340,active.hp/100,active.color);
+    label("HP "+active.hp,249,43,19,"#fff0ce");
+    if(encounter){
+      label("EC "+attempts,317,43,17,"#a6e6ff");
+      label("LP "+lives,370,43,17,gold);
+    }
   }else team.forEach((p,i)=>{
-    const x=28+i*167;
-    label((i+1)+"  "+p.name,x+72,49,21,p===active?gold:"#b9aac9");
-    bar(x,68,144,p.hp/100,p.color);
+    const x=30+i*140;
+    label(p.name,x+60,44,19,p===active?gold:"#cdc2df");
+    bar(x,59,120,p.hp/100,p.color);
   });
-  label(boss.name,976,49,28);
-  if(state==="Ready") label("<   LEFT / RIGHT   Change Boss   >",976,106,16);
-  bar(713,68,526,hp/maxHP,"#e7446c");
-
-  label("M  Audio "+(fx.muted?"off":"on")+"     V  Motion "+(fx.motion?"on":"off"),350,106,15);
-  if(fx.rage) label("PHASE II",976,106,16,"#ff91ad");
+  label(boss.name,1070,44,24);
+  bar(900,59,340,hp/maxHP,"#ef476c");
+  if(state==="Ready")label("<   LEFT / RIGHT   Change Boss   >",1070,94,16);
+  else if(fx.rage)label("PHASE II",1070,94,17,"#ff91ad");
+  for(const [i,key,cd] of [[0,"Q",active.crown],[1,"E",active.dream]]){
+    const x=56+i*240;
+    oval(x,673,20,20,"#190d2bce");
+    ctx.strokeStyle=cd?"#b198ac":active.color;ctx.lineWidth=2;ctx.stroke();
+    label(key,x,680,21,cd?"#c6b7cf":gold);
+    ctx.textAlign="left";
+    const text=active.skills[i]+(cd>0?"  "+Math.ceil(cd)+"s":"");
+    ctx.font="bold 18px Georgia";ctx.strokeStyle="#160c24";ctx.lineWidth=3;
+    ctx.strokeText(text,x+30,679);ctx.fillStyle=cd>0?"#dfcde9":"#fff1d2";ctx.fillText(text,x+30,679);
+  }
+  label("ESC   Pause",1177,679,18);
+  ctx.restore();
   if(fx.notice>0 && !state){
     ctx.save();
     ctx.globalAlpha=Math.min(1,fx.notice*5);
@@ -261,40 +317,46 @@ function draw(){
     label(fx.message,640,241,23);
     ctx.restore();
   }
-  box(0,650,1280,1,"#ad885d");
-  label("A/D Move    W Jump    SPACE Attack    Q "+q+" "+status(active.crown)+"    E "+e+" "+status(active.dream)+(solo?"":"    1-4 Switch")+(encounter?"    P Pause    ESC Retreat":"    P Pause    R Retry    ESC Menu"),640,692,17);
-  if(state && state!=="Defeat"){
+  if(state && state!=="Defeat" && state!=="Paused"){
     box(0,138,1280,104,"#12091fe8");
     if(solo && state==="Ready"){
       roster.forEach((p,i)=>label((i+1)+"  "+p.name,268+i*248,181,25,active===p?p.color:"#a59ab5"));
     }else label(state,640,184,40);
-    label(encounter && state==="Victory"?"Returning to the department...":state==="Ready"?"SPACE to fight     |     T for "+(solo?"Team Mode":"Solo Mode"):state==="Paused"?"P to resume":"R to retry  ·  ESC for menu",640,222,22,"white");
+    label(state==="Life lost"?"LP remaining "+(lives-1)+"    Returning to campus...":encounter && state==="Victory"?"Returning to the department...":state==="Ready"?"SPACE to fight     |     T for "+(solo?"Team Mode":"Solo Mode"):"R to retry  ·  ESC for menu",640,222,22,"white");
   }
 }
-let last=0;
+// Keep physics independent of the monitor refresh rate. Bound catch-up after a stall.
+const step=1/120;
 function frame(now){
-  const dt=Math.min(.04,(now-last)/1000);
-  if(state!=="Paused") fx.tick(dt,!state,hp/maxHP,active.hp);
-  if(state==="Victory"){
-    boss.fall+=dt;
-    boss.advanceHits(dt);
-  }
-  if(!state && !fx.stop) update(dt);
+  const elapsed=last?Math.max(0,Math.min(.1,(now-last)/1000)):0;
   last=now;
-  draw();
+  if(state!=="Paused" && state!=="Defeat" && state!=="Life lost"){
+    accumulator+=elapsed;
+    while(accumulator>=step){
+      accumulator-=step;
+      fx.tick(step,!state && !intro,hp/maxHP,active.hp);
+      if(state==="Victory"){
+        boss.fall+=step;
+        boss.advanceHits(step);
+      }else if(!state){
+        if(intro>0)intro=Math.max(0,intro-step);
+        else if(!fx.stop)update(step);
+      }
+    }
+    if(state!=="Defeat")draw();
+  }
   requestAnimationFrame(frame);
 }
 async function loadArena(b){
   const folder="bosses";
   b.backdrop=new Image();
   b.backdrop.src=folder+"/"+b.name+"_background.png";
-  b.deathArt=new Image();
-  const file=b.name==="AL-KHAWARIZMI"?"AL-ALKHAWARIZMI":b.name;
-  b.deathArt.src="bosses/"+file+"_deathmenu.png";
-  await Promise.all([b.ready,b.backdrop.decode(),b.deathArt.decode()]);
+  await Promise.all([b.ready,b.backdrop.decode()]);
 }
 try{
-  await Promise.all([...bosses.map(loadArena),...roster.map(async p=>{p.pack=await fighters.load(p);})]);
+  const arenas=encounter?[boss]:bosses;
+  const heroes=encounter?team:roster;
+  await Promise.all([...arenas.map(loadArena),...heroes.map(async p=>{p.pack=await fighters.load(p);})]);
   campScreen.hide();
   loaded=true;
   if(encounter)battleMusic();

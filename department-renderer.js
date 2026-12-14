@@ -226,6 +226,7 @@ export function createActorRenderer(pack) {
   return (ctx, map, actors, time = performance.now()) => {
     visible.length = 0;
     const entries = maskEntries(map.data);
+    const transform=ctx.getTransform();
     const ordered = actors.length > 1 ? [...actors].sort((a, b) => a.y - b.y) : actors;
     for (const actor of ordered) {
       const spritePack = actor.spritePack ?? pack;
@@ -266,7 +267,11 @@ export function createActorRenderer(pack) {
         visible.push(mask.item.id ?? mask.item.label);
       }
       surface.globalCompositeOperation = "source-over";
-      ctx.drawImage(buffer, left, top, sprite.width, sprite.height);
+      // Round once in screen space so the camera and walking actor stay in sync.
+      const screenX=Math.round((left+actor.x-x)*transform.a+transform.e);
+      const screenY=Math.round((top+drawY-y)*transform.d+transform.f);
+      ctx.drawImage(buffer,(screenX-transform.e)/transform.a,(screenY-transform.f)/transform.d,
+        sprite.width,sprite.height);
     }
     return visible;
   };

@@ -1,4 +1,45 @@
-﻿export class FightEffects {
+// Only the current arena is retained. Compose the static layers once, including
+// overscan for screen shake, instead of rescaling and shading the artwork per frame.
+let arena, previousBackdrop, previousRage;
+function arenaLayer(backdrop,rage){
+  if(backdrop===previousBackdrop && rage===previousRage)return arena;
+  if(!arena){
+    arena=document.createElement("canvas");
+    arena.width=1312; arena.height=752;
+  }
+  const c=arena.getContext("2d",{alpha:false});
+  const scale=Math.max(arena.width/backdrop.width,arena.height/backdrop.height);
+  const w=backdrop.width*scale,h=backdrop.height*scale;
+  c.drawImage(backdrop,(arena.width-w)/2,(arena.height-h)/2,w,h);
+  if(rage){c.fillStyle="#6b002533";c.fillRect(0,0,1312,752)}
+  c.fillStyle="#150c2938";c.fillRect(0,0,1312,752);
+  const shade=c.createLinearGradient(0,538,0,736);
+  shade.addColorStop(0,"#13072000");
+  shade.addColorStop(.45,"#170c28ea");
+  shade.addColorStop(1,"#090415");
+  c.fillStyle=shade;c.fillRect(0,538,1312,214);
+  previousBackdrop=backdrop;previousRage=rage;
+  return arena;
+}
+
+const edges=[];
+function vignette(critical){
+  const index=Number(critical);
+  if(!edges[index]){
+    const surface=document.createElement("canvas");
+    surface.width=320;surface.height=180;
+    const c=surface.getContext("2d");
+    const edge=c.createRadialGradient(160,95,74,160,95,173);
+    edge.addColorStop(0,"transparent");
+    edge.addColorStop(1,critical?"#ff143e":"#b12aff");
+    c.fillStyle=edge;
+    c.fillRect(0,0,320,180);
+    edges[index]=surface;
+  }
+  return edges[index];
+}
+
+export class FightEffects {
   motion=!matchMedia("(prefers-reduced-motion: reduce)").matches;
   muted=false;
   reset(){
@@ -38,7 +79,7 @@
     this.age=0;
     this.power=power;
     this.color=color;
-    this.stop=.065*power;
+    this.stop=this.motion ? .023*power : 0;
     this.tone(155,33,.5,.84*power);
     this.tone(520,48,.19,.32*power,0,"triangle");
   }
@@ -80,13 +121,8 @@
     c.translate(640+11*strength*Math.sin(119*this.age),360+12*strength*Math.cos(92*this.age));
     c.scale(zoom,zoom);
     c.translate(-640,-360);
-    const backdrop=boss.backdrop;
-    const scale=Math.max(1312/backdrop.width,752/backdrop.height);
-    const w=backdrop.width*scale,h=backdrop.height*scale;
-    c.drawImage(backdrop,640-w/2,360-h/2,w,h);
+    c.drawImage(arenaLayer(boss.backdrop,this.rage),-16,-16);
     if(this.rage){
-      c.fillStyle="#6b002533";
-      c.fillRect(-20,-20,1320,760);
       if(this.motion){
         c.fillStyle="#ffae67bd";
         for(let i=0;i<52;i++){
@@ -100,18 +136,14 @@
   end(c,critical){
     c.restore();
     if(this.rage || critical){
-      const edge=c.createRadialGradient(640,380,295,640,380,693);
-      edge.addColorStop(0,"transparent");
-      edge.addColorStop(1,critical?"#ff143e":"#b12aff");
       c.globalAlpha=(critical?.46:.22)+(this.motion?.17*this.pulse:0);
-      c.fillStyle=edge;
-      c.fillRect(0,121,1280,529);
+      c.drawImage(vignette(critical),0,0,1280,720);
       c.globalAlpha=1;
     }
     if(this.motion && this.age<.29){
       const f=this.age/.29;
       c.save();
-      c.beginPath();c.rect(0,121,1280,529);c.clip();
+      
       c.translate(640,390);
       c.strokeStyle=this.color;
       c.globalAlpha=.7*this.power*(1-f);

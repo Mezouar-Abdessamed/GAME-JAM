@@ -9,13 +9,43 @@
 body{margin:0;background:#0c0616;display:grid;place-items:center;height:100dvh;color:#ffe5bb}
 canvas{width:min(100vw,177.777vh)}
 p{position:absolute;background:#180d26;padding:1em;font:22px Georgia}
+#battle-pause{width:min(300px,78vw);padding:24px;background:linear-gradient(135deg,#381d4e,#140c21);color:#ffe3ae;border:3px double #e2ac67;border-radius:10px;box-shadow:0 15px 50px #05030d;text-align:center}
+#battle-pause::backdrop{background:#09051ba8;backdrop-filter:blur(3px)}
+#battle-pause h2{margin:0 0 18px;font: bold 32px Georgia}
+#battle-pause button{display:block;width:100%;margin-top:10px;padding:12px;border-radius:6px;cursor:pointer;font: bold 18px Georgia;color:inherit;background:linear-gradient(#593564,#301a42);border:1px solid #a4798f}
+#battle-pause button:is(:hover,:focus-visible){border-color:#ffdc93;outline:1px solid #ecaf61;outline-offset:2px}
+#battle-pause kbd{font:12px system-ui;border:1px solid #bf926b;border-radius:4px;padding:2px 5px;margin-left:6px}
 </style>
 <canvas width="1280" height="720" aria-label="Side Fight"></canvas>
+<dialog id="battle-pause" aria-labelledby="battle-title">
+  <h2 id="battle-title">Paused</h2>
+  <div style="font:15px/1.7 Georgia;color:#f6dbff;margin-bottom:16px">
+    A / D &nbsp; Move &nbsp; &middot; &nbsp; W &nbsp; Jump<br>
+    Space &nbsp; Attack &nbsp; &middot; &nbsp; Q / E &nbsp; Skills<br>
+    M &nbsp; Audio &nbsp; &middot; &nbsp; V &nbsp; Motion
+  </div>
+  <button id="continue-fight" autofocus>Resume <kbd>Esc</kbd></button>
+  <button id="leave-fight">Retreat</button>
+</dialog>
 <p hidden></p>
-<nav id="death" aria-label="You died" hidden>
-  <button type="button" aria-label="Restart"></button>
-  <button type="button" aria-label="Exit game" title="Exit game"></button>
-</nav>
+<section id="death" role="dialog" aria-modal="true" aria-labelledby="death-title" aria-describedby="death-cause" hidden>
+  <div class="death-card">
+    <header>
+      <svg class="death-seal" viewBox="0 0 400 60" aria-hidden="true" fill="none" stroke="currentColor">
+        <path d="M0 31h154l13-6 15 6-15 6-13-6 M400 31H246l-13-6-15 6 15 6 13-6"/>
+        <path d="M200 2l18 29-18 26-18-26z M190 9l-14 22 14 21 M210 9l14 22-14 21"/>
+        <path d="M200 13l10 18-10 15-10-15z" fill="#bb2349"/>
+        <path d="M200 13v18h-10z" fill="#ffd4ab" stroke="none"/>
+      </svg>
+      <h2 id="death-title">YOU DIED</h2>
+      <div id="death-cause"></div>
+    </header>
+    <div class="death-actions">
+      <button type="button" aria-keyshortcuts="R">Restart</button>
+      <button type="button">Main Menu</button>
+    </div>
+  </div>
+</section>
 <script src="menu/campfire.js"></script>
 <script>campScreen.show()</script>
 <script type="module" src="side-fight.js"></script>

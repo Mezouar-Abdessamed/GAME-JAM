@@ -14,11 +14,33 @@
     <h1><img class="logo" src="assets/logo.png" alt="Pass or Perish"></h1>
     <nav aria-label="Main menu">
       <button id="start" type="button">Start</button>
-      <button id='fight' type='button'>Side Fight</button>
-      <button id="options" type="button">Options</button>
+      <button id="options" aria-haspopup="dialog" aria-controls="settings" type="button">Options</button>
       <button id="exit" type="button">Exit</button>
     </nav>
   </main>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <h2 id="settings-title">Options</h2>
+    <form method="dialog">
+      <label>Menu music <output for="menu-volume"></output>
+        <input type="range" id="menu-volume" value="50" min="0" max="100">
+      </label>
+      <label>Game volume <output for="game-volume"></output>
+        <input type="range" id="game-volume" value="100" min="0" max="100">
+      </label>
+      <details>
+        <summary>Controls</summary>
+        <dl>
+          <dt>Move</dt><dd>WASD / Arrows</dd>
+          <dt>Run</dt><dd>Shift</dd>
+          <dt>Interact</dt><dd>E</dd>
+          <dt>Map / Pause</dt><dd>M / Esc</dd>
+          <dt>Attack / Jump</dt><dd>Space / W</dd>
+          <dt>Magic</dt><dd>Q / E</dd>
+        </dl>
+      </details>
+      <button type="submit">Back</button>
+    </form>
+  </dialog>
   <div id="goodbye" hidden>
     <p>Thanks for playing. You can close this tab now.</p>
     <button id="back" type="button">Back to menu</button>

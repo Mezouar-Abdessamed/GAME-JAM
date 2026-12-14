@@ -1,4 +1,4 @@
-﻿import {Chancellor,burst} from "./chancellor.js";
+﻿import {Chancellor,burst,drawPose} from "./chancellor.js";
 
 const exams=[
   ["Exam Domination","#ff99cb",105,22,66,1.12],
@@ -38,9 +38,13 @@ class Rival extends Chancellor {
     this.digital=digital;
     this.moves=(digital?system:exams).map(([name,color,radius,damage,height,windup])=>
       ({name,color,radius,damage,height,windup}));
-    this.sheet=new Image();
-    this.sheet.src="bosses/"+name+"/fight.png";
-    this.ready=this.sheet.decode();
+  }
+  get ready(){
+    if(!this.sheet){
+      this.sheet=new Image();
+      this.sheet.src="bosses/"+this.name+"/fight.png";
+    }
+    return this.sheet.decode();
   }
   get spell(){return this.moves[this.index];}
   update(dt,active,team,enraged,effectDt){
@@ -54,7 +58,7 @@ class Rival extends Chancellor {
     if(!this.digital && this.index===1 && this.marks.length===1)
       this.marks.push(active.x+(active.x<500?158:-158));
   }
-  draw(c,t,y,hp,flash){
+  draw(c,t,y,hp,flash,frozen){
     const impact=this.impact,age=impact?.age??1;
     const i=impact?.index??this.index,s=this.moves[i];
     const charging=this.marks.length>0;
@@ -75,8 +79,8 @@ class Rival extends Chancellor {
     c.save();
     c.translate(x,y);
     if(!this.digital && n<7)c.scale(-1,1);
-    if(hp && flash>0)c.filter="brightness(1.4)";
-    c.drawImage(this.sheet,left,edges[row],313,h,-186,(edges[row]-feet)*1.19,373,h*1.19);
+    drawPose(c,this.name+n,frozen,hp && flash>0,brush=>
+      brush.drawImage(this.sheet,left,edges[row],313,h,-186,(edges[row]-feet)*1.19,373,h*1.19));
     c.restore();
     if(hp){
       const count=charging?8:hp<.5?5:3;
@@ -107,12 +111,12 @@ class Rival extends Chancellor {
       if(this.digital && i%2){
         c.save();
         c.lineWidth=charging?2:15*power;
-        c.shadowBlur=14;c.shadowColor=s.color;
+        c.lineJoin="round";
         c.beginPath();
         c.moveTo(x+(i===3?-5:-36),y-(i===3?322:266));
         c.lineTo(i===3?930:mark,y-38);
         if(i===3)c.lineTo(0,y-38);
-        c.stroke();c.restore();
+        c.stroke();c.lineWidth=Math.max(1,c.lineWidth*.4);c.strokeStyle="#dcffff";c.stroke();c.restore();
       }else if(!this.digital && i>=2){
         c.font="bold 24px monospace";c.textAlign="center";
         for(let j=-r+24;j<r;j+=58){

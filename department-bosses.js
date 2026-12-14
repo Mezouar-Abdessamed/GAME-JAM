@@ -8,6 +8,37 @@ export const placements=[
   {name:"AKASHA",x:492,y:312}
 ];
 
+export function drawBossMarker(ctx,boss){
+  if(!boss || boss.dead)return;
+  const lift=Math.round(3*Math.sin(boss.elapsed*.004));
+  ctx.save();
+  const scale=boss.scale ?? 1;
+  ctx.translate(boss.x,Math.round(boss.y-(actorHeight+12+lift)*scale));
+  ctx.scale(scale,scale);
+  ctx.beginPath();
+  ctx.moveTo(0,0);
+  ctx.lineTo(-13,-13);
+  ctx.lineTo(-6,-13);
+  ctx.lineTo(-6,-21);
+  ctx.lineTo(6,-21);
+  ctx.lineTo(6,-13);
+  ctx.lineTo(13,-13);
+  ctx.closePath();
+  ctx.lineJoin="round";
+  ctx.lineWidth=4;
+  ctx.strokeStyle="#32162a";
+  ctx.stroke();
+  const gold=ctx.createLinearGradient(0,-21,0,0);
+  gold.addColorStop(0,"#fff9ba");
+  gold.addColorStop(.48,"#ffda43");
+  gold.addColorStop(1,"#ff8419");
+  ctx.fillStyle=gold;
+  ctx.fill();
+  ctx.fillStyle="#fffceb";
+  ctx.fillRect(-4,-19,8,2);
+  ctx.restore();
+}
+
 let idleSheet;
 export async function loadBoss(floor){
   if(!idleSheet){
@@ -71,11 +102,11 @@ export function nearbyBoss(map,player){
   return canReach(map.data,player.x,player.y,npc.x,npc.y)?{type:"boss",item:npc}:null;
 }
 
-export function openEncounter(npc,hero,finish){
+export function openEncounter(npc,hero,stats,finish){
   const frame=document.createElement("iframe");
   frame.id="encounter";
   frame.title="Side Fight - "+npc.name;
-  frame.src="side-fight.html?"+new URLSearchParams({encounter:"1",boss:npc.name,hero,muted:document.getElementById("sound").getAttribute("aria-pressed")==="false"?"1":"0"});
+  frame.src="side-fight.html?"+new URLSearchParams({encounter:"1",boss:npc.name,hero,hp:stats.hp,ec:stats.ec,lp:stats.lp,muted:document.getElementById("sound").getAttribute("aria-pressed")==="false"?"1":"0"});
   const main=document.querySelector("main");
   function receive(event){
     if(event.source!==frame.contentWindow || event.origin!==location.origin)return;
@@ -84,7 +115,7 @@ export function openEncounter(npc,hero,finish){
     window.removeEventListener("message",receive);
     frame.remove();
     main.inert=false;
-    finish(result.outcome);
+    finish(result);
   }
   window.addEventListener("message",receive);
   frame.onload=()=>frame.contentWindow?.focus();

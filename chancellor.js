@@ -4,11 +4,33 @@ const spells = [
   {name:"Suspension Chains", color:"#b48aff", radius:62, damage:22, height:96, windup:1.2},
   {name:"Final Judgment", color:"#ff75ed", radius:960, damage:32, height:72, windup:1.45}
 ];
-const atlas = new Image();
-atlas.src="./bosses/AKASHA/The_Disciplinary_Chancellor_ULTIMATE/chancellor-fight.png";
+let atlas,motion;
 
-const motion=new Image();
-motion.src=atlas.src.replace("fight.png","motion.png");
+// A frozen pose is usually held for many frames. Keep one tinted copy at a time.
+// Compositing inside this small surface keeps hit flashes off the arena and warnings.
+let tintCanvas, lastPose, lastTint;
+export function drawPose(c,key,frozen,flash,paint){
+  if(!frozen && !flash){paint(c);return}
+  if(!tintCanvas){
+    tintCanvas=document.createElement("canvas");
+    tintCanvas.width=tintCanvas.height=432;
+  }
+  const tint=frozen?"#61d7ff66":"#ffffff52";
+  if(lastPose!==key || tint!==lastTint){
+    const brush=tintCanvas.getContext("2d");
+    brush.clearRect(0,0,432,432);
+    brush.save();
+    brush.translate(216,406);
+    paint(brush);
+    brush.restore();
+    brush.globalCompositeOperation="source-atop";
+    brush.fillStyle=tint;
+    brush.fillRect(0,0,432,432);
+    brush.globalCompositeOperation="source-over";
+    lastPose=key;lastTint=tint;
+  }
+  c.drawImage(tintCanvas,-216,-406);
+}
 // Each row has its own boot baseline. Frame IDs 0-8 belong to the original sheet.
 const windups=[
   [9,13,14,6,15,15,15,6,14,16],
@@ -59,8 +81,31 @@ export function burst(c,x,y,color,f,reach){
 }
 
 
+const runes=new Map();
+function rune(color){
+  if(!runes.has(color)){
+    const canvas=document.createElement("canvas");
+    canvas.width=canvas.height=428;
+    const c=canvas.getContext("2d");
+    c.translate(214,214);
+    c.strokeStyle=c.shadowColor=color;c.shadowBlur=12;c.lineWidth=3;
+    c.beginPath();
+    for(const r of [182,193]){c.moveTo(r,0);c.arc(0,0,r,0,Math.PI*2)}
+    for(let i=0;i<24;i++){c.rotate(Math.PI/12);c.rect(184,-4,7,8)}
+    c.stroke();runes.set(color,canvas);
+  }
+  return runes.get(color);
+}
+
 export class Chancellor {
-  ready=Promise.all([atlas.decode(),motion.decode()]);
+  get ready(){
+    if(!atlas){
+      atlas=new Image();motion=new Image();
+      atlas.src="./bosses/AKASHA/The_Disciplinary_Chancellor_ULTIMATE/chancellor-fight.png";
+      motion.src=atlas.src.replace("fight.png","motion.png");
+    }
+    return Promise.all([atlas.decode(),motion.decode()]);
+  }
   reset(){
     this.index=0;
     this.delay=2.7;
@@ -85,7 +130,7 @@ export class Chancellor {
   }
   advanceHits(dt){
     for(const hit of this.hits) hit.age+=dt;
-    this.hits=this.hits.filter(h=>h.age<.32);
+    while(this.hits.length && this.hits[0].age>=.32)this.hits.shift();
   }
   get spell(){return spells[this.index];}
   update(dt,active,team,enraged,effectDt=dt){
@@ -118,7 +163,7 @@ export class Chancellor {
     this.delay=this.spell.windup+(enraged?.78:1.34);
     this.marks=[];
   }
-  draw(c,t,y,hp,flash){
+  draw(c,t,y,hp,flash,frozen){
     const warning=this.marks.length>0;
     const progress=warning?1-this.delay/this.spell.windup:0;
     const strike=this.impact;
@@ -137,25 +182,12 @@ export class Chancellor {
       c.save();
       c.translate(x,y-192);
       c.rotate(t*.64);
-      c.strokeStyle=warning?this.spell.color:"#d24aff";
-      c.shadowColor=c.strokeStyle;
-      c.shadowBlur=12;
-      c.lineWidth=3;
-      for(const radius of [182,193]){
-        c.beginPath();c.arc(0,0,radius,0,Math.PI*2);c.stroke();
-      }
-      for(let i=0;i<24;i++){
-        c.rotate(Math.PI/12);
-        c.strokeRect(184,-4,7,8);
-      }
+      c.drawImage(rune(warning?this.spell.color:"#d24aff"),-214,-214);
       c.restore();
     }
     c.save();
     c.translate(x,y);
-    c.shadowColor="#100516";
-    c.shadowBlur=9;
-    if(flash>0 && hp) c.filter="brightness(1.23)";
-    paintPose(c,frame);
+    drawPose(c,frame,frozen,hp && flash>0,brush=>paintPose(brush,frame));
     c.restore();
     for(const h of this.hits){
       const f=h.age/.32;

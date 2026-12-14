@@ -2,8 +2,13 @@
 let loading=false;
 const effects=new Map();
 function file(name){
-  if(name==="hall")return "menu/assets/Sea_of_Sorrow.mp3";
-  return "game-audio/"+name+(name==="linus"?".mp3":".ogg");
+  if(name==="graduation")return "game-audio/graduation.wav";
+  if(name==="hall")return "inside_map.mp3";
+  if(name==="campus")return "outside_map.mp3";
+  if(name==="linus")return "LINUS_fight.mp3";
+  if(name==="algorithms")return "AL-KHAWARIZMI_fight.mp3";
+  if(name==="akasha")return "AKASHA_fight.mp3";
+  return "game-audio/"+name+".ogg";
 }
 function play(audio){
   if(audio && !loading && enabled && !document.hidden && level)audio.play().catch(()=>{});
@@ -51,10 +56,6 @@ export function song(name,amount=.23){
     music=new Audio(file(name));
     music.dataset.track=name;
     music.loop=true;
-    if(name==="hall"){
-      music.preservesPitch=false;
-      music.playbackRate=.89;
-    }
     if(name==="akasha"){
       const clip=music;
       clip.ontimeupdate=()=>{
