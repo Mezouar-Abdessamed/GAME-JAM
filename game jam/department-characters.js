@@ -1,16 +1,14 @@
+import {loadYasser} from "./yasser/map-sprites.js";
 import { Abdesamed, frameDuration } from "./abdesamedzip/abdesamed/abdesamed.js";
 
 // Visible height of Manar's neutral down-facing pose, measured from the PNG alpha.
 const manarHeight = 103;
 const characterRenderScale = 0.75;
+export const actorHeight = manarHeight * characterRenderScale;
 const characters = {
   manar: {
     folder: "./Manar/directional/",
     manifestFile: "map-gait.json", ground: 120, visibleHeight: manarHeight
-  },
-  yasser: {
-    folder: "./yasser/yasser_rpg_character_package/",
-    manifestFile: "map-gait.json", ground: 120, visibleHeight: 110
   },
   "abdesamed-new": {
     folder: "./abdesamed_repaired_v1.3/abdesamed/new-character/",
@@ -29,6 +27,9 @@ const movement = ["idle", "walk", "run"];
 
 // One movement cycle spans nine stride samples, based on Anaghim's original gait.
 const gaitSamples = 9;
+function gaitFrame(stride, count) {
+  return Math.floor((stride % gaitSamples) / gaitSamples * count);
+}
 
 export function loadDepartmentCharacter(id) {
   if (!packs.has(id)) {
@@ -41,11 +42,12 @@ export function loadDepartmentCharacter(id) {
 }
 
 async function loadPack(id) {
+  if(id==="yasser") return loadYasser(actorHeight, gaitFrame);
   const character = characters[id];
   const root = new URL(character.folder, import.meta.url);
   const animations = character.animations ?? movement;
   const {manifest, frames} = await Abdesamed.load(root.href, character.manifestFile ?? "sprites.json", animations);
-  const spriteScale = manarHeight * characterRenderScale / character.visibleHeight;
+  const spriteScale = actorHeight / character.visibleHeight;
   const width = (manifest.frameWidth ?? manifest.frameSize.width) * spriteScale;
   const height = (manifest.frameHeight ?? manifest.frameSize.height) * spriteScale;
   const anchor = {x: width / 2, y: character.ground * spriteScale};
@@ -63,7 +65,7 @@ async function loadPack(id) {
       const {images, flip} = poses[animation][direction];
       const tick = animation === "idle"
         ? elapsed / frameDuration(manifest.animations.idle[direction])
-        : (stride % gaitSamples) / gaitSamples * images.length;
+        : gaitFrame(stride, images.length);
       const frame = images[Math.floor(tick) % images.length];
       ctx.save();
       ctx.imageSmoothingEnabled = false;

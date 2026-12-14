@@ -8,6 +8,14 @@ const surfaces = {
 export function createFootsteps() {
   let context, output, grit;
   let enabled = false;
+  let silent=false;
+  globalThis.addEventListener?.("camp-load",event=>{
+    silent=event.detail;
+    if(output){
+      output.gain.cancelScheduledValues(context.currentTime);
+      output.gain.value=enabled && !silent ? .54*volume : 0;
+    }
+  });
   let volume = 1;
   let left = false;
   const Audio = globalThis.AudioContext || globalThis.webkitAudioContext;
@@ -35,7 +43,7 @@ export function createFootsteps() {
   }
 
   function step(surface, running = false) {
-    if (!enabled || context.state !== "running") return;
+    if (silent || !enabled || context.state !== "running") return;
     const {tone, scrape, length, volume, echo} = surfaces[surface];
     const now = context.currentTime;
     const strength = volume * (running ? 1.3 : 1) * (left ? .9 : 1);

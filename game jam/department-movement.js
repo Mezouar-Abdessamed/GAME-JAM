@@ -12,6 +12,10 @@ export function keyName(event) {
 export const playerScale = map => map.player?.scale ?? 1;
 const facing = ["right","down_right","down","down_left","left","up_left","up","up_right"];
 
+export function strideIncrement(distance,scale,run=false){
+  return distance / ((run ? 12.8 : 10.5) * scale);
+}
+
 export function createMovement() {
   let speed = 0, travel = 0;
   const state = {leadX: 0, leadY: 0, moved: false, step: false, speed: 0};
@@ -51,7 +55,7 @@ export function createMovement() {
       state.speed = delta > 0 ? distance / delta : 0;
       state.step = false;
       if (moved) {
-        player.stride += distance / ((run ? 12.8 : 10.5) * scale);
+        player.stride += strideIncrement(distance, scale, run);
         travel += distance;
         const stride = (run ? 49 : 40) * scale;
         if (travel >= stride) {

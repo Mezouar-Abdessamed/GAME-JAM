@@ -24,6 +24,11 @@
 .cs-card-2 { top: 50%; }
 .cs-card-3 { top: 65.3%; }
 .cs-card img { height: 100%; object-fit: contain; }
+.cs-card-name {
+  position:absolute; left:45%; width:46%; top:33%; height:43%;
+  display:grid; place-items:center; color:#e1c7ff; background:#200c32;
+  font:600 2.2cqw/1 "Cormorant Garamond",Georgia,serif;
+}
 .cs-card:hover { filter: brightness(1.2); }
 .cs-card.selected { scale: 1.04; filter: drop-shadow(0 0 .8cqw #ff9be8); }
 .cs-card.selected::before,
@@ -49,7 +54,7 @@
 
 .cs-panel { left: 61.5%; top: 10%; width: 34.6%; color: #e6ccff; font-family: "Cormorant Garamond", Georgia, serif; }
 .cs-name, .cs-story { position: absolute; background: #1e0c32; }
-.cs-name { left: 15%; top: 2.5%; width: 40%; font-size: 2.6cqw; font-weight: 600; line-height: 1.2; }
+.cs-name { margin:0; left: 14%; top: 2%; width: 45%; height:8.9%; display:flex; align-items:center; font-size: 2.6cqw; font-weight: 600; line-height: 1.2; }
 .cs-story { left: 3.5%; top: 75.5%; width: 93%; height: 19%; padding: .4cqw .8cqw; font-size: 1.15cqw; line-height: 1.3; }
 
 .cs-box .cs-confirm { left: 79.2%; top: 87.5%; width: 19%; }

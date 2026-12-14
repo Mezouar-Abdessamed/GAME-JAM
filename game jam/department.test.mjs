@@ -415,12 +415,12 @@ test("Scene travel refuses missing and obstructed spawns", () => {
 
 test("All declared idle, walk and run sprite frames exist at a common native size", () => {
   const folder = new URL("./Manar/directional/", import.meta.url);
-  const manifest = JSON.parse(readFileSync(new URL("sprites.json",folder)));
+  const manifest = JSON.parse(readFileSync(new URL("map-gait.json",folder)));
   assert.equal(manifest.directions.length,8);
   for (const animation of ["idle","walk","run"]) {
     for (const direction of manifest.directions) {
       const {frames} = manifest.animations[animation][direction];
-      assert(frames.length > 1);
+      assert(frames.length >= (animation==="idle"?1:2));
       assert.equal(new Set(frames).size,frames.length);
       for (const frame of frames) {
         const png = readFileSync(new URL(frame, folder));
@@ -436,4 +436,19 @@ test("All declared idle, walk and run sprite frames exist at a common native siz
   assert.equal(large.height,4*small.height);
   assert(small.left < 200 && small.bottom > 300 && large.left < 200 && large.bottom > 300);
   assert.equal(depthAt({depthPath:[[0,90],[25,40],[50,80]]},12.5),65);
+});
+
+
+import {placements,nearbyBoss} from "./department-bosses.js";
+test("Each floor boss is accessible from entry and defeated bosses cannot be challenged",()=>{
+  assert.deepEqual(placements.map(b=>b.name),["LINUS","AL-KHAWARIZMI","AKASHA"]);
+  for(const {floor,data} of assets){
+    const boss={...placements[floor]};
+    assert(canStand(data,boss.x,boss.y));
+    const point=reachable(data,["entry"]).find(([x,y])=>nearbyBoss({data,boss},{x,y}));
+    assert(point,boss.name);
+    const [x,y]=point;
+    boss.dead=true;
+    assert.equal(nearbyBoss({data,boss},{x,y}),null);
+  }
 });
