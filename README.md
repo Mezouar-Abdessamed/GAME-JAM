@@ -6,8 +6,15 @@ PASS OR PERISH is a 2D fantasy exam-battler that runs in the browser. The player
 
 Made for a Game Jam with the theme **"2D Fantasy Games"**.
 
+## Trailer
+
+[![PASS OR PERISH - Official Trailer](https://img.youtube.com/vi/ft8W9pAXb8g/hqdefault.jpg)](https://youtu.be/ft8W9pAXb8g)
+
+[▶ Watch the trailer on YouTube](https://youtu.be/ft8W9pAXb8g)
+
 ## Table of contents
 
+- [Trailer](#trailer)
 - [Overview](#overview)
 - [Features](#features)
 - [Story](#story)
@@ -299,5 +306,5 @@ Cormorant Garamond, designed by Christian Thalmann (Catharsis Fonts), is license
 | Theme | 2D Fantasy Games |
 | Required structure | Tutorial, main challenge, ending |
 | Playtime | The rules limit a complete playthrough to four minutes. The game is designed to be completed within that limit. |
-| Preview video | `PASS-OR-PERISH-Trailer.mp4` |
+| Preview video | [Trailer on YouTube](https://youtu.be/ft8W9pAXb8g) |
 | Institution | Hassiba Ben Bouali University of Chlef (UHBC) |
