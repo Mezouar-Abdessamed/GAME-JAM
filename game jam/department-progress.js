@@ -21,7 +21,6 @@ export function resolveFight(stats,outcome,hp){
   }
   if(outcome==="victory"||outcome==="retreat"){
     if(Number.isFinite(hp)&&hp>0)stats.hp=Math.min(100,hp);
-    if(outcome==="victory")stats.ec=1;
   }
   return outcome;
 }

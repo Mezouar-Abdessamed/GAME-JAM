@@ -24,6 +24,7 @@ import { createInteriorCamera } from "./department-camera.js";
 import { createActorRenderer, drawMap, removeExteriorBackdrop } from "./department-renderer.js";
 import { findInteraction, interactionLabel } from "./department-interactions.js";
 import { createMovement, keyName, moveKeys, playerScale } from "./department-movement.js";
+import {setupKeyboard} from "./game-controls.js";
 
 const $ = id => document.getElementById(id);
 const canvas = document.querySelector(".scene > canvas");
@@ -54,6 +55,7 @@ function beginSound(){
 }
 
 const keys = new Set();
+setupKeyboard(keys);
 const movement = createMovement();
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let floor = 0;

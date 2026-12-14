@@ -17,7 +17,7 @@
   // Preload so switching characters is instant
   CHARACTERS.forEach(c => ["hero-", "panel-"].forEach(p => { new Image().src = `${ASSETS}${p}${c.key}.png`; }));
 
-  window.openCharacterSelect = ({ onConfirm, onBack, sound = () => {} }) => {
+  window.openCharacterSelect = ({ onConfirm, onBack, menuStep, sound = () => {} }) => {
     const screen = el("div", "cs-screen");
     const box = el("div", "cs-box");
     const events = new AbortController();
@@ -75,7 +75,7 @@
     select(0);
 
     window.addEventListener("keydown", event => {
-      const step = { ArrowUp: -1, KeyW: -1, ArrowDown: 1, KeyS: 1 }[event.code];
+      const step = menuStep(event);
       if (step) {
         event.preventDefault();
         sound(440);

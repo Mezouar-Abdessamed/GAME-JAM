@@ -8,6 +8,7 @@
 <title>Explore the Department</title>
 <link rel="stylesheet" href="department-walk.css">
 <link rel="stylesheet" href="department-book-options.css">
+<link rel="stylesheet" href="game-controls.css">
 <link rel="stylesheet" href="department-exams.css">
 <link rel="stylesheet" href="department-finale.css">
 <link rel="stylesheet" href="department-guard.css">
@@ -24,7 +25,7 @@
         <span>LP <b id="stat-lp">0</b></span>
       </div>
       <span id="area" role="status" hidden></span>
-      <button id="guidance" hidden title="Reveal the route for five seconds (Q or R)">
+      <button id="guidance" hidden title="Reveal the route for five seconds">
         <span class="compass" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none">
           <circle cx="32" cy="32" r="30" stroke="#f1bf76" stroke-width="1.5"/>
           <circle cx="32" cy="32" r="26" stroke="#cd995c" stroke-width="3" stroke-dasharray="1 4.105"/>
@@ -92,14 +93,24 @@
         <option value="1.5">150%</option><option value="2">200%</option>
       </select></label>
 
+        <label class="keyboard-setting">Keyboard
+          <select id="keyboard-layout">
+            <option value="auto">Auto</option>
+            <option>QWERTY</option>
+            <option>AZERTY</option>
+          </select>
+        </label>
         <details id="controls">
           <summary>Controls</summary>
           <dl>
-            <dt>Move</dt><dd>WASD / Arrows</dd>
+            <dt>Move</dt><dd><span data-key="move"></span> / Arrows</dd>
             <dt>Run</dt><dd>Shift</dd>
             <dt>Interact</dt><dd>E</dd>
-            <dt>Show trail</dt><dd>Q / R</dd>
+            <dt>Show trail</dt><dd><span data-key="skill"></span> / R</dd>
             <dt>Map</dt><dd>M</dd>
+            <dt>Attack / Jump</dt><dd>Space / <span data-key="jump"></span></dd>
+            <dt>Magic</dt><dd><span data-key="skill"></span> / E</dd>
+            <dt>Exam answers</dt><dd>A / B / C / D</dd>
             <dt>Pause</dt><dd>Esc</dd>
           </dl>
         </details>

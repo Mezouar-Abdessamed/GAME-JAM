@@ -1,13 +1,11 @@
 import { clamp, moveFeet } from "./department-geometry.js";
+import {gameCode} from "./game-controls.js";
 
 export const moveKeys = new Set(["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright", "shift"]);
-// event.code names the physical key, so the same four keys are ZQSD on AZERTY and WASD on QWERTY
-const physicalKeys = {KeyW: "w", KeyA: "a", KeyS: "s", KeyD: "d"};
 export function keyName(event) {
-  if (physicalKeys[event.code]) return physicalKeys[event.code];
-  const key = event.key.toLowerCase();
-  // On AZERTY, the keys printed A and W sit elsewhere and must not move the player
-  return Object.values(physicalKeys).includes(key) && event.code ? "" : key;
+  const code = gameCode(event);
+  if (code === "ShiftLeft" || code === "ShiftRight") return "shift";
+  return code.replace(/^Key/, "").toLowerCase();
 }
 export const playerScale = map => map.player?.scale ?? 1;
 const facing = ["right","down_right","down","down_left","left","up_left","up","up_right"];

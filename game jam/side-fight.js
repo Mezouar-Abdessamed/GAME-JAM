@@ -1,4 +1,5 @@
 import {song,cue,sound,volume} from "./game-sound.js";
+import {bindings, gameCode, setupKeyboard} from "./game-controls.js";
 import {initDeathMenu} from "./death-menu.js";
 import * as fighters from "./fighters.js";
 const encounter=parent!==window && new URLSearchParams(location.search).get("encounter")==="1";
@@ -32,6 +33,7 @@ let last=0,accumulator=0;
 const introLength=matchMedia("(prefers-reduced-motion: reduce)").matches?1.1:2.1;
 const attempts=Number(runParams.get("ec"))||0;
 const keys = new Set();
+setupKeyboard(keys);
 const bolts = [];
 const floor = 598, maxHP = 1400;
 let active, hp, state, time, bossTime, flash;
@@ -87,7 +89,7 @@ battlePause.oncancel=e=>{e.preventDefault();resumeFight()};
 document.getElementById("continue-fight").onclick=resumeFight;
 retreat.onclick=()=>leave();
 addEventListener("keydown",e=>{
-  const k=e.code;
+  const k=gameCode(e);
   if(encounter && (state==="Victory"||state==="Life lost"))return;
   if((k==="Escape" || k==="KeyP") && loaded && (!state || state==="Paused")){
     e.preventDefault();
@@ -100,7 +102,7 @@ addEventListener("keydown",e=>{
   if(state==="Defeat"){
     if(k==="Space")e.preventDefault();
     if(e.repeat)e.preventDefault();
-    else death.key(e);
+    else death.key(e,k);
     return;
   }
   if(e.repeat)return;
@@ -110,7 +112,7 @@ addEventListener("keydown",e=>{
     reset();
     return;
   }
-  const choice=roster[Number(e.key)-1];
+  const choice=roster[Number(k.startsWith("Digit") ? k.slice(5) : e.key)-1];
   if(state==="Ready" && solo && choice){
     team[0]=choice;
     reset();
@@ -143,7 +145,7 @@ addEventListener("keydown",e=>{
   if(["KeyW","ArrowUp","KeyK"].includes(k) && !active.z) active.v=790;
   if(k==="Space" || k==="KeyJ") cast(active);
 });
-addEventListener("keyup",e=>keys.delete(e.code));
+addEventListener("keyup",e=>keys.delete(gameCode(e)));
 addEventListener("blur",()=>{keys.clear(); pauseFight();});
 
 function cast(p){
@@ -298,7 +300,7 @@ function draw(){
   bar(900,59,340,hp/maxHP,"#ef476c");
   if(state==="Ready")label("<   LEFT / RIGHT   Change Boss   >",1070,94,16);
   else if(fx.rage)label("PHASE II",1070,94,17,"#ff91ad");
-  for(const [i,key,cd] of [[0,"Q",active.crown],[1,"E",active.dream]]){
+  for(const [i,key,cd] of [[0,bindings.skill,active.crown],[1,"E",active.dream]]){
     const x=56+i*240;
     oval(x,673,20,20,"#190d2bce");
     ctx.strokeStyle=cd?"#b198ac":active.color;ctx.lineWidth=2;ctx.stroke();

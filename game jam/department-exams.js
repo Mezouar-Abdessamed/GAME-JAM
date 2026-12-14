@@ -163,7 +163,7 @@ export function takeExam(name,stats=newRun()){
     if(e.code==="Space" && dialog.classList.contains("speaking")){e.preventDefault();finishText();return;}
     if(e.repeat && ["Space","Enter"].includes(e.code))e.preventDefault();
     if(submitted)return;
-    const shortcut=["KeyA","KeyB","KeyC","KeyD"].indexOf(e.code);
+    const shortcut=["A","B","C","D"].indexOf(e.key.toUpperCase());
     if(buttons[shortcut]&&!e.repeat&&!e.ctrlKey&&!e.altKey&&!e.metaKey){
       buttons[shortcut].focus();buttons[shortcut].click();return;
     }
