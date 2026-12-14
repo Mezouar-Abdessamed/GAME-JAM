@@ -8,7 +8,17 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Open [Explore the Department](http://127.0.0.1:8765/department-walk.html). Mucha starts outdoors near the south crosswalk. Follow the central avenue north and turn right toward the blue doors of the round-front department. Press **E** on the steps to enter. Press **E** at the ground-floor exit to return to campus. **Restart** brings Mucha back to the south avenue.
 
-Use the **Character** menu to switch between Mucha, Manar, Yasser and Anaghim. Use WASD or the arrow keys to move and hold Shift to run. Inside the department, walk into a staircase entrance and press **E** when the destination appears. Open doors are walk-through.
+Choose **Auto**, **QWERTY** or **AZERTY** under **Options → Keyboard** or while a fight is paused. Auto follows the keyboard layout detected by the browser. The game remembers your choice across maps and fights.
+
+| Action | QWERTY | AZERTY |
+| --- | --- | --- |
+| Move | WASD or arrows | ZQSD or arrows |
+| Show trail | Q or R | A or R |
+| Fight movement | A / D | Q / D |
+| Jump | W or ↑ | Z or ↑ |
+| Magic | Q / E | A / E |
+
+Hold **Shift** to run. Press **Space** to attack. For exam answers use the letters **A**, **B**, **C** and **D** on either keyboard. Inside the department, walk into a staircase entrance and press **E** when the destination appears. Open doors are walk-through.
 
 Press **E** when an **Inspect** prompt appears. Press **E** again, press Escape, or move away to close it. **M** opens the current scene map. **Esc** closes the current panel or opens the pause menu, which has sound, zoom, fullscreen, and restart controls. Reduced-motion settings skip the travel fade and camera look-ahead and keep the lighting steady.
 

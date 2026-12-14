@@ -5,6 +5,7 @@
 <link rel="stylesheet" href="menu/loading.css">
 <title>Side Fight | Pass or Perish</title>
 <link rel="stylesheet" href="death-menu.css">
+<link rel="stylesheet" href="game-controls.css">
 <style>
 body{margin:0;background:#0c0616;display:grid;place-items:center;height:100dvh;color:#ffe5bb}
 canvas{width:min(100vw,177.777vh)}
@@ -12,6 +13,7 @@ p{position:absolute;background:#180d26;padding:1em;font:22px Georgia}
 #battle-pause{width:min(300px,78vw);padding:24px;background:linear-gradient(135deg,#381d4e,#140c21);color:#ffe3ae;border:3px double #e2ac67;border-radius:10px;box-shadow:0 15px 50px #05030d;text-align:center}
 #battle-pause::backdrop{background:#09051ba8;backdrop-filter:blur(3px)}
 #battle-pause h2{margin:0 0 18px;font: bold 32px Georgia}
+#battle-pause .keyboard-setting{margin-bottom:14px;font:bold 16px Georgia}
 #battle-pause button{display:block;width:100%;margin-top:10px;padding:12px;border-radius:6px;cursor:pointer;font: bold 18px Georgia;color:inherit;background:linear-gradient(#593564,#301a42);border:1px solid #a4798f}
 #battle-pause button:is(:hover,:focus-visible){border-color:#ffdc93;outline:1px solid #ecaf61;outline-offset:2px}
 #battle-pause kbd{font:12px system-ui;border:1px solid #bf926b;border-radius:4px;padding:2px 5px;margin-left:6px}
@@ -19,9 +21,16 @@ p{position:absolute;background:#180d26;padding:1em;font:22px Georgia}
 <canvas width="1280" height="720" aria-label="Side Fight"></canvas>
 <dialog id="battle-pause" aria-labelledby="battle-title">
   <h2 id="battle-title">Paused</h2>
+  <label class="keyboard-setting">Keyboard
+    <select id="keyboard-layout">
+      <option value="auto">Auto</option>
+      <option>QWERTY</option>
+      <option>AZERTY</option>
+    </select>
+  </label>
   <div style="font:15px/1.7 Georgia;color:#f6dbff;margin-bottom:16px">
-    A / D &nbsp; Move &nbsp; &middot; &nbsp; W &nbsp; Jump<br>
-    Space &nbsp; Attack &nbsp; &middot; &nbsp; Q / E &nbsp; Skills<br>
+    <span data-key="left"></span> / D &nbsp; Move &nbsp; &middot; &nbsp; <span data-key="jump"></span> &nbsp; Jump<br>
+    Space &nbsp; Attack &nbsp; &middot; &nbsp; <span data-key="skill"></span> / E &nbsp; Skills<br>
     M &nbsp; Audio &nbsp; &middot; &nbsp; V &nbsp; Motion
   </div>
   <button id="continue-fight" autofocus>Resume <kbd>Esc</kbd></button>

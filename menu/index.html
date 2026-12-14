@@ -6,6 +6,7 @@
   <title>Pass or Perish</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&display=swap">
   <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="../game-controls.css">
   <link rel="stylesheet" href="select/select.css">
   <link rel="stylesheet" href="loading.css">
 </head>
@@ -27,15 +28,24 @@
       <label>Game volume <output for="game-volume"></output>
         <input type="range" id="game-volume" value="100" min="0" max="100">
       </label>
+      <label class="keyboard-setting">Keyboard
+        <select id="keyboard-layout">
+          <option value="auto">Auto</option>
+          <option>QWERTY</option>
+          <option>AZERTY</option>
+        </select>
+      </label>
       <details>
         <summary>Controls</summary>
         <dl>
-          <dt>Move</dt><dd>WASD / Arrows</dd>
+          <dt>Move</dt><dd><span data-key="move"></span> / Arrows</dd>
           <dt>Run</dt><dd>Shift</dd>
           <dt>Interact</dt><dd>E</dd>
+          <dt>Show trail</dt><dd><span data-key="skill"></span> / R</dd>
           <dt>Map / Pause</dt><dd>M / Esc</dd>
-          <dt>Attack / Jump</dt><dd>Space / W</dd>
-          <dt>Magic</dt><dd>Q / E</dd>
+          <dt>Attack / Jump</dt><dd>Space / <span data-key="jump"></span></dd>
+          <dt>Magic</dt><dd><span data-key="skill"></span> / E</dd>
+          <dt>Exam answers</dt><dd>A / B / C / D</dd>
         </dl>
       </details>
       <button type="submit">Back</button>
@@ -47,7 +57,7 @@
   </div>
   <script src="select/select.js"></script>
   <script src="campfire.js"></script>
-  <script src="menu.js"></script>
+  <script type="module" src="menu.js"></script>
   <script src="breeze.js"></script>
 </body>
 </html>

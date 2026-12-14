@@ -1,22 +1,29 @@
 import {cue} from "./game-sound.js";
+import {bindings} from "./game-controls.js";
 
+// Each line carries its own lighting and sound cue as the conversation grows.
 const lines = [
-  ["Stern, alert", "Halt! Where do you think you're going?"],
+  ["Stern, alert", "Halt! Where do you think you're going?", "", "shock"],
   ["Confused", "I'm looking for my friend. He came here last night, but he never returned."],
   ["Suspicious", "Another one... They all come looking for someone. None of them come back."],
   ["Worried", "What happened to them? What's inside?"],
-  ["Serious", "Three curses took control of this department. Everyone who enters becomes their prisoner."],
-  ["Shocked", "Curses?! What are you talking about?"],
-  ["Grim", "They were born from the darkest feelings of three professors. Now, they hunt students who cannot survive their trials."],
+  ["Serious", "Three curses took control of this department. Everyone who enters becomes their prisoner.", "danger", "warp"],
+  ["Shocked", "Curses?! What are you talking about?", "", "shock"],
+  ["Grim", "They were born from the darkest feelings of three professors. Now, they hunt students who cannot survive their trials.", "danger"],
   ["Curious", "But how am I supposed to fight them?"],
-  ["Mysterious", "The aura surrounding this department grants magical abilities to those who approach it. You may have powers you never knew existed."],
+  ["Mysterious", "The aura surrounding this department grants magical abilities to those who approach it. You may have powers you never knew existed.", "magic", "bloom"],
   ["Surprised", "So... I can use magic?"],
-  ["Serious", "Perhaps. But don't get too confident. Your abilities will be tested against the three curses."],
-  ["Determined", "I don't care. I'm going in to find my friend!"],
-  ["Warning", "Foolish kid... Once you enter, there's no turning back."],
+  ["Serious", () => "Yes. Pass a professor's exam to break their curse. If you have to fight, press Space to attack. Cast spells with " + bindings.skill + " or E.", "magic"],
+  ["Nervous", "Wait... what if I forget the keys when I'm in there?"],
+  ["Reassuring", "Once we're done talking, press Esc to pause. Open Options, then Controls to check the keys for exploring and fighting."],
+  ["Curious", "Can I change the keyboard layout there, too?"],
+  ["Guiding", "Yes. In Options, leave Keyboard on Auto or choose AZERTY or QWERTY. You can also adjust the volume and camera zoom."],
+  ["Determined", "Got it. I'm going in to find my friend!"],
+  ["Warning", "Foolish kid... Once you enter, there's no turning back.", "danger", "warp"],
   ["Confident", "Then I'll just have to survive."],
-  ["Dark, mysterious", "Very well... Welcome to the Department of Computer Science, where students either PASS... OR PERISH."]
+  ["Dark, mysterious", "Very well... Welcome to the Department of Computer Science, where students either PASS... OR PERISH.", "danger", "shock"]
 ];
+const highlights=/(Three curses|magical abilities|no turning back|PASS\.\.\.|OR PERISH\.|\b(?:Space|Esc|Q|A|E|Options|Controls|Keyboard|Auto|AZERTY|QWERTY)\b)/;
 
 export function talkToGuard(hero, name, done) {
   const dialog=document.createElement("dialog");
@@ -41,17 +48,19 @@ export function talkToGuard(hero, name, done) {
   image.style.left=({corazon:-80,manar:-75,yasser:-74,anaghim:-69})[art]+"%";
   const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const text=get("p");
-  let index=0, timer, count;
+  let index=0, timer, count, sentence, parts;
   function reveal(n){
-    const sentence=lines[index][1];
     count=n;
     const current=sentence.slice(0,n);
     text.replaceChildren();
-    for(const part of current.split(/(Three curses|magical abilities|no turning back|PASS\.\.\.|OR PERISH\.)/g)){
+    let remaining=n;
+    for(const [i,part] of parts.entries()){
+      if(remaining<=0)break;
       if(!part)continue;
-      const piece=document.createElement(/^(Three curses|magical abilities|no turning back|PASS\.\.\.|OR PERISH\.)$/.test(part)?"em":"span");
-      piece.textContent=part;
+      const piece=document.createElement(i%2===0?"span":/^(Space|Esc|Q|A|E)$/.test(part)?"kbd":"em");
+      piece.textContent=part.slice(0,remaining);
       text.append(piece);
+      remaining-=part.length;
     }
     if(n===sentence.length){
       get("b").textContent=index===lines.length-1?"Finish":"Next";
@@ -63,20 +72,22 @@ export function talkToGuard(hero, name, done) {
   }
   function show(){
     const player=index%2===1;
-    const [mood,sentence]=lines[index];
+    const [mood,line,tone="",effect]=lines[index];
+    sentence=typeof line==="function"?line():line;
+    parts=sentence.split(highlights);
     dialog.className=player?"speaking-player":"speaking-guard";
-    dialog.dataset.tone=[4,6,12,14].includes(index)?"danger":index===8?"magic":"";
+    dialog.dataset.tone=tone;
     get("strong").textContent=player?name:"GUARD";
     get("i").textContent=mood;
     get("small").textContent=String(index+1).padStart(2,"0")+" / "+lines.length;
     get(".gt-read").textContent=get("strong").textContent+". "+sentence;
     get("b").textContent="Reveal";
-    if(index===0 || index===5 || index===14){
+    if(effect==="shock"){
       cue("shock",.12,.82);
       if(!reduced)get("section").animate([0,-5,4,-2,0].map(x=>({transform:"translateX("+x+"px)"})),230);
     }
-    if(index===8)cue("bloom",.21);
-    if(index===4 || index===12)cue("warp",.14,.8);
+    if(effect==="bloom")cue("bloom",.21);
+    if(effect==="warp")cue("warp",.14,.8);
     reveal(reduced?sentence.length:1);
   }
   function close(){
@@ -87,7 +98,7 @@ export function talkToGuard(hero, name, done) {
   }
   function next(){
     clearTimeout(timer);
-    if(count<lines[index][1].length)return reveal(lines[index][1].length);
+    if(count<sentence.length)return reveal(sentence.length);
     if(++index===lines.length)return close();
     show();
   }

@@ -38,6 +38,7 @@
 #guard-talk button {background:none;box-shadow:none;color:#dbc8c0;cursor:pointer;border:0;padding:6px;font: .8em Georgia}
 #guard-talk .gt-next,#guard-talk button:hover {color:#ffdc91}
 #guard-talk kbd {border:1px solid #a78055;border-radius:4px;padding:.12em .4em;font: .88em monospace}
+#guard-talk p kbd {color:var(--glow);border-color:currentColor;background:#150e22;font-weight:bold;white-space:nowrap}
 #guard-talk .gt-read {position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
 @media(prefers-reduced-motion:no-preference){
   #guard-talk[open]{animation:guard-rise .33s ease-out}

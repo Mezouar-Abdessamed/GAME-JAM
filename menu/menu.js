@@ -1,3 +1,6 @@
+import {menuStep, setupKeyboard} from "../game-controls.js";
+
+setupKeyboard();
 const GAME_URL = "../department-walk.html";
 const MUSIC_URL = "assets/Sea_of_Sorrow.mp3";
 
@@ -137,6 +140,7 @@ document.getElementById("start").addEventListener("click", () => {
   stage.inert = true;
   stage.classList.add("leaving");
   openCharacterSelect({
+    menuStep,
     sound: blip,
     onConfirm: startGame,
     onBack() {
@@ -163,7 +167,7 @@ document.getElementById("back").addEventListener("click", () => {
 });
 
 document.addEventListener("keydown", event => {
-  const step = { ArrowUp: -1, ArrowDown: 1, KeyW: -1, KeyS: 1 }[event.code];
+  const step = menuStep(event);
   if (!step || !goodbye.hidden || settings.open || starting) return;
   event.preventDefault();
   const current = buttons.indexOf(document.activeElement);

@@ -1,4 +1,5 @@
 import {canReach,canStand} from "./department-geometry.js";
+import {bindings} from "./game-controls.js";
 import {CAMPUS,campusGuide,campusGate,groundExit} from "./department-campus.js";
 
 function center(shape) {
@@ -159,12 +160,15 @@ export function createGuidance(){
       copy.querySelector("strong").textContent=goal.label;
       copy.querySelector("small").textContent="CURSES BROKEN  "+goal.count+" / 3";
       copy.style.setProperty("--accent",color);
-      button.title=goal.label+" - Show trail (Q / R)";
-      button.setAttribute("aria-label",button.title);
       marker.style.color=color;
       marker.style.left=goal.x/map.width*100+"%";
       marker.style.top=goal.y/map.height*100+"%";
       marker.title=goal.label;
+    }
+    const title=goal.label+" - Show trail ("+bindings.skill+" / R)";
+    if(button.title!==title){
+      button.title=title;
+      button.setAttribute("aria-label",title);
     }
     const arrived=interaction && (interaction.type===goal.kind ||
       (goal.kind==="gate" && interaction.type==="portal") ||
@@ -181,7 +185,7 @@ export function createGuidance(){
     const angle=Math.atan2(next.y-player.y,next.x-player.x);
     needle.style.transform="rotate("+angle+"rad)";
     button.classList.toggle("arrived",Boolean(arrived));
-    const message=arrived?"E   Interact":remaining>0?(route.length?"Trail active":"Tracing..."):"Q / R   Show trail";
+    const message=arrived?"E   Interact":remaining>0?(route.length?"Trail active":"Tracing..."):bindings.skill+" / R   Show trail";
     if(hint.textContent!==message)hint.textContent=message;
     if(arrived)remaining=0;
     if(remaining>0 && route.length){

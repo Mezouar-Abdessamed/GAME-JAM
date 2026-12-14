@@ -102,7 +102,7 @@ const campScreen=(()=>{
   const layer=document.createElement("div");
   layer.id="loading";
   layer.hidden=true;
-  layer.innerHTML='<div class="camp"><img alt=""><canvas width="1280" height="720" aria-hidden="true"></canvas></div><span id="loading-status" role="status">Loading...</span>';
+  layer.innerHTML='<div class="camp"><img alt=""><canvas width="1280" height="720" aria-hidden="true"></canvas></div><span id="loading-status" role="status">Now loading...</span>';
   layer.querySelector("img").src=new URL("../loading.jpg",document.currentScript.src);
   document.body.append(layer);
   let stop;

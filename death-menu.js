@@ -34,8 +34,7 @@ export function initDeathMenu(fx,retry,mainMenu){
       panel.hidden=false;
       focusButton(0);
     },
-    key(e){
-      const k=e.code;
+    key(e,k){
       if(k==="Space" || k==="Enter" || k==="NumpadEnter"){
         e.preventDefault();
         buttons[selected].click();
