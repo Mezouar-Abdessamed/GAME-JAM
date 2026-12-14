@@ -1,0 +1,55 @@
+{
+  "id": "kadri_system_overlord",
+  "displayName": "The System Overlord",
+  "alias": "Kadri",
+  "role": [
+    "Magic",
+    "Control",
+    "Boss"
+  ],
+  "faction": "Cursed School",
+  "visual": {
+    "primaryPalette": [
+      "#07142D",
+      "#101426",
+      "#075BFF",
+      "#25D8FF",
+      "#B8E9FF"
+    ],
+    "silhouette": "Tall, imposing teacher in a long dark coat with sharp shoulders and cyan digital circuitry.",
+    "signatureProps": [
+      "Windows-shaped energy blade",
+      "glowing digital panels"
+    ],
+    "identityNotes": "Keep facial hair, glasses, dark hair, stern expression, long dark coat, and blue digital motifs consistent with the supplied reference."
+  },
+  "stats": {
+    "health": 99999,
+    "attack": 9999,
+    "defense": 800,
+    "speed": 120,
+    "jump": 100,
+    "weight": 200,
+    "energy": 999
+  },
+  "weakness": {
+    "name": "Close Combat",
+    "description": "His strongest system-control techniques need space and setup. Fast close-range pressure can interrupt his casting windows."
+  },
+  "lore": "A brilliant yet ruthless teacher who believes the cursed school must obey one operating system: his. He has seized control of its screens, doors, grades, records, and security systems. Students who fail his rules are treated as corrupted data to be erased.",
+  "assetStatus": "PARTIAL_PRODUCTION",
+  "portraitAssets": {
+    "selection": "portraits/kadri_selection.png",
+    "gameplay": "portraits/kadri_gameplay.png",
+    "victory": "portraits/kadri_victory.png",
+    "defeat": "portraits/kadri_defeat.png",
+    "icon": "portraits/kadri_icon.png"
+  },
+  "abilities": [
+    "windows_blade",
+    "system_laser",
+    "firewall",
+    "system_reset",
+    "ultimate_blue_screen"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tahraoui",
+  "name": "Tahraoui",
+  "title": "The Disciplinary Chancellor",
+  "role": [
+    "Boss",
+    "Control",
+    "Punishment"
+  ],
+  "palette": {
+    "primary": "#211820",
+    "secondary": "#5B2634",
+    "accent": "#E7A64B",
+    "paper": "#EAD9B9",
+    "magic": "#D56B42"
+  },
+  "lore": "A feared authority figure who turned school discipline into a supernatural system. He fabricates charges, convenes sham disciplinary councils, twists evidence, and condemns students before they can defend themselves. His power grows when opponents panic or accumulate penalty marks.",
+  "combat_identity": "Long-range trap/control boss. He weaponizes summons, paper restraints, forged records, and disciplinary verdicts.",
+  "weaknesses": [
+    "Slow commitment during tribunal summons",
+    "Seal anchors can be destroyed",
+    "Vulnerable after ultimate judgement resolves",
+    "Close-range pressure interrupts long casting windows"
+  ],
+  "artwork": {
+    "conceptAtlas": "reference/concept_atlas.png",
+    "portraits": "portraits/"
+  },
+  "dimensions": {
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "units": "px",
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    }
+  },
+  "movementDefaults": {
+    "source": "combat/combat_config.json",
+    "walkSpeed": 165,
+    "runSpeed": 250,
+    "dashSpeed": 420
+  }
+}

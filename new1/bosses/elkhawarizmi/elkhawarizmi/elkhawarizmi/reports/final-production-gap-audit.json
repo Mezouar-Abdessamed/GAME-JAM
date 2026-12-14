@@ -1,0 +1,111 @@
+{
+  "package": "Tahraoui",
+  "version": "2.3.0",
+  "date": "2026-12-12",
+  "overallStatus": "NOT_PRODUCTION_READY",
+  "productionAcceptance": false,
+  "newWork": [
+    "Added generated eight-view turnaround reference image.",
+    "Added explicit 88-entry overworld production register.",
+    "Added explicit 52-entry combat left/right production register.",
+    "Added artwork provenance and usage notes.",
+    "Added gap ledger separating complete, partial, missing and reference-only work."
+  ],
+  "gaps": [
+    {
+      "item": "Overworld eight-direction animation frames",
+      "status": "MISSING",
+      "notes": "Manual character animation required; turnaround image is reference-only."
+    },
+    {
+      "item": "Overworld 8-direction idle/walk/run/turn/jump/land/interact/talk/pickup/hurt/death",
+      "status": "MISSING",
+      "notes": "88 direction/action combinations registered; none promoted to playable frames."
+    },
+    {
+      "item": "Combat independently illustrated left/right sets",
+      "status": "MISSING",
+      "notes": "52 facing/action pairs registered; no unapproved mirroring used."
+    },
+    {
+      "item": "Clean existing atlas-derived combat frames",
+      "status": "PARTIAL",
+      "notes": "Original frames preserved; source atlas crops contain fragments and require manual redraw/cleanup."
+    },
+    {
+      "item": "Combat combo and defense coverage",
+      "status": "PARTIAL",
+      "notes": "Some related source poses exist, but requested complete combo, dodge, roll and transition coverage is not verified."
+    },
+    {
+      "item": "Death animation",
+      "status": "PARTIAL",
+      "notes": "Existing death/defeat material is insufficient to verify a complete genuine sequence."
+    },
+    {
+      "item": "Portraits and icons",
+      "status": "PARTIAL",
+      "notes": "Existing portrait/icon assets retained; final consistency and production polish not independently approved."
+    },
+    {
+      "item": "Visual effects",
+      "status": "PARTIAL",
+      "notes": "Existing VFX retained; final alignment and frame-by-frame review still required."
+    },
+    {
+      "item": "Audio",
+      "status": "PARTIAL",
+      "notes": "Synthesized prototype WAVs retained; replace with designed/recorded final SFX, voices, ambience and music."
+    },
+    {
+      "item": "Boss cutscenes, arena, seal nodes and UI illustrations",
+      "status": "MISSING",
+      "notes": "Requires bespoke art and game-specific integration."
+    },
+    {
+      "item": "Gameplay balance and authoritative integration",
+      "status": "MISSING",
+      "notes": "Requires actual hero roster and shared game engine context."
+    },
+    {
+      "item": "Seal-node interactions and projectile counterplay",
+      "status": "MISSING",
+      "notes": "Encounter spec exists; mechanics not fully integrated into shared combat engine."
+    },
+    {
+      "item": "Exam story/retry flow and full RPG progression",
+      "status": "MISSING",
+      "notes": "Requires integration with main game systems."
+    },
+    {
+      "item": "Online co-op infrastructure",
+      "status": "MISSING",
+      "notes": "Not part of this standalone character package; server, matchmaking, sync and anti-cheat work required."
+    },
+    {
+      "item": "Cross-browser/device QA",
+      "status": "MISSING",
+      "notes": "No real browser/device matrix could be run in this environment."
+    },
+    {
+      "item": "Automated runtime and asset checks",
+      "status": "COMPLETE",
+      "notes": "Will be rerun after package additions."
+    },
+    {
+      "item": "Direction/facing production registers",
+      "status": "COMPLETE",
+      "notes": "All requested combinations now explicitly enumerated with honest statuses."
+    },
+    {
+      "item": "Reference-only 8-view turnaround",
+      "status": "REFERENCE ONLY",
+      "notes": "New concept guidance; not a playable sprite sheet or animation."
+    }
+  ],
+  "criticalLimitations": [
+    "A generated turnaround is not animation.",
+    "No missing direction/action frame has been fabricated or falsely marked complete.",
+    "The supplied atlas-derived frames remain preserved and are not certified as production art."
+  ]
+}

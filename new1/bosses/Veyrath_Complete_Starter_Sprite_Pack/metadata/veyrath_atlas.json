@@ -1,0 +1,254 @@
+{
+  "character": "Veyrath",
+  "view": "8-direction top-down / 3-quarter",
+  "directions": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "available_animations": {
+    "idle": {
+      "frames_per_direction": 4,
+      "fps_suggested": 6,
+      "loop": true,
+      "sheet": "sheets/veyrath_idle_8dir_4frames.png",
+      "frame_order": "rows=S,SE,E,NE,N,NW,W,SW; columns=frames 0-3"
+    }
+  },
+  "frame_size": {
+    "width": 192,
+    "height": 256
+  },
+  "frames": [
+    {
+      "file": "sprites/idle/frames/veyrath_idle_s_00.png",
+      "direction": "S",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_se_00.png",
+      "direction": "SE",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_e_00.png",
+      "direction": "E",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_ne_00.png",
+      "direction": "NE",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_n_00.png",
+      "direction": "N",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_nw_00.png",
+      "direction": "NW",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_w_00.png",
+      "direction": "W",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_sw_00.png",
+      "direction": "SW",
+      "frame": 0,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_s_01.png",
+      "direction": "S",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_se_01.png",
+      "direction": "SE",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_e_01.png",
+      "direction": "E",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_ne_01.png",
+      "direction": "NE",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_n_01.png",
+      "direction": "N",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_nw_01.png",
+      "direction": "NW",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_w_01.png",
+      "direction": "W",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_sw_01.png",
+      "direction": "SW",
+      "frame": 1,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_s_02.png",
+      "direction": "S",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_se_02.png",
+      "direction": "SE",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_e_02.png",
+      "direction": "E",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_ne_02.png",
+      "direction": "NE",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_n_02.png",
+      "direction": "N",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_nw_02.png",
+      "direction": "NW",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_w_02.png",
+      "direction": "W",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_sw_02.png",
+      "direction": "SW",
+      "frame": 2,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_s_03.png",
+      "direction": "S",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_se_03.png",
+      "direction": "SE",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_e_03.png",
+      "direction": "E",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_ne_03.png",
+      "direction": "NE",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_n_03.png",
+      "direction": "N",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_nw_03.png",
+      "direction": "NW",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_w_03.png",
+      "direction": "W",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    },
+    {
+      "file": "sprites/idle/frames/veyrath_idle_sw_03.png",
+      "direction": "SW",
+      "frame": 3,
+      "width": 192,
+      "height": 256
+    }
+  ],
+  "notes": "Generated idle frames are extracted from an AI-generated contact sheet. Concept atlases are visual planning references, not individually sliced production frames."
+}

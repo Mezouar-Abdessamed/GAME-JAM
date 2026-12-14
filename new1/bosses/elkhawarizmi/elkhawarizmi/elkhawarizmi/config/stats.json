@@ -1,0 +1,10 @@
+{
+  "hp": 1800,
+  "attack": 115,
+  "defense": 110,
+  "speed": 82,
+  "jump": 70,
+  "weight": 135,
+  "energy": 400,
+  "recovery": 75
+}

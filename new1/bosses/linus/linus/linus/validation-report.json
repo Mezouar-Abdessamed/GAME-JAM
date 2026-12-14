@@ -1,0 +1,863 @@
+{
+  "generatedAt": "2026-12-12",
+  "characterId": "kadri_system_overlord",
+  "productionReady": false,
+  "summary": {
+    "archiveEntries": 73,
+    "nonDirectoryFiles": 53,
+    "imageFiles": 24,
+    "individualFrameFiles": 16,
+    "animationManifestEntries": 10,
+    "distinctPoseSequences": 3,
+    "singlePoseActionEntries": 7,
+    "topDownDirectionsComplete": 0,
+    "topDownDirectionsRequired": 8,
+    "independentlyIllustratedCombatFacingsComplete": 0,
+    "combatFacingsRequired": 2,
+    "exactDuplicateImageGroups": [
+      [
+        "portraits/kadri_gameplay.png",
+        "portraits/kadri_selection.png"
+      ]
+    ]
+  },
+  "checks": {
+    "visualValidation": {
+      "status": "PARTIAL",
+      "details": "Inspected the 16 frame images visually as a contact sheet. Character art is a consistent dark coat/cyan digital motif; no full frame-by-frame artist approval."
+    },
+    "animationValidation": {
+      "status": "PARTIAL",
+      "details": "Idle, walk_forward and run each contain four distinct pose images. Seven attack/action manifest entries point to single still poses; these are not playable animation sequences."
+    },
+    "directionValidation": {
+      "status": "MISSING",
+      "details": "No verified top-down north/NE/east/SE/south/SW/west/NW art. No independently illustrated combat left/right sequences."
+    },
+    "frameIntegrityValidation": {
+      "status": "PARTIAL",
+      "details": "All 16 extracted frame files are 384x384 RGBA. Exact byte-identical duplicates among these frames: none. No claim about near-duplicate artistic poses."
+    },
+    "transparencyValidation": {
+      "status": "PARTIAL",
+      "details": "All individual frame PNGs carry RGBA alpha; source atlases include one RGBA production atlas and one RGB concept atlas."
+    },
+    "positioningPivotValidation": {
+      "status": "PARTIAL",
+      "details": "Frame content bounds vary slightly; proposed pivot (192,354) is a technical convention only, not artist-verified ground contact."
+    },
+    "runtimeValidation": {
+      "status": "PARTIAL",
+      "details": "Prototype ES modules exist. Existing runtime does not provide the requested complete directional state machine or timed attack phases."
+    },
+    "browserCompatibilityValidation": {
+      "status": "NOT_BROWSER_TESTED",
+      "details": "Static source checks are possible; an actual graphical browser session was not available for this validation run."
+    },
+    "assetReferenceValidation": {
+      "status": "PARTIAL",
+      "details": "Manifest frame paths are checked below; not every game integration reference has been exercised in a running browser."
+    },
+    "productionAcceptance": {
+      "status": "REJECTED",
+      "details": "Required art coverage and production-level animation sequences are missing."
+    }
+  },
+  "directions": {
+    "north": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "northeast": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "east": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "southeast": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "south": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "southwest": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "west": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    },
+    "northwest": {
+      "idle": "MISSING",
+      "walk": "MISSING",
+      "run": "MISSING",
+      "turn": "MISSING",
+      "jump": "MISSING",
+      "land": "MISSING",
+      "interact": "MISSING",
+      "talk": "MISSING",
+      "pickup": "MISSING",
+      "hurt": "MISSING",
+      "death": "MISSING"
+    }
+  },
+  "combatFacings": {
+    "left": {
+      "status": "MISSING",
+      "independentArtwork": false
+    },
+    "right": {
+      "status": "MISSING",
+      "independentArtwork": false
+    }
+  },
+  "animationFrames": [
+    {
+      "animation": "idle",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/idle/idle_00.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "idle",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/idle/idle_01.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "idle",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/idle/idle_02.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "idle",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/idle/idle_03.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "walk_forward",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/walk_forward/walk_forward_00.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "walk_forward",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/walk_forward/walk_forward_01.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "walk_forward",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/walk_forward/walk_forward_02.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "walk_forward",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/walk_forward/walk_forward_03.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "run",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/run/run_00.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "run",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/run/run_01.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "run",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/run/run_02.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "run",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/run/run_03.png",
+      "frameCount": 4,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_pose_sequence",
+      "status": "PARTIAL"
+    },
+    {
+      "animation": "attack_light",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_00.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "attack_heavy",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_01.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "windows_blade",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_00.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "system_laser",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_03.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "firewall",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_02.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "system_reset",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_03.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "animation": "ultimate_blue_screen",
+      "direction": "unspecified",
+      "facing": "unspecified",
+      "frame": "frames/specials/specials_03.png",
+      "frameCount": 1,
+      "dimensions": [
+        384,
+        384
+      ],
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "duplicateFrame": false,
+      "transparency": "verified_alpha_channel",
+      "orientation": "not_verified",
+      "sourceType": "authored_single_pose",
+      "status": "REFERENCE_ONLY"
+    }
+  ],
+  "images": [
+    {
+      "path": "frames/idle/idle_02.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "bc9347a9d0db8d0b0c47624cded078bc828e62360bbe1d50bcf271e49b54850c"
+    },
+    {
+      "path": "frames/idle/idle_03.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "49407b8aafc8cf833d178975ae753ad2920e8af98e2820c227298f7c841fe691"
+    },
+    {
+      "path": "frames/idle/idle_01.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "178bd87653650d437a0c987fa0023eeef57e883b7759ec4627dd5b44336c8bf8"
+    },
+    {
+      "path": "frames/idle/idle_00.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "96a32bcc027f545a54aab5e0c99b5916d872a213253e8e4b180514238c9aa5f8"
+    },
+    {
+      "path": "frames/run/run_02.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "e882eb59e44d78adaf71bf07f77d4303bb412b19664e6b599f1214cb7132e416"
+    },
+    {
+      "path": "frames/run/run_03.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "037c59869b5568f35d68f64e085f44aecd8c959a70f48b890040c1b7c24a7628"
+    },
+    {
+      "path": "frames/run/run_01.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "b636af66e4ad05f9d401d9b7574c83a1b7cc4f348fda65d8f530b550c9dbb7c9"
+    },
+    {
+      "path": "frames/run/run_00.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "f04bb95054bfae9225ef2dbd7b6649e72b5b6085d828112491216f7ffa6e93c3"
+    },
+    {
+      "path": "frames/walk_forward/walk_forward_00.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "0c36796bf348f4fdc05beff4c6a63f43c66628718ae10c952331ac2340b8e7ff"
+    },
+    {
+      "path": "frames/walk_forward/walk_forward_02.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "fb8ad02057056737ef92699a409ad6c10c6cdad0f5d465bac7e6d65878360daf"
+    },
+    {
+      "path": "frames/walk_forward/walk_forward_01.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "71ea7d90ff0adada3e4e91f87e556881eb8f5ecee0681204691a7979b6843bb1"
+    },
+    {
+      "path": "frames/walk_forward/walk_forward_03.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "ecf52fbf3bc42ab801e56e77c6c49e557178edab9e821c5d1aa508960fe82d19"
+    },
+    {
+      "path": "frames/specials/specials_00.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "3dd138e537ddf154bccafc750c2a31af29fc6206cc99b4504313859bff4082f0"
+    },
+    {
+      "path": "frames/specials/specials_02.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "e55aad77ea1cdfb83ce397660f10eb70dba6012286a7ece920adcbc76010ff76"
+    },
+    {
+      "path": "frames/specials/specials_01.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "6e87a2cab0442fcb1eac0adc0d9eae5c480c4b9a929ffb5ca99c46f1063f8314"
+    },
+    {
+      "path": "frames/specials/specials_03.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "c27c9947973d648b5fca5686f13c725fdaef5d605b0041bd0eb25483c96c36c9"
+    },
+    {
+      "path": "reference/kadri_user_reference.webp",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "hasAlphaChannel": false,
+      "alphaHasTransparentPixels": false,
+      "sha256": "3d9429d27c192d173ceb3d0081eda9ebd7a53eb31b9c5ba59f21f2064b885322"
+    },
+    {
+      "path": "portraits/kadri_victory.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "c804fcfc90cf83f9f9ce1057e7e19e20890220a1177afa21bed334462c269c47"
+    },
+    {
+      "path": "portraits/kadri_icon.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "97e42a139a94e42e0c124ebceffa0c04d50b7873c10fed32681799240f19c9cc"
+    },
+    {
+      "path": "portraits/kadri_gameplay.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "9146874ac23cdcf972ce3a4da2a159ec6df50d86034323fcdf70a0c7c031614b"
+    },
+    {
+      "path": "portraits/kadri_defeat.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "3af92abfa5caec9cdd5e6e2b6621fb56ae33625ab2bf4beb345ef3b37c315269"
+    },
+    {
+      "path": "portraits/kadri_selection.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "9146874ac23cdcf972ce3a4da2a159ec6df50d86034323fcdf70a0c7c031614b"
+    },
+    {
+      "path": "atlases/kadri_production_pose_atlas.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGBA",
+      "hasAlphaChannel": true,
+      "alphaHasTransparentPixels": true,
+      "sha256": "5863e5aa7ae29df442bbfbf6ebb1875fefe29e36894d49b6f4c1f3c1c2adfe85"
+    },
+    {
+      "path": "atlases/kadri_concept_atlas.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlphaChannel": false,
+      "alphaHasTransparentPixels": false,
+      "sha256": "15dbae2c5bee7cbb1046576fffb402814c5ce664fabfa6e6992ffb84b0e07c6c"
+    }
+  ],
+  "missingWork": [
+    "All 8 top-down directions for idle/walk/run and required actions",
+    "Independent left- and right-facing combat artwork",
+    "Multi-frame jump/rise/fall/land/block/dodge/hurt/knockback/knockdown/get-up/death/victory/entrance/exit sequences",
+    "Multi-frame light/heavy/combo/special attack sequences with anticipation/impact/recovery",
+    "Artist-verified pivot/ground line and hitbox alignment",
+    "Dedicated authored portraits and recorded audio",
+    "Real browser visual testing and game-side integration/balance testing"
+  ],
+  "notes": [
+    "Original supplied assets preserved; added configs, runtime helpers, inspector and reports are additive.",
+    "No missing art has been fabricated or marked complete.",
+    "Existing combat preview may use horizontal mirroring; it is not independent facing artwork."
+  ]
+}

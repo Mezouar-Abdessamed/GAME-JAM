@@ -1,0 +1,42 @@
+{
+  "coordinate_system": "Canvas screen coordinates; x right, y down.",
+  "directions": [
+    "down",
+    "down_left",
+    "left",
+    "up_left",
+    "up",
+    "up_right",
+    "right",
+    "down_right"
+  ],
+  "pivot_convention": "Normalized pivot in [0,1] relative to frame width/height; default feet-center for top-down characters.",
+  "default_pivot": {
+    "x": 0.5,
+    "y": 0.92
+  },
+  "hitbox_policy": "Do not use artwork bounds as collision bounds. Define per-animation gameplay hitboxes after frame registration.",
+  "suggested_body_hitbox": {
+    "type": "ellipse",
+    "centerNormalized": {
+      "x": 0.5,
+      "y": 0.72
+    },
+    "radiusNormalized": {
+      "x": 0.24,
+      "y": 0.17
+    },
+    "status": "placeholder_for_gameplay_tuning"
+  },
+  "phase_thresholds": {
+    "phase_1_to_2": 0.66,
+    "phase_2_to_3": 0.33,
+    "note": "Suggested defaults; tune to encounter design."
+  },
+  "phase_names": {
+    "1": "The Disciplinarian",
+    "2": "The False Judge",
+    "3": "The Ultimate Injustice"
+  },
+  "animation_status_source": "metadata/topdown_animation_coverage.json"
+}

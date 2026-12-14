@@ -1,0 +1,101 @@
+{
+  "mode": "combat",
+  "facingValues": [
+    "left",
+    "right"
+  ],
+  "sourceManifest": "animations/animations.json",
+  "existingAnimations": [
+    "idle",
+    "walk_forward",
+    "walk_backward",
+    "run",
+    "dash",
+    "jump_startup",
+    "jump_ascending",
+    "jump_descending",
+    "landing",
+    "block_standing",
+    "block_crouching",
+    "guard_break",
+    "attack_light",
+    "attack_medium",
+    "attack_heavy",
+    "attack_aerial",
+    "attack_crouching",
+    "hurt_light",
+    "hurt_heavy",
+    "hurt_airborne",
+    "knockback",
+    "wall_impact",
+    "knockdown",
+    "grounded_recovery",
+    "get_up",
+    "recovery",
+    "disciplinary_verdict",
+    "grade_of_shame",
+    "paper_cage",
+    "student_record_curse",
+    "judicial_exile_ultimate",
+    "victory",
+    "defeat",
+    "death"
+  ],
+  "facings": {
+    "right": {
+      "status": "partial",
+      "sourceType": "atlas_derived",
+      "note": "Existing side-view artwork; not certified as clean, independently illustrated right-facing animation."
+    },
+    "left": {
+      "status": "missing",
+      "sourceType": "none",
+      "note": "No separately illustrated left-facing frame sequences supplied."
+    }
+  },
+  "states": {
+    "movement": [
+      "idle",
+      "walk_forward",
+      "walk_backward",
+      "run",
+      "dash",
+      "jump_startup",
+      "jump_ascending",
+      "jump_descending",
+      "landing"
+    ],
+    "combat": [
+      "attack_light",
+      "attack_medium",
+      "attack_heavy",
+      "attack_aerial",
+      "attack_crouching",
+      "disciplinary_verdict",
+      "grade_of_shame",
+      "paper_cage",
+      "student_record_curse",
+      "judicial_exile_ultimate"
+    ],
+    "defense": [
+      "block_standing",
+      "block_crouching",
+      "guard_break",
+      "hurt_light",
+      "hurt_heavy",
+      "hurt_airborne",
+      "knockback",
+      "wall_impact",
+      "knockdown",
+      "grounded_recovery",
+      "get_up",
+      "recovery"
+    ],
+    "other": [
+      "victory",
+      "defeat",
+      "death"
+    ]
+  },
+  "directionPolicy": "Do not mirror automatically. Supply separately authored left/right assets before marking either facing complete."
+}

@@ -1,0 +1,737 @@
+{
+  "mode": "overworld",
+  "directions": [
+    "north",
+    "northeast",
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest"
+  ],
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "turn",
+    "jump",
+    "land",
+    "interact",
+    "talk",
+    "pickup",
+    "hurt",
+    "death"
+  ],
+  "animations": {
+    "idle_north": {
+      "direction": "north",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_north": {
+      "direction": "north",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_north": {
+      "direction": "north",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_north": {
+      "direction": "north",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_north": {
+      "direction": "north",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_north": {
+      "direction": "north",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_north": {
+      "direction": "north",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_north": {
+      "direction": "north",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_north": {
+      "direction": "north",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_north": {
+      "direction": "north",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_north": {
+      "direction": "north",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_northeast": {
+      "direction": "northeast",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_northeast": {
+      "direction": "northeast",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_northeast": {
+      "direction": "northeast",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_northeast": {
+      "direction": "northeast",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_northeast": {
+      "direction": "northeast",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_northeast": {
+      "direction": "northeast",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_northeast": {
+      "direction": "northeast",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_northeast": {
+      "direction": "northeast",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_northeast": {
+      "direction": "northeast",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_northeast": {
+      "direction": "northeast",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_northeast": {
+      "direction": "northeast",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_east": {
+      "direction": "east",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_east": {
+      "direction": "east",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_east": {
+      "direction": "east",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_east": {
+      "direction": "east",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_east": {
+      "direction": "east",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_east": {
+      "direction": "east",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_east": {
+      "direction": "east",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_east": {
+      "direction": "east",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_east": {
+      "direction": "east",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_east": {
+      "direction": "east",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_east": {
+      "direction": "east",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_southeast": {
+      "direction": "southeast",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_southeast": {
+      "direction": "southeast",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_southeast": {
+      "direction": "southeast",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_southeast": {
+      "direction": "southeast",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_southeast": {
+      "direction": "southeast",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_southeast": {
+      "direction": "southeast",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_southeast": {
+      "direction": "southeast",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_southeast": {
+      "direction": "southeast",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_southeast": {
+      "direction": "southeast",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_southeast": {
+      "direction": "southeast",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_southeast": {
+      "direction": "southeast",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_south": {
+      "direction": "south",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_south": {
+      "direction": "south",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_south": {
+      "direction": "south",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_south": {
+      "direction": "south",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_south": {
+      "direction": "south",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_south": {
+      "direction": "south",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_south": {
+      "direction": "south",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_south": {
+      "direction": "south",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_south": {
+      "direction": "south",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_south": {
+      "direction": "south",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_south": {
+      "direction": "south",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_southwest": {
+      "direction": "southwest",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_southwest": {
+      "direction": "southwest",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_southwest": {
+      "direction": "southwest",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_southwest": {
+      "direction": "southwest",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_southwest": {
+      "direction": "southwest",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_southwest": {
+      "direction": "southwest",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_southwest": {
+      "direction": "southwest",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_southwest": {
+      "direction": "southwest",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_southwest": {
+      "direction": "southwest",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_southwest": {
+      "direction": "southwest",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_southwest": {
+      "direction": "southwest",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_west": {
+      "direction": "west",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_west": {
+      "direction": "west",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_west": {
+      "direction": "west",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_west": {
+      "direction": "west",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_west": {
+      "direction": "west",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_west": {
+      "direction": "west",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_west": {
+      "direction": "west",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_west": {
+      "direction": "west",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_west": {
+      "direction": "west",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_west": {
+      "direction": "west",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_west": {
+      "direction": "west",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "idle_northwest": {
+      "direction": "northwest",
+      "action": "idle",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "walk_northwest": {
+      "direction": "northwest",
+      "action": "walk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "run_northwest": {
+      "direction": "northwest",
+      "action": "run",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "turn_northwest": {
+      "direction": "northwest",
+      "action": "turn",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "jump_northwest": {
+      "direction": "northwest",
+      "action": "jump",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "land_northwest": {
+      "direction": "northwest",
+      "action": "land",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "interact_northwest": {
+      "direction": "northwest",
+      "action": "interact",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "talk_northwest": {
+      "direction": "northwest",
+      "action": "talk",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "pickup_northwest": {
+      "direction": "northwest",
+      "action": "pickup",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "hurt_northwest": {
+      "direction": "northwest",
+      "action": "hurt",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    },
+    "death_northwest": {
+      "direction": "northwest",
+      "action": "death",
+      "frames": [],
+      "frameCount": 0,
+      "status": "missing",
+      "sourceType": "none"
+    }
+  },
+  "movement": {
+    "normalizeDiagonal": true,
+    "preserveLastFacingOnStop": true
+  },
+  "status": "missing_artwork"
+}

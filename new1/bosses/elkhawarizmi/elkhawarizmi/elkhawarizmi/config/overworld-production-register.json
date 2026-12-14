@@ -1,0 +1,1701 @@
+{
+  "mode": "overworld",
+  "statusLegend": [
+    "complete",
+    "partial",
+    "missing",
+    "reference_only"
+  ],
+  "directionDefinitions": {
+    "north": "back view",
+    "northeast": "back/side diagonal",
+    "east": "right-facing profile",
+    "southeast": "front/side diagonal",
+    "south": "front view",
+    "southwest": "front/side diagonal",
+    "west": "left-facing profile",
+    "northwest": "back/side diagonal"
+  },
+  "referenceArtwork": "artwork/tahraoui_8_direction_turnaround_REFERENCE.png",
+  "referenceArtworkStatus": "reference_only",
+  "referenceArtworkImageInfo": {
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_channel": true
+  },
+  "animations": {
+    "idle_north": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_north": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_north": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_north": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_north": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_north": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_north": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_north": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_north": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_north": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_north": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "north",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_northeast": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_northeast": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_northeast": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_northeast": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_northeast": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_northeast": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_northeast": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_northeast": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_northeast": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_northeast": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_northeast": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "northeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_east": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_east": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_east": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_east": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_east": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_east": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_east": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_east": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_east": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_east": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_east": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "east",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_southeast": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_southeast": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_southeast": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_southeast": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_southeast": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_southeast": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_southeast": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_southeast": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_southeast": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_southeast": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_southeast": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "southeast",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_south": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_south": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_south": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_south": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_south": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_south": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_south": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_south": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_south": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_south": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_south": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "south",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_southwest": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_southwest": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_southwest": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_southwest": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_southwest": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_southwest": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_southwest": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_southwest": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_southwest": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_southwest": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_southwest": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "southwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_west": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_west": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_west": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_west": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_west": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_west": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_west": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_west": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_west": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_west": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_west": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "west",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "idle_northwest": {
+      "mode": "overworld",
+      "action": "idle",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "walk_northwest": {
+      "mode": "overworld",
+      "action": "walk",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "run_northwest": {
+      "mode": "overworld",
+      "action": "run",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "turn_northwest": {
+      "mode": "overworld",
+      "action": "turn",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "jump_northwest": {
+      "mode": "overworld",
+      "action": "jump",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "land_northwest": {
+      "mode": "overworld",
+      "action": "land",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "interact_northwest": {
+      "mode": "overworld",
+      "action": "interact",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "talk_northwest": {
+      "mode": "overworld",
+      "action": "talk",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "pickup_northwest": {
+      "mode": "overworld",
+      "action": "pickup",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "hurt_northwest": {
+      "mode": "overworld",
+      "action": "hurt",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    },
+    "death_northwest": {
+      "mode": "overworld",
+      "action": "death",
+      "direction": "northwest",
+      "facing": null,
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "No playable frames supplied. Direction turnaround is reference-only and must not be substituted."
+    }
+  }
+}

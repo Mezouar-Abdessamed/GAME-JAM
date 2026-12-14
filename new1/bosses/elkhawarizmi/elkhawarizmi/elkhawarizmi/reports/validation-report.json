@@ -1,0 +1,1897 @@
+{
+  "package": "Tahraoui_COMPLETE",
+  "sourceZip": "Tahraoui_COMPLETE(6).zip",
+  "inspectionDate": "2026-12-12",
+  "summary": {
+    "archiveFiles": 302,
+    "archiveBytes": 14201843,
+    "pngFiles": 250,
+    "pngDecodeErrors": 0,
+    "jsonFiles": 11,
+    "jsonParseErrors": 0,
+    "animationStates": 34,
+    "animationFrameFiles": 199,
+    "spriteSheets": 34,
+    "topdownDirectionalCombinations": 88,
+    "topdownMissing": 88,
+    "combatRequiredStateFacingPairs": 52,
+    "combatCompletePairs": 0,
+    "duplicateFramesWithinSequences": 0
+  },
+  "automatedChecks": {
+    "zipExtracted": true,
+    "allPngsDecode": "PASS (250/250)",
+    "allPngsRgba": true,
+    "allPngsHaveAlphaChannel": true,
+    "jsonParse": "PASS (all JSON files)",
+    "animationFrameReferences": true,
+    "withinSequenceExactDuplicates": true,
+    "existingValidator": "PASS (509 files checked)",
+    "existingNodeTests": "PASS",
+    "newRuntimeTests": "PASS (5/5)",
+    "javascriptSyntax": "PASS (all JS/MJS files)",
+    "browserPreview": "not browser-tested in this environment",
+    "javascriptFilesChecked": 18,
+    "combinedNodeTests": "PASS (12/12)"
+  },
+  "animationValidation": [
+    {
+      "animation": "idle",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 8,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "walk_forward",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 9,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "walk_backward",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 9,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "run",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 9,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "dash",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 6,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "jump_startup",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 3,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "jump_ascending",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "jump_descending",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "landing",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 2,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "block_standing",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "block_crouching",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "guard_break",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "attack_light",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 7,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "attack_medium",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 8,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "attack_heavy",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 10,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "attack_aerial",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 6,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "attack_crouching",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 6,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "hurt_light",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 3,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "hurt_heavy",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 3,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "hurt_airborne",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 3,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "knockback",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 2,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "wall_impact",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 2,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "knockdown",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 9,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "grounded_recovery",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 3,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "get_up",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 7,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "recovery",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 4,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "disciplinary_verdict",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 10,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "grade_of_shame",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 8,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "paper_cage",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 8,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "student_record_curse",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 8,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "judicial_exile_ultimate",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 12,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "victory",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 7,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "defeat",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 6,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    },
+    {
+      "animation": "death",
+      "mode": "combat",
+      "direction": "side-view (not a verified left/right pair)",
+      "frameCount": 1,
+      "frameDimensions": [
+        160,
+        192
+      ],
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": "not authored per sequence; provisional y=157/192",
+      "duplicateFrames": 0,
+      "transparency": "RGBA alpha channel present; frame-level alpha checked",
+      "facingVerification": "unverified",
+      "artworkOrigin": "atlas-derived crops / pose variants",
+      "status": "PARTIAL",
+      "issues": [
+        "Not hand-cleaned production animation",
+        "No independent left-facing sequence",
+        "Visual silhouette/ground contact requires animator review"
+      ]
+    }
+  ],
+  "topdownValidation": [
+    {
+      "action": "idle",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "north",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "northeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "east",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "southeast",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "south",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "southwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "west",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "idle",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "walk",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "run",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "turn",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "jump",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "land",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "interact",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "talk",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "pickup",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "hurt",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    },
+    {
+      "action": "death",
+      "direction": "northwest",
+      "status": "MISSING",
+      "frames": 0,
+      "path": null
+    }
+  ],
+  "combatValidation": [
+    {
+      "action": "idle",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "idle",
+      "note": "Candidate source state 'idle', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "walk_forward",
+      "note": "Candidate source state 'walk_forward', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "run",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "run",
+      "note": "Candidate source state 'run', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "jump",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "jump_ascending",
+      "note": "Candidate source state 'jump_ascending', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "rise",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "jump_ascending",
+      "note": "Candidate source state 'jump_ascending', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "fall",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "jump_descending",
+      "note": "Candidate source state 'jump_descending', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "land",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "landing",
+      "note": "Candidate source state 'landing', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "light_attack",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "attack_light",
+      "note": "Candidate source state 'attack_light', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "heavy_attack",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "attack_heavy",
+      "note": "Candidate source state 'attack_heavy', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "combo_1",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combo_2",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combo_3",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "special_1",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "disciplinary_verdict",
+      "note": "Candidate source state 'disciplinary_verdict', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "special_2",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "grade_of_shame",
+      "note": "Candidate source state 'grade_of_shame', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "special_3",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "paper_cage",
+      "note": "Candidate source state 'paper_cage', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "block",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "block_standing",
+      "note": "Candidate source state 'block_standing', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "dodge",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "roll",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "hurt",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "hurt_light",
+      "note": "Candidate source state 'hurt_light', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "knockback",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "knockback",
+      "note": "Candidate source state 'knockback', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "knockdown",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "knockdown",
+      "note": "Candidate source state 'knockdown', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "get_up",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "get_up",
+      "note": "Candidate source state 'get_up', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "death",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "death",
+      "note": "Candidate source state 'death', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "victory",
+      "facing": "right",
+      "status": "PARTIAL",
+      "sourceAnimation": "victory",
+      "note": "Candidate source state 'victory', atlas-derived and facing not independently verified."
+    },
+    {
+      "action": "combat_entrance",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combat_exit",
+      "facing": "right",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "idle",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "run",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "jump",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "rise",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "fall",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "land",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "light_attack",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "heavy_attack",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combo_1",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combo_2",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combo_3",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "special_1",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "special_2",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "special_3",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "block",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "dodge",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "roll",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "hurt",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "knockback",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "knockdown",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "get_up",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "death",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "victory",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combat_entrance",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    },
+    {
+      "action": "combat_exit",
+      "facing": "left",
+      "status": "MISSING",
+      "sourceAnimation": null,
+      "note": "No corresponding separately illustrated animation supplied."
+    }
+  ],
+  "visualReview": {
+    "contactSheetCreated": true,
+    "finding": "Sampled frames show some crops containing detached artwork fragments / partial neighboring elements; visual quality and clean silhouettes need frame-by-frame artist review.",
+    "sourceArt": "Frames are explicitly labelled atlas-derived in the source manifest."
+  },
+  "limitations": [
+    "No genuine top-down front/back/side/diagonal artwork supplied.",
+    "No independently authored left-facing combat sequence supplied; right-facing orientation also remains unverified.",
+    "Frames are atlas-derived and some sampled crops show detached fragments; not final hand-cleaned animation.",
+    "No verified animation states for combo 1/2/3, dodge, roll, combat entrance or combat exit.",
+    "Death sequence has only one frame; not a complete animated death.",
+    "Five portrait variants are concept-derived variants, not five separately illustrated final portraits.",
+    "Audio files are synthetic placeholders.",
+    "No real browser automation run; preview files are provided but browser QA remains unverified.",
+    "No complete overworld collision/interaction gameplay system or full RPG game is included."
+  ],
+  "manualWorkRequired": [
+    "Create and approve all eight top-down directions with real character perspective.",
+    "Illustrate left and right combat facings independently, preserving asymmetry.",
+    "Redraw/clean each frame, repair fragments, animate genuine pose changes, validate pivots and foot contact.",
+    "Create missing dodge, combo, entrance/exit and any required special/defense animations.",
+    "Replace placeholder audio and finalize portraits/VFX after art direction review.",
+    "Playtest combat values and run browser/device QA."
+  ]
+}

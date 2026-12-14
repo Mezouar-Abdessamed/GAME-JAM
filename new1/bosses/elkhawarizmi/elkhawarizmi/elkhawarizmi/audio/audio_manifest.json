@@ -1,0 +1,90 @@
+{
+  "intro": {
+    "file": "audio/intro.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "idle": {
+    "file": "audio/idle.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "paper_swipe": {
+    "file": "audio/paper_swipe.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "gavel_hit": {
+    "file": "audio/gavel_hit.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "verdict": {
+    "file": "audio/verdict.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "curse": {
+    "file": "audio/curse.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "cage": {
+    "file": "audio/cage.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "ultimate": {
+    "file": "audio/ultimate.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "victory": {
+    "file": "audio/victory.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "defeat": {
+    "file": "audio/defeat.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "hurt": {
+    "file": "audio/hurt.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "block": {
+    "file": "audio/block.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "jump": {
+    "file": "audio/jump.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "land": {
+    "file": "audio/land.wav",
+    "format": "wav",
+    "generated": "synthetic placeholder SFX; replace with recorded audio for final release"
+  },
+  "events": {
+    "intro": "audio/intro.wav",
+    "idle": "audio/idle.wav",
+    "jump": "audio/jump.wav",
+    "land": "audio/land.wav",
+    "light_attack": "audio/paper_swipe.wav",
+    "heavy_attack": "audio/gavel_hit.wav",
+    "block": "audio/block.wav",
+    "hurt": "audio/hurt.wav",
+    "disciplinary_verdict": "audio/verdict.wav",
+    "grade_of_shame": "audio/curse.wav",
+    "paper_cage": "audio/cage.wav",
+    "student_record_curse": "audio/curse.wav",
+    "judicial_exile": "audio/ultimate.wav",
+    "victory": "audio/victory.wav",
+    "defeat": "audio/defeat.wav"
+  },
+  "provenance": "procedurally synthesized placeholder SFX; replace with licensed/recorded final audio"
+}

@@ -1,0 +1,41 @@
+{
+  "characterId": "kadri_system_overlord",
+  "artDirection": "2D anime fighting-game sprite art; dark navy coat, cyan Windows-inspired circuitry and digital magic",
+  "generatedPoseAtlas": "atlases/kadri_production_pose_atlas.png",
+  "frameSize": [
+    384,
+    384
+  ],
+  "grid": [
+    4,
+    4
+  ],
+  "rows": {
+    "idle": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "walk_forward": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "run": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "special_poses": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "transparency": "RGBA PNG frames; alpha retained",
+  "portraitDerivation": "Portrait files are crops from generated pose art, not separately illustrated portraits."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tahraoui_disciplinary_council",
+  "boss": "tahraoui",
+  "trigger": {
+    "event": "exam_result_finalized",
+    "condition": "result.status === 'failed'",
+    "sequence": ["exam_paper_stamps_fail", "classroom_lights_flicker", "disciplinary_bell_rings", "sealed_council_doors_open", "tahraoui_enters"]
+  },
+  "arena": {
+    "id": "disciplinary_chamber",
+    "bounds": { "left": 0, "right": 1600, "floorY": 540 },
+    "hazards": ["falling_case_files", "temporary_verdict_zones", "paper_cage_seal_nodes"]
+  },
+  "bossStats": { "health": 1800, "guard": 100, "energy": 100, "weight": 135 },
+  "engageRange": 620,
+  "phases": {
+    "1": { "name": "The Hearing", "healthAbove": 0.60, "telegraphSeconds": 1.15, "pattern": ["grade_of_shame", "disciplinary_verdict", "student_record_curse"] },
+    "2": { "name": "The Sham Council", "healthAbove": 0.25, "telegraphSeconds": 0.85, "pattern": ["paper_cage", "disciplinary_verdict", "grade_of_shame", "student_record_curse"] },
+    "3": { "name": "Permanent Expulsion", "healthAtOrBelow": 0.25, "telegraphSeconds": 0.65, "pattern": ["judicial_exile", "paper_cage", "disciplinary_verdict"] }
+  },
+  "counterplay": {
+    "disciplinary_verdict": "Leave the marked floor zones before the gavel lands.",
+    "grade_of_shame": "Evade the tracking mark; a successful punish clears one penalty stack.",
+    "paper_cage": "Destroy the three seal nodes before the cage closes.",
+    "student_record_curse": "Interrupt or destroy the pursuing student file.",
+    "judicial_exile": "Break the four corner seals during the long wind-up, then avoid the final expulsion wave."
+  },
+  "victory": { "condition": "boss.health <= 0", "event": "disciplinary_seal_shatters", "rewards": ["student_record_fragment", "sealed_exam_archive"] },
+  "failure": { "condition": "player.health <= 0", "event": "expulsion_cutscene", "allowRetry": true },
+  "integration": { "tickRate": 60, "authority": "server_required_for_online", "randomSeed": "match_seed" }
+}

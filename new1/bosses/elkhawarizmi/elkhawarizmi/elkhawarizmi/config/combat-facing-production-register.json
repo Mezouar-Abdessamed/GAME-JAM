@@ -1,0 +1,998 @@
+{
+  "mode": "combat",
+  "facings": [
+    "left",
+    "right"
+  ],
+  "sourcePolicy": "Do not silently mirror asymmetric clothing, paper charms, chains, coat panels, or VFX.",
+  "animations": {
+    "idle_left": {
+      "mode": "combat",
+      "action": "idle",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "walk_left": {
+      "mode": "combat",
+      "action": "walk",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "run_left": {
+      "mode": "combat",
+      "action": "run",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "jump_left": {
+      "mode": "combat",
+      "action": "jump",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "rise_left": {
+      "mode": "combat",
+      "action": "rise",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "fall_left": {
+      "mode": "combat",
+      "action": "fall",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "land_left": {
+      "mode": "combat",
+      "action": "land",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "light_attack_left": {
+      "mode": "combat",
+      "action": "light_attack",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "heavy_attack_left": {
+      "mode": "combat",
+      "action": "heavy_attack",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_1_left": {
+      "mode": "combat",
+      "action": "combo_1",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_2_left": {
+      "mode": "combat",
+      "action": "combo_2",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_3_left": {
+      "mode": "combat",
+      "action": "combo_3",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_1_left": {
+      "mode": "combat",
+      "action": "special_1",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_2_left": {
+      "mode": "combat",
+      "action": "special_2",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_3_left": {
+      "mode": "combat",
+      "action": "special_3",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "block_left": {
+      "mode": "combat",
+      "action": "block",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "dodge_left": {
+      "mode": "combat",
+      "action": "dodge",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "roll_left": {
+      "mode": "combat",
+      "action": "roll",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "hurt_left": {
+      "mode": "combat",
+      "action": "hurt",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "knockback_left": {
+      "mode": "combat",
+      "action": "knockback",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "knockdown_left": {
+      "mode": "combat",
+      "action": "knockdown",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "get_up_left": {
+      "mode": "combat",
+      "action": "get_up",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "death_left": {
+      "mode": "combat",
+      "action": "death",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "victory_left": {
+      "mode": "combat",
+      "action": "victory",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combat_entrance_left": {
+      "mode": "combat",
+      "action": "combat_entrance",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combat_exit_left": {
+      "mode": "combat",
+      "action": "combat_exit",
+      "direction": null,
+      "facing": "left",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "idle_right": {
+      "mode": "combat",
+      "action": "idle",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "walk_right": {
+      "mode": "combat",
+      "action": "walk",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "run_right": {
+      "mode": "combat",
+      "action": "run",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "jump_right": {
+      "mode": "combat",
+      "action": "jump",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "rise_right": {
+      "mode": "combat",
+      "action": "rise",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "fall_right": {
+      "mode": "combat",
+      "action": "fall",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "land_right": {
+      "mode": "combat",
+      "action": "land",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "light_attack_right": {
+      "mode": "combat",
+      "action": "light_attack",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "heavy_attack_right": {
+      "mode": "combat",
+      "action": "heavy_attack",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_1_right": {
+      "mode": "combat",
+      "action": "combo_1",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_2_right": {
+      "mode": "combat",
+      "action": "combo_2",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combo_3_right": {
+      "mode": "combat",
+      "action": "combo_3",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_1_right": {
+      "mode": "combat",
+      "action": "special_1",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_2_right": {
+      "mode": "combat",
+      "action": "special_2",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "special_3_right": {
+      "mode": "combat",
+      "action": "special_3",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "block_right": {
+      "mode": "combat",
+      "action": "block",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "dodge_right": {
+      "mode": "combat",
+      "action": "dodge",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "roll_right": {
+      "mode": "combat",
+      "action": "roll",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "hurt_right": {
+      "mode": "combat",
+      "action": "hurt",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "knockback_right": {
+      "mode": "combat",
+      "action": "knockback",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "knockdown_right": {
+      "mode": "combat",
+      "action": "knockdown",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "get_up_right": {
+      "mode": "combat",
+      "action": "get_up",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "death_right": {
+      "mode": "combat",
+      "action": "death",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "victory_right": {
+      "mode": "combat",
+      "action": "victory",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combat_entrance_right": {
+      "mode": "combat",
+      "action": "combat_entrance",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    },
+    "combat_exit_right": {
+      "mode": "combat",
+      "action": "combat_exit",
+      "direction": null,
+      "facing": "right",
+      "frames": [],
+      "frameCount": 0,
+      "frameDurationMs": null,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82,
+        "status": "provisional_not_visually_verified"
+      },
+      "groundLine": null,
+      "sourceType": "none",
+      "status": "missing",
+      "note": "Existing side-view atlas-derived frames are not verified as this facing or as clean production animation."
+    }
+  }
+}

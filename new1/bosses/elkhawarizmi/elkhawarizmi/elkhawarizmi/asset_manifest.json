@@ -1,0 +1,27 @@
+{
+  "character": "tahraoui",
+  "packageVersion": "2.1.0",
+  "entryPoints": {
+    "preview": "preview/index.html",
+    "combatSandbox": "game/index.html",
+    "characterData": "data/character.json",
+    "animationManifest": "animations/animations.json",
+    "combatConfig": "combat/combat_config.json",
+    "abilities": "combat/abilities.json",
+    "bossEncounter": "combat/boss_encounter.json",
+    "bossAI": "Browser_Runtime/boss-ai.js",
+    "examFailureTrigger": "Browser_Runtime/exam-failure-trigger.js",
+    "runtimeTests": "tests/test_runtime.mjs"
+  },
+  "counts": {
+    "animationStates": 34,
+    "individualFrames": 199,
+    "spriteSheets": 34,
+    "portraits": 5,
+    "effects": 5,
+    "audioFiles": 14
+  },
+  "runtime": "ES modules; static hosting; 60Hz combat simulation schema",
+  "artStatus": "concept atlas-derived frames; animator review required",
+  "audioStatus": "synthetic placeholder SFX"
+}

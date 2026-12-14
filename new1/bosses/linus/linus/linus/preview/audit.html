@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kadri asset inspection</title>
+<style>
+body{font:15px system-ui;background:#101522;color:#e8f3ff;margin:0;padding:24px}main{max-width:1100px;margin:auto}
+h1{color:#53dfff}select,button,input{padding:8px;background:#202d42;color:#fff;border:1px solid #49617c;border-radius:6px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.stage{display:flex;gap:20px;flex-wrap:wrap}
+canvas{background:repeating-conic-gradient(#27364a 0% 25%,#1b2738 0% 50%) 50%/24px 24px;border:1px solid #60758e}
+.info{background:#1a2638;padding:14px;border-radius:8px;flex:1;min-width:260px}
+.warning{color:#ffca78}.muted{color:#a8bad0}
+</style></head><body><main><h1>KADRI — ASSET INSPECTOR</h1>
+<p class="muted">Displays the supplied frame files directly. It does not imply missing directional artwork exists.</p>
+<div class="controls"><label>Sequence <select id="sequence"></select></label><button id="prev">◀ Frame</button><button id="next">Frame ▶</button><button id="play">Play</button><label>Speed <input id="speed" type="range" min="1" max="16" value="8"></label><label><input id="pivot" type="checkbox" checked> Pivot/ground</label></div>
+<div class="stage"><canvas id="view" width="384" height="384"></canvas><div class="info"><h2 id="name"></h2><p id="details"></p><p id="status" class="warning"></p><p>Frame <b id="count"></b></p><p class="muted">Canvas size: 384×384. Proposed reference pivot: (192,354); not artist-verified.</p></div></div>
+<h2>Directional coverage</h2><p class="warning">Top-down 8 directions: MISSING. Combat left/right independently illustrated: MISSING. No directional art is inferred from these general poses.</p>
+</main><script type="module" src="audit.js"></script></body></html>

@@ -1,0 +1,27 @@
+{
+  "paper_storm": {
+    "file": "effects/paper_storm.png",
+    "loop": true,
+    "description": "Paper Storm"
+  },
+  "disciplinary_seal": {
+    "file": "effects/disciplinary_seal.png",
+    "loop": false,
+    "description": "Disciplinary Seal"
+  },
+  "expulsion_gate": {
+    "file": "effects/expulsion_gate.png",
+    "loop": false,
+    "description": "Expulsion Gate"
+  },
+  "judgment_rays": {
+    "file": "effects/judgment_rays.png",
+    "loop": false,
+    "description": "Judgment Rays"
+  },
+  "corruption_aura": {
+    "file": "effects/corruption_aura.png",
+    "loop": true,
+    "description": "Corruption Aura"
+  }
+}

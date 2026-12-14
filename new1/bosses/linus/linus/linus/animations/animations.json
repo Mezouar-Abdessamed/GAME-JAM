@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "2.0.0",
+  "characterId": "kadri_system_overlord",
+  "frameSize": {
+    "width": 384,
+    "height": 384
+  },
+  "defaultFps": 8,
+  "atlas": "atlases/kadri_production_pose_atlas.png",
+  "animations": {
+    "idle": {
+      "frames": 4,
+      "loop": true,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/idle/idle_00.png",
+        "frames/idle/idle_01.png",
+        "frames/idle/idle_02.png",
+        "frames/idle/idle_03.png"
+      ],
+      "status": "PARTIAL",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat_reference",
+      "action": "idle",
+      "direction": null,
+      "facing": null,
+      "frameCount": 4,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_pose_sequence"
+    },
+    "walk_forward": {
+      "frames": 4,
+      "loop": true,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/walk_forward/walk_forward_00.png",
+        "frames/walk_forward/walk_forward_01.png",
+        "frames/walk_forward/walk_forward_02.png",
+        "frames/walk_forward/walk_forward_03.png"
+      ],
+      "status": "PARTIAL",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat_reference",
+      "action": "walk_forward",
+      "direction": null,
+      "facing": null,
+      "frameCount": 4,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_pose_sequence"
+    },
+    "run": {
+      "frames": 4,
+      "loop": true,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/run/run_00.png",
+        "frames/run/run_01.png",
+        "frames/run/run_02.png",
+        "frames/run/run_03.png"
+      ],
+      "status": "PARTIAL",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat_reference",
+      "action": "run",
+      "direction": null,
+      "facing": null,
+      "frameCount": 4,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_pose_sequence"
+    },
+    "attack_light": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_00.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "attack_light",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "attack_heavy": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_01.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "attack_heavy",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "windows_blade": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_00.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "windows_blade",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "system_laser": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_03.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "system_laser",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "firewall": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_02.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "firewall",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "system_reset": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_03.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "system_reset",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    },
+    "ultimate_blue_screen": {
+      "frames": 1,
+      "loop": false,
+      "fps": 8,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "frameFiles": [
+        "frames/specials/specials_03.png"
+      ],
+      "status": "REFERENCE_ONLY",
+      "notes": "Generated visual poses; timing and in-engine motion require review. Direction/facing are not specified by supplied art; do not assume orientation.",
+      "mode": "combat",
+      "action": "ultimate_blue_screen",
+      "direction": null,
+      "facing": null,
+      "frameCount": 1,
+      "frameDurationMs": 125,
+      "pivot": {
+        "x": 192,
+        "y": 354
+      },
+      "groundLine": 354,
+      "sourceType": "authored_single_pose"
+    }
+  },
+  "notYetGenerated": [
+    "walk_backward",
+    "dash",
+    "jump_start",
+    "jump_ascending",
+    "jump_descending",
+    "landing",
+    "block_stand",
+    "block_crouch",
+    "guard_break",
+    "attack_medium",
+    "attack_aerial",
+    "attack_crouch",
+    "hurt_light",
+    "hurt_heavy",
+    "hurt_airborne",
+    "knockback",
+    "wall_impact",
+    "knockdown",
+    "get_up",
+    "victory",
+    "defeat",
+    "death",
+    "firewall_cast_sequence",
+    "system_reset_sequence",
+    "ultimate_sequence",
+    "idle_8_direction",
+    "walk_8_direction",
+    "run_8_direction"
+  ],
+  "productionStatus": "PARTIAL",
+  "directionalCoverage": "No verified top-down direction or independent combat facing is supplied."
+}

@@ -1,0 +1,855 @@
+{
+  "version": "1.0",
+  "coordinateUnits": "pixels",
+  "frameSize": {
+    "width": 160,
+    "height": 192
+  },
+  "animations": {
+    "idle": {
+      "mode": "combat",
+      "action": "idle",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/idle/idle_00.png",
+        "frames/idle/idle_01.png",
+        "frames/idle/idle_02.png",
+        "frames/idle/idle_03.png",
+        "frames/idle/idle_04.png",
+        "frames/idle/idle_05.png",
+        "frames/idle/idle_06.png",
+        "frames/idle/idle_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 83,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "walk_forward": {
+      "mode": "combat",
+      "action": "walk_forward",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/walk_forward/walk_forward_00.png",
+        "frames/walk_forward/walk_forward_01.png",
+        "frames/walk_forward/walk_forward_02.png",
+        "frames/walk_forward/walk_forward_03.png",
+        "frames/walk_forward/walk_forward_04.png",
+        "frames/walk_forward/walk_forward_05.png",
+        "frames/walk_forward/walk_forward_06.png",
+        "frames/walk_forward/walk_forward_07.png",
+        "frames/walk_forward/walk_forward_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 83,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "walk_backward": {
+      "mode": "combat",
+      "action": "walk_backward",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/walk_backward/walk_backward_00.png",
+        "frames/walk_backward/walk_backward_01.png",
+        "frames/walk_backward/walk_backward_02.png",
+        "frames/walk_backward/walk_backward_03.png",
+        "frames/walk_backward/walk_backward_04.png",
+        "frames/walk_backward/walk_backward_05.png",
+        "frames/walk_backward/walk_backward_06.png",
+        "frames/walk_backward/walk_backward_07.png",
+        "frames/walk_backward/walk_backward_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 83,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "run": {
+      "mode": "combat",
+      "action": "run",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/run/run_00.png",
+        "frames/run/run_01.png",
+        "frames/run/run_02.png",
+        "frames/run/run_03.png",
+        "frames/run/run_04.png",
+        "frames/run/run_05.png",
+        "frames/run/run_06.png",
+        "frames/run/run_07.png",
+        "frames/run/run_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 62,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "dash": {
+      "mode": "combat",
+      "action": "dash",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/dash/dash_00.png",
+        "frames/dash/dash_01.png",
+        "frames/dash/dash_02.png",
+        "frames/dash/dash_03.png",
+        "frames/dash/dash_04.png",
+        "frames/dash/dash_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "jump_startup": {
+      "mode": "combat",
+      "action": "jump_startup",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/jump_startup/jump_startup_00.png",
+        "frames/jump_startup/jump_startup_01.png",
+        "frames/jump_startup/jump_startup_02.png"
+      ],
+      "frameCount": 3,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "jump_ascending": {
+      "mode": "combat",
+      "action": "jump_ascending",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/jump_ascending/jump_ascending_00.png",
+        "frames/jump_ascending/jump_ascending_01.png",
+        "frames/jump_ascending/jump_ascending_02.png",
+        "frames/jump_ascending/jump_ascending_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "jump_descending": {
+      "mode": "combat",
+      "action": "jump_descending",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/jump_descending/jump_descending_00.png",
+        "frames/jump_descending/jump_descending_01.png",
+        "frames/jump_descending/jump_descending_02.png",
+        "frames/jump_descending/jump_descending_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "landing": {
+      "mode": "combat",
+      "action": "landing",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/landing/landing_00.png",
+        "frames/landing/landing_01.png"
+      ],
+      "frameCount": 2,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "block_standing": {
+      "mode": "combat",
+      "action": "block_standing",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/block_standing/block_standing_00.png",
+        "frames/block_standing/block_standing_01.png",
+        "frames/block_standing/block_standing_02.png",
+        "frames/block_standing/block_standing_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 100,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "block_crouching": {
+      "mode": "combat",
+      "action": "block_crouching",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/block_crouching/block_crouching_00.png",
+        "frames/block_crouching/block_crouching_01.png",
+        "frames/block_crouching/block_crouching_02.png",
+        "frames/block_crouching/block_crouching_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 100,
+      "loop": true,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "guard_break": {
+      "mode": "combat",
+      "action": "guard_break",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/guard_break/guard_break_00.png",
+        "frames/guard_break/guard_break_01.png",
+        "frames/guard_break/guard_break_02.png",
+        "frames/guard_break/guard_break_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 71,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "attack_light": {
+      "mode": "combat",
+      "action": "attack_light",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/attack_light/attack_light_00.png",
+        "frames/attack_light/attack_light_01.png",
+        "frames/attack_light/attack_light_02.png",
+        "frames/attack_light/attack_light_03.png",
+        "frames/attack_light/attack_light_04.png",
+        "frames/attack_light/attack_light_05.png",
+        "frames/attack_light/attack_light_06.png"
+      ],
+      "frameCount": 7,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "attack_medium": {
+      "mode": "combat",
+      "action": "attack_medium",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/attack_medium/attack_medium_00.png",
+        "frames/attack_medium/attack_medium_01.png",
+        "frames/attack_medium/attack_medium_02.png",
+        "frames/attack_medium/attack_medium_03.png",
+        "frames/attack_medium/attack_medium_04.png",
+        "frames/attack_medium/attack_medium_05.png",
+        "frames/attack_medium/attack_medium_06.png",
+        "frames/attack_medium/attack_medium_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "attack_heavy": {
+      "mode": "combat",
+      "action": "attack_heavy",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/attack_heavy/attack_heavy_00.png",
+        "frames/attack_heavy/attack_heavy_01.png",
+        "frames/attack_heavy/attack_heavy_02.png",
+        "frames/attack_heavy/attack_heavy_03.png",
+        "frames/attack_heavy/attack_heavy_04.png",
+        "frames/attack_heavy/attack_heavy_05.png",
+        "frames/attack_heavy/attack_heavy_06.png",
+        "frames/attack_heavy/attack_heavy_07.png",
+        "frames/attack_heavy/attack_heavy_08.png",
+        "frames/attack_heavy/attack_heavy_09.png"
+      ],
+      "frameCount": 10,
+      "frameDurationMs": 50,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "attack_aerial": {
+      "mode": "combat",
+      "action": "attack_aerial",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/attack_aerial/attack_aerial_00.png",
+        "frames/attack_aerial/attack_aerial_01.png",
+        "frames/attack_aerial/attack_aerial_02.png",
+        "frames/attack_aerial/attack_aerial_03.png",
+        "frames/attack_aerial/attack_aerial_04.png",
+        "frames/attack_aerial/attack_aerial_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "attack_crouching": {
+      "mode": "combat",
+      "action": "attack_crouching",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/attack_crouching/attack_crouching_00.png",
+        "frames/attack_crouching/attack_crouching_01.png",
+        "frames/attack_crouching/attack_crouching_02.png",
+        "frames/attack_crouching/attack_crouching_03.png",
+        "frames/attack_crouching/attack_crouching_04.png",
+        "frames/attack_crouching/attack_crouching_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "hurt_light": {
+      "mode": "combat",
+      "action": "hurt_light",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/hurt_light/hurt_light_00.png",
+        "frames/hurt_light/hurt_light_01.png",
+        "frames/hurt_light/hurt_light_02.png"
+      ],
+      "frameCount": 3,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "hurt_heavy": {
+      "mode": "combat",
+      "action": "hurt_heavy",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/hurt_heavy/hurt_heavy_00.png",
+        "frames/hurt_heavy/hurt_heavy_01.png",
+        "frames/hurt_heavy/hurt_heavy_02.png"
+      ],
+      "frameCount": 3,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "hurt_airborne": {
+      "mode": "combat",
+      "action": "hurt_airborne",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/hurt_airborne/hurt_airborne_00.png",
+        "frames/hurt_airborne/hurt_airborne_01.png",
+        "frames/hurt_airborne/hurt_airborne_02.png"
+      ],
+      "frameCount": 3,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "knockback": {
+      "mode": "combat",
+      "action": "knockback",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/knockback/knockback_00.png",
+        "frames/knockback/knockback_01.png"
+      ],
+      "frameCount": 2,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "wall_impact": {
+      "mode": "combat",
+      "action": "wall_impact",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/wall_impact/wall_impact_00.png",
+        "frames/wall_impact/wall_impact_01.png"
+      ],
+      "frameCount": 2,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "knockdown": {
+      "mode": "combat",
+      "action": "knockdown",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/knockdown/knockdown_00.png",
+        "frames/knockdown/knockdown_01.png",
+        "frames/knockdown/knockdown_02.png",
+        "frames/knockdown/knockdown_03.png",
+        "frames/knockdown/knockdown_04.png",
+        "frames/knockdown/knockdown_05.png",
+        "frames/knockdown/knockdown_06.png",
+        "frames/knockdown/knockdown_07.png",
+        "frames/knockdown/knockdown_08.png"
+      ],
+      "frameCount": 9,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "grounded_recovery": {
+      "mode": "combat",
+      "action": "grounded_recovery",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/grounded_recovery/grounded_recovery_00.png",
+        "frames/grounded_recovery/grounded_recovery_01.png",
+        "frames/grounded_recovery/grounded_recovery_02.png"
+      ],
+      "frameCount": 3,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "get_up": {
+      "mode": "combat",
+      "action": "get_up",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/get_up/get_up_00.png",
+        "frames/get_up/get_up_01.png",
+        "frames/get_up/get_up_02.png",
+        "frames/get_up/get_up_03.png",
+        "frames/get_up/get_up_04.png",
+        "frames/get_up/get_up_05.png",
+        "frames/get_up/get_up_06.png"
+      ],
+      "frameCount": 7,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "recovery": {
+      "mode": "combat",
+      "action": "recovery",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/recovery/recovery_00.png",
+        "frames/recovery/recovery_01.png",
+        "frames/recovery/recovery_02.png",
+        "frames/recovery/recovery_03.png"
+      ],
+      "frameCount": 4,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "disciplinary_verdict": {
+      "mode": "combat",
+      "action": "disciplinary_verdict",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/disciplinary_verdict/disciplinary_verdict_00.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_01.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_02.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_03.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_04.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_05.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_06.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_07.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_08.png",
+        "frames/disciplinary_verdict/disciplinary_verdict_09.png"
+      ],
+      "frameCount": 10,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "grade_of_shame": {
+      "mode": "combat",
+      "action": "grade_of_shame",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/grade_of_shame/grade_of_shame_00.png",
+        "frames/grade_of_shame/grade_of_shame_01.png",
+        "frames/grade_of_shame/grade_of_shame_02.png",
+        "frames/grade_of_shame/grade_of_shame_03.png",
+        "frames/grade_of_shame/grade_of_shame_04.png",
+        "frames/grade_of_shame/grade_of_shame_05.png",
+        "frames/grade_of_shame/grade_of_shame_06.png",
+        "frames/grade_of_shame/grade_of_shame_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 62,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "paper_cage": {
+      "mode": "combat",
+      "action": "paper_cage",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/paper_cage/paper_cage_00.png",
+        "frames/paper_cage/paper_cage_01.png",
+        "frames/paper_cage/paper_cage_02.png",
+        "frames/paper_cage/paper_cage_03.png",
+        "frames/paper_cage/paper_cage_04.png",
+        "frames/paper_cage/paper_cage_05.png",
+        "frames/paper_cage/paper_cage_06.png",
+        "frames/paper_cage/paper_cage_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 62,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "student_record_curse": {
+      "mode": "combat",
+      "action": "student_record_curse",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/student_record_curse/student_record_curse_00.png",
+        "frames/student_record_curse/student_record_curse_01.png",
+        "frames/student_record_curse/student_record_curse_02.png",
+        "frames/student_record_curse/student_record_curse_03.png",
+        "frames/student_record_curse/student_record_curse_04.png",
+        "frames/student_record_curse/student_record_curse_05.png",
+        "frames/student_record_curse/student_record_curse_06.png",
+        "frames/student_record_curse/student_record_curse_07.png"
+      ],
+      "frameCount": 8,
+      "frameDurationMs": 62,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "judicial_exile_ultimate": {
+      "mode": "combat",
+      "action": "judicial_exile_ultimate",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_00.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_01.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_02.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_03.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_04.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_05.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_06.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_07.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_08.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_09.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_10.png",
+        "frames/judicial_exile_ultimate/judicial_exile_ultimate_11.png"
+      ],
+      "frameCount": 12,
+      "frameDurationMs": 56,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "victory": {
+      "mode": "combat",
+      "action": "victory",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/victory/victory_00.png",
+        "frames/victory/victory_01.png",
+        "frames/victory/victory_02.png",
+        "frames/victory/victory_03.png",
+        "frames/victory/victory_04.png",
+        "frames/victory/victory_05.png",
+        "frames/victory/victory_06.png"
+      ],
+      "frameCount": 7,
+      "frameDurationMs": 83,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "defeat": {
+      "mode": "combat",
+      "action": "defeat",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/defeat/defeat_00.png",
+        "frames/defeat/defeat_01.png",
+        "frames/defeat/defeat_02.png",
+        "frames/defeat/defeat_03.png",
+        "frames/defeat/defeat_04.png",
+        "frames/defeat/defeat_05.png"
+      ],
+      "frameCount": 6,
+      "frameDurationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    },
+    "death": {
+      "mode": "combat",
+      "action": "death",
+      "direction": null,
+      "facing": "right_unverified",
+      "frames": [
+        "frames/death/death_00.png"
+      ],
+      "frameCount": 1,
+      "frameDurationMs": 1000,
+      "loop": false,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "groundLine": 157,
+      "sourceType": "atlas_derived",
+      "status": "partial",
+      "notes": "Existing side-view source only; visual frame quality requires artist inspection."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tahraoui-complete-character-pack",
+  "version": "2.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.mjs",
+    "validate": "python tests/validate_assets.py"
+  },
+  "description": "Tahraoui character package with explicit production gap registers and an eight-view visual reference; not production-ready."
+}

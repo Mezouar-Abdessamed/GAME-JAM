@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "2.0.0",
+  "units": "pixels; damage is prototype game units",
+  "defaultHitstopMs": 90,
+  "gravity": 1800,
+  "groundY": 520,
+  "hurtbox": {
+    "x": -32,
+    "y": 10,
+    "w": 64,
+    "h": 210
+  },
+  "pushbox": {
+    "x": -26,
+    "y": 0,
+    "w": 52,
+    "h": 220
+  },
+  "comboScaling": [
+    1,
+    0.9,
+    0.8,
+    0.7,
+    0.6
+  ],
+  "blockDamageMultiplier": 0.1,
+  "note": "Prototype balance values. Verify against the hero roster before release."
+}

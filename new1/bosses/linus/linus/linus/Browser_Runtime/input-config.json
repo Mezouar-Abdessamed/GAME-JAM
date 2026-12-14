@@ -1,0 +1,15 @@
+{
+  "keyboard": {
+    "left": "ArrowLeft",
+    "right": "ArrowRight",
+    "jump": "Space",
+    "lightAttack": "KeyJ",
+    "mediumAttack": "KeyK",
+    "heavyAttack": "KeyL",
+    "windowsBlade": "KeyU",
+    "systemLaser": "KeyI",
+    "firewall": "KeyO",
+    "systemReset": "KeyP",
+    "ultimate": "KeyG"
+  }
+}

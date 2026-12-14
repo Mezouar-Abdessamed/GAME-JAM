@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "character": "tahraoui",
+  "units": "frames",
+  "hitboxesEnabled": true,
+  "hurtboxesEnabled": true,
+  "base": {
+    "health": 1800,
+    "damageScale": 1.0,
+    "hitstop": 6,
+    "blockstun": 10,
+    "pushback": 180,
+    "comboLimit": 8,
+    "maxEnergy": 100,
+    "energyRegenPerSecond": 4,
+    "maxGuard": 100,
+    "guardRegenPerSecond": 14,
+    "roundsToWin": 2
+  },
+  "attacks": {
+    "light": {
+      "damage": 28,
+      "startup": 5,
+      "active": 3,
+      "recovery": 9,
+      "hitstun": 12,
+      "blockstun": 7,
+      "knockback": 90,
+      "cancel": [
+        "medium",
+        "paper_cage"
+      ]
+    },
+    "medium": {
+      "damage": 48,
+      "startup": 10,
+      "active": 4,
+      "recovery": 16,
+      "hitstun": 20,
+      "blockstun": 12,
+      "knockback": 150,
+      "cancel": [
+        "heavy",
+        "grade_of_shame"
+      ]
+    },
+    "heavy": {
+      "damage": 78,
+      "startup": 18,
+      "active": 5,
+      "recovery": 26,
+      "hitstun": 30,
+      "blockstun": 18,
+      "knockback": 260,
+      "cancel": [
+        "disciplinary_verdict",
+        "paper_cage"
+      ]
+    },
+    "aerial": {
+      "damage": 42,
+      "startup": 8,
+      "active": 4,
+      "recovery": 18,
+      "hitstun": 16,
+      "blockstun": 10,
+      "knockback": 120
+    },
+    "crouching": {
+      "damage": 36,
+      "startup": 7,
+      "active": 3,
+      "recovery": 13,
+      "hitstun": 14,
+      "blockstun": 8,
+      "knockback": 95,
+      "cancel": [
+        "medium"
+      ]
+    },
+    "launcher": {
+      "damage": 54,
+      "startup": 13,
+      "active": 4,
+      "recovery": 22,
+      "hitstun": 28,
+      "blockstun": 12,
+      "knockback": 210,
+      "launchY": -360,
+      "cancel": [
+        "attack_aerial"
+      ]
+    }
+  },
+  "hitboxes": {
+    "light": [
+      {
+        "x": 38,
+        "y": 48,
+        "w": 42,
+        "h": 28,
+        "active": [
+          5,
+          7
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "x": 30,
+        "y": 42,
+        "w": 70,
+        "h": 38,
+        "active": [
+          10,
+          13
+        ]
+      }
+    ],
+    "heavy": [
+      {
+        "x": 18,
+        "y": 32,
+        "w": 112,
+        "h": 60,
+        "active": [
+          18,
+          22
+        ]
+      }
+    ],
+    "aerial": [
+      {
+        "x": 32,
+        "y": 10,
+        "w": 70,
+        "h": 45,
+        "active": [
+          8,
+          11
+        ]
+      }
+    ],
+    "crouching": [
+      {
+        "x": 42,
+        "y": 112,
+        "w": 78,
+        "h": 26,
+        "active": [
+          7,
+          9
+        ]
+      }
+    ],
+    "launcher": [
+      {
+        "x": 30,
+        "y": 30,
+        "w": 80,
+        "h": 85,
+        "active": [
+          13,
+          16
+        ]
+      }
+    ]
+  },
+  "hurtboxes": [
+    {
+      "x": 38,
+      "y": 24,
+      "w": 84,
+      "h": 132,
+      "state": "standing"
+    },
+    {
+      "x": 42,
+      "y": 72,
+      "w": 78,
+      "h": 82,
+      "state": "crouching"
+    },
+    {
+      "x": 36,
+      "y": 8,
+      "w": 88,
+      "h": 150,
+      "state": "airborne"
+    }
+  ],
+  "pushbox": {
+    "x": 38,
+    "y": 22,
+    "w": 84,
+    "h": 136
+  },
+  "status_effects": {
+    "penalty_mark": {
+      "duration": 300,
+      "defenseMultiplier": 0.85,
+      "energyDrainPerSecond": 3,
+      "maxStacks": 3
+    }
+  },
+  "simulation": {
+    "tickRate": 60,
+    "coordinateSystem": "pixels",
+    "gravity": 1800,
+    "arenaBounds": {
+      "left": 0,
+      "right": 1600,
+      "floorY": 540
+    },
+    "facing": "1=right,-1=left"
+  },
+  "defense": {
+    "standingBlockDamageMultiplier": 0.18,
+    "crouchingBlockDamageMultiplier": 0.12,
+    "chipDamageMinimum": 1,
+    "guardMeter": 100,
+    "guardRegenPerSecond": 14,
+    "guardBreakAt": 0
+  },
+  "movement": {
+    "walkSpeed": 165,
+    "runSpeed": 250,
+    "dashSpeed": 420,
+    "jumpVelocity": -590,
+    "airControl": 0.55,
+    "gravity": 1800
+  },
+  "hitRules": {
+    "oneHitPerAttack": true,
+    "friendlyFire": false,
+    "blockDirection": "toward_attacker",
+    "airTechWindowFrames": 18,
+    "wallBounceLimit": 1,
+    "comboDamageScaling": [
+      1,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5
+    ]
+  }
+}

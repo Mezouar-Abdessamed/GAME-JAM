@@ -1,0 +1,41 @@
+{
+  "assets": [
+    {
+      "file": "expanded_8direction_combat_victory_atlas.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3983423,
+      "description": "8-direction labels, idle and movement rows, running/dash, combat, skills, damage, death/defeat, transitions, victory, VFX, arena and UI. Composite atlas; individual frame boundaries require slicing/verification.",
+      "status": "composite atlas; not yet sliced into verified individual frame files"
+    },
+    {
+      "file": "expanded_micro_movement_and_battle_atlas.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 4374865,
+      "description": "Dense pose and action atlas with many small movement variations, attack progressions, spell effects, damage/recovery poses, props and arena effects. Composite atlas; do not treat every visible pose as a verified sequential frame.",
+      "status": "composite atlas; not yet sliced into verified individual frame files"
+    },
+    {
+      "file": "expanded_topdown_boss_action_atlas.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 3376205,
+      "description": "Top-down-oriented boss sprite atlas with repeated overhead poses, short action variations, attack arcs, chain actions, spell effects, hit/recovery and defeat progression. RGBA source; alpha channel present, inspect edges before production use.",
+      "status": "composite atlas; not yet sliced into verified individual frame files"
+    },
+    {
+      "file": "topdown_micro_movement_action_atlas_02.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "classification": "composite_generated_pose_atlas",
+      "verified_animation_frames": 0,
+      "description": "Additional dense top-down-oriented micro-movement and combat pose atlas; requires manual slicing and sequence validation."
+    }
+  ]
+}

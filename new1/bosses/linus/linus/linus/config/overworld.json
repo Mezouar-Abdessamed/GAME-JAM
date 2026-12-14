@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0.0",
+  "characterId": "kadri_system_overlord",
+  "mode": "overworld",
+  "directions": [
+    "north",
+    "northeast",
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest"
+  ],
+  "movement": {
+    "speed": 120,
+    "diagonalNormalization": "1/sqrt(2)",
+    "preserveLastFacing": true
+  },
+  "animations": {
+    "north": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "northeast": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "east": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "southeast": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "south": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "southwest": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "west": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    },
+    "northwest": {
+      "idle": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "walk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "run": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "turn": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "jump": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "land": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "interact": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "talk": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "pickup": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "hurt": {
+        "status": "MISSING",
+        "frames": []
+      },
+      "death": {
+        "status": "MISSING",
+        "frames": []
+      }
+    }
+  },
+  "notes": "No top-down directional artwork is present in the supplied archive. Do not substitute side-view frames or mirror them."
+}

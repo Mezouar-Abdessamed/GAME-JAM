@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "characterId": "kadri_system_overlord",
+  "abilities": [
+    {
+      "id": "windows_blade",
+      "name": "Windows Blade",
+      "type": "melee",
+      "damage": 850,
+      "startup": 8,
+      "active": 5,
+      "recovery": 18,
+      "range": 110,
+      "cooldown": 1.5,
+      "hitbox": {
+        "x": 45,
+        "y": 85,
+        "w": 160,
+        "h": 95
+      },
+      "knockback": 360,
+      "hitstun": 22,
+      "vfx": "effects/windows_blade.svg"
+    },
+    {
+      "id": "system_laser",
+      "name": "System Laser",
+      "type": "projectile",
+      "damage": 1200,
+      "startup": 24,
+      "active": 8,
+      "recovery": 30,
+      "range": 620,
+      "cooldown": 6,
+      "hitbox": {
+        "x": 40,
+        "y": 70,
+        "w": 600,
+        "h": 42
+      },
+      "knockback": 520,
+      "hitstun": 34,
+      "vfx": "effects/system_laser.svg"
+    },
+    {
+      "id": "firewall",
+      "name": "Firewall",
+      "type": "guard_counter",
+      "damage": 500,
+      "startup": 10,
+      "active": 90,
+      "recovery": 24,
+      "range": 160,
+      "cooldown": 9,
+      "hitbox": {
+        "x": -10,
+        "y": 0,
+        "w": 170,
+        "h": 260
+      },
+      "knockback": 280,
+      "hitstun": 18,
+      "vfx": "effects/firewall.svg"
+    },
+    {
+      "id": "system_reset",
+      "name": "System Reset",
+      "type": "area_control",
+      "damage": 700,
+      "startup": 30,
+      "active": 18,
+      "recovery": 38,
+      "range": 300,
+      "cooldown": 12,
+      "hitbox": {
+        "x": -100,
+        "y": 0,
+        "w": 400,
+        "h": 300
+      },
+      "knockback": 450,
+      "hitstun": 28,
+      "vfx": "effects/system_reset.svg"
+    },
+    {
+      "id": "ultimate_blue_screen",
+      "name": "Blue Screen",
+      "type": "ultimate",
+      "damage": 5000,
+      "startup": 65,
+      "active": 55,
+      "recovery": 75,
+      "range": 700,
+      "cooldown": 60,
+      "energyCost": 100,
+      "hitbox": {
+        "x": -50,
+        "y": 0,
+        "w": 750,
+        "h": 340
+      },
+      "knockback": 900,
+      "hitstun": 75,
+      "vfx": "effects/blue_screen_ultimate.svg"
+    }
+  ]
+}

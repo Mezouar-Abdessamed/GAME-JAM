@@ -1,0 +1,2308 @@
+{
+  "idle": {
+    "frames": [
+      "frames/idle/idle_00.png",
+      "frames/idle/idle_01.png",
+      "frames/idle/idle_02.png",
+      "frames/idle/idle_03.png",
+      "frames/idle/idle_04.png",
+      "frames/idle/idle_05.png",
+      "frames/idle/idle_06.png",
+      "frames/idle/idle_07.png"
+    ],
+    "frameCount": 8,
+    "fps": 12,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/idle.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/idle/idle_07.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "walk_forward": {
+    "frames": [
+      "frames/walk_forward/walk_forward_00.png",
+      "frames/walk_forward/walk_forward_01.png",
+      "frames/walk_forward/walk_forward_02.png",
+      "frames/walk_forward/walk_forward_03.png",
+      "frames/walk_forward/walk_forward_04.png",
+      "frames/walk_forward/walk_forward_05.png",
+      "frames/walk_forward/walk_forward_06.png",
+      "frames/walk_forward/walk_forward_07.png",
+      "frames/walk_forward/walk_forward_08.png"
+    ],
+    "frameCount": 9,
+    "fps": 12,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/walk_forward.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_forward/walk_forward_08.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "walk_backward": {
+    "frames": [
+      "frames/walk_backward/walk_backward_00.png",
+      "frames/walk_backward/walk_backward_01.png",
+      "frames/walk_backward/walk_backward_02.png",
+      "frames/walk_backward/walk_backward_03.png",
+      "frames/walk_backward/walk_backward_04.png",
+      "frames/walk_backward/walk_backward_05.png",
+      "frames/walk_backward/walk_backward_06.png",
+      "frames/walk_backward/walk_backward_07.png",
+      "frames/walk_backward/walk_backward_08.png"
+    ],
+    "frameCount": 9,
+    "fps": 12,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/walk_backward.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/walk_backward/walk_backward_08.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "run": {
+    "frames": [
+      "frames/run/run_00.png",
+      "frames/run/run_01.png",
+      "frames/run/run_02.png",
+      "frames/run/run_03.png",
+      "frames/run/run_04.png",
+      "frames/run/run_05.png",
+      "frames/run/run_06.png",
+      "frames/run/run_07.png",
+      "frames/run/run_08.png"
+    ],
+    "frameCount": 9,
+    "fps": 16,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/run.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/run/run_08.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "dash": {
+    "frames": [
+      "frames/dash/dash_00.png",
+      "frames/dash/dash_01.png",
+      "frames/dash/dash_02.png",
+      "frames/dash/dash_03.png",
+      "frames/dash/dash_04.png",
+      "frames/dash/dash_05.png"
+    ],
+    "frameCount": 6,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/dash.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 6,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/dash/dash_05.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "jump_startup": {
+    "frames": [
+      "frames/jump_startup/jump_startup_00.png",
+      "frames/jump_startup/jump_startup_01.png",
+      "frames/jump_startup/jump_startup_02.png"
+    ],
+    "frameCount": 3,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/jump_startup.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 3,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_startup/jump_startup_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_startup/jump_startup_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_startup/jump_startup_02.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "jump_ascending": {
+    "frames": [
+      "frames/jump_ascending/jump_ascending_00.png",
+      "frames/jump_ascending/jump_ascending_01.png",
+      "frames/jump_ascending/jump_ascending_02.png",
+      "frames/jump_ascending/jump_ascending_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/jump_ascending.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_ascending/jump_ascending_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_ascending/jump_ascending_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_ascending/jump_ascending_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_ascending/jump_ascending_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "jump_descending": {
+    "frames": [
+      "frames/jump_descending/jump_descending_00.png",
+      "frames/jump_descending/jump_descending_01.png",
+      "frames/jump_descending/jump_descending_02.png",
+      "frames/jump_descending/jump_descending_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/jump_descending.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_descending/jump_descending_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_descending/jump_descending_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_descending/jump_descending_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/jump_descending/jump_descending_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "landing": {
+    "frames": [
+      "frames/landing/landing_00.png",
+      "frames/landing/landing_01.png"
+    ],
+    "frameCount": 2,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/landing.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 2,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/landing/landing_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/landing/landing_01.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "block_standing": {
+    "frames": [
+      "frames/block_standing/block_standing_00.png",
+      "frames/block_standing/block_standing_01.png",
+      "frames/block_standing/block_standing_02.png",
+      "frames/block_standing/block_standing_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 10,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/block_standing.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_standing/block_standing_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_standing/block_standing_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_standing/block_standing_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_standing/block_standing_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "block_crouching": {
+    "frames": [
+      "frames/block_crouching/block_crouching_00.png",
+      "frames/block_crouching/block_crouching_01.png",
+      "frames/block_crouching/block_crouching_02.png",
+      "frames/block_crouching/block_crouching_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 10,
+    "loop": true,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/block_crouching.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_crouching/block_crouching_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_crouching/block_crouching_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_crouching/block_crouching_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/block_crouching/block_crouching_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "loop"
+  },
+  "guard_break": {
+    "frames": [
+      "frames/guard_break/guard_break_00.png",
+      "frames/guard_break/guard_break_01.png",
+      "frames/guard_break/guard_break_02.png",
+      "frames/guard_break/guard_break_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 14,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/guard_break.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/guard_break/guard_break_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/guard_break/guard_break_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/guard_break/guard_break_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/guard_break/guard_break_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "attack_light": {
+    "frames": [
+      "frames/attack_light/attack_light_00.png",
+      "frames/attack_light/attack_light_01.png",
+      "frames/attack_light/attack_light_02.png",
+      "frames/attack_light/attack_light_03.png",
+      "frames/attack_light/attack_light_04.png",
+      "frames/attack_light/attack_light_05.png",
+      "frames/attack_light/attack_light_06.png"
+    ],
+    "frameCount": 7,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/attack_light.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 7,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_light/attack_light_06.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "attack_medium": {
+    "frames": [
+      "frames/attack_medium/attack_medium_00.png",
+      "frames/attack_medium/attack_medium_01.png",
+      "frames/attack_medium/attack_medium_02.png",
+      "frames/attack_medium/attack_medium_03.png",
+      "frames/attack_medium/attack_medium_04.png",
+      "frames/attack_medium/attack_medium_05.png",
+      "frames/attack_medium/attack_medium_06.png",
+      "frames/attack_medium/attack_medium_07.png"
+    ],
+    "frameCount": 8,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/attack_medium.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_medium/attack_medium_07.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "attack_heavy": {
+    "frames": [
+      "frames/attack_heavy/attack_heavy_00.png",
+      "frames/attack_heavy/attack_heavy_01.png",
+      "frames/attack_heavy/attack_heavy_02.png",
+      "frames/attack_heavy/attack_heavy_03.png",
+      "frames/attack_heavy/attack_heavy_04.png",
+      "frames/attack_heavy/attack_heavy_05.png",
+      "frames/attack_heavy/attack_heavy_06.png",
+      "frames/attack_heavy/attack_heavy_07.png",
+      "frames/attack_heavy/attack_heavy_08.png",
+      "frames/attack_heavy/attack_heavy_09.png"
+    ],
+    "frameCount": 10,
+    "fps": 20,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/attack_heavy.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_08.png"
+      },
+      {
+        "x": 160,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_heavy/attack_heavy_09.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "attack_aerial": {
+    "frames": [
+      "frames/attack_aerial/attack_aerial_00.png",
+      "frames/attack_aerial/attack_aerial_01.png",
+      "frames/attack_aerial/attack_aerial_02.png",
+      "frames/attack_aerial/attack_aerial_03.png",
+      "frames/attack_aerial/attack_aerial_04.png",
+      "frames/attack_aerial/attack_aerial_05.png"
+    ],
+    "frameCount": 6,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/attack_aerial.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 6,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_aerial/attack_aerial_05.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "attack_crouching": {
+    "frames": [
+      "frames/attack_crouching/attack_crouching_00.png",
+      "frames/attack_crouching/attack_crouching_01.png",
+      "frames/attack_crouching/attack_crouching_02.png",
+      "frames/attack_crouching/attack_crouching_03.png",
+      "frames/attack_crouching/attack_crouching_04.png",
+      "frames/attack_crouching/attack_crouching_05.png"
+    ],
+    "frameCount": 6,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/attack_crouching.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 6,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/attack_crouching/attack_crouching_05.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "hurt_light": {
+    "frames": [
+      "frames/hurt_light/hurt_light_00.png",
+      "frames/hurt_light/hurt_light_01.png",
+      "frames/hurt_light/hurt_light_02.png"
+    ],
+    "frameCount": 3,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/hurt_light.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 3,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_light/hurt_light_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_light/hurt_light_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_light/hurt_light_02.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "hurt_heavy": {
+    "frames": [
+      "frames/hurt_heavy/hurt_heavy_00.png",
+      "frames/hurt_heavy/hurt_heavy_01.png",
+      "frames/hurt_heavy/hurt_heavy_02.png"
+    ],
+    "frameCount": 3,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/hurt_heavy.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 3,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_heavy/hurt_heavy_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_heavy/hurt_heavy_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_heavy/hurt_heavy_02.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "hurt_airborne": {
+    "frames": [
+      "frames/hurt_airborne/hurt_airborne_00.png",
+      "frames/hurt_airborne/hurt_airborne_01.png",
+      "frames/hurt_airborne/hurt_airborne_02.png"
+    ],
+    "frameCount": 3,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/hurt_airborne.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 3,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_airborne/hurt_airborne_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_airborne/hurt_airborne_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/hurt_airborne/hurt_airborne_02.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "knockback": {
+    "frames": [
+      "frames/knockback/knockback_00.png",
+      "frames/knockback/knockback_01.png"
+    ],
+    "frameCount": 2,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/knockback.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 2,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockback/knockback_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockback/knockback_01.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "wall_impact": {
+    "frames": [
+      "frames/wall_impact/wall_impact_00.png",
+      "frames/wall_impact/wall_impact_01.png"
+    ],
+    "frameCount": 2,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/wall_impact.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 2,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/wall_impact/wall_impact_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/wall_impact/wall_impact_01.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "knockdown": {
+    "frames": [
+      "frames/knockdown/knockdown_00.png",
+      "frames/knockdown/knockdown_01.png",
+      "frames/knockdown/knockdown_02.png",
+      "frames/knockdown/knockdown_03.png",
+      "frames/knockdown/knockdown_04.png",
+      "frames/knockdown/knockdown_05.png",
+      "frames/knockdown/knockdown_06.png",
+      "frames/knockdown/knockdown_07.png",
+      "frames/knockdown/knockdown_08.png"
+    ],
+    "frameCount": 9,
+    "fps": 10,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/knockdown.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/knockdown/knockdown_08.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "grounded_recovery": {
+    "frames": [
+      "frames/grounded_recovery/grounded_recovery_00.png",
+      "frames/grounded_recovery/grounded_recovery_01.png",
+      "frames/grounded_recovery/grounded_recovery_02.png"
+    ],
+    "frameCount": 3,
+    "fps": 10,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/grounded_recovery.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 3,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grounded_recovery/grounded_recovery_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grounded_recovery/grounded_recovery_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grounded_recovery/grounded_recovery_02.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "get_up": {
+    "frames": [
+      "frames/get_up/get_up_00.png",
+      "frames/get_up/get_up_01.png",
+      "frames/get_up/get_up_02.png",
+      "frames/get_up/get_up_03.png",
+      "frames/get_up/get_up_04.png",
+      "frames/get_up/get_up_05.png",
+      "frames/get_up/get_up_06.png"
+    ],
+    "frameCount": 7,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/get_up.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 7,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/get_up/get_up_06.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "recovery": {
+    "frames": [
+      "frames/recovery/recovery_00.png",
+      "frames/recovery/recovery_01.png",
+      "frames/recovery/recovery_02.png",
+      "frames/recovery/recovery_03.png"
+    ],
+    "frameCount": 4,
+    "fps": 10,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/recovery.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 4,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/recovery/recovery_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/recovery/recovery_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/recovery/recovery_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/recovery/recovery_03.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "disciplinary_verdict": {
+    "frames": [
+      "frames/disciplinary_verdict/disciplinary_verdict_00.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_01.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_02.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_03.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_04.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_05.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_06.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_07.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_08.png",
+      "frames/disciplinary_verdict/disciplinary_verdict_09.png"
+    ],
+    "frameCount": 10,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/disciplinary_verdict.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_08.png"
+      },
+      {
+        "x": 160,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/disciplinary_verdict/disciplinary_verdict_09.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "grade_of_shame": {
+    "frames": [
+      "frames/grade_of_shame/grade_of_shame_00.png",
+      "frames/grade_of_shame/grade_of_shame_01.png",
+      "frames/grade_of_shame/grade_of_shame_02.png",
+      "frames/grade_of_shame/grade_of_shame_03.png",
+      "frames/grade_of_shame/grade_of_shame_04.png",
+      "frames/grade_of_shame/grade_of_shame_05.png",
+      "frames/grade_of_shame/grade_of_shame_06.png",
+      "frames/grade_of_shame/grade_of_shame_07.png"
+    ],
+    "frameCount": 8,
+    "fps": 16,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/grade_of_shame.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/grade_of_shame/grade_of_shame_07.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "paper_cage": {
+    "frames": [
+      "frames/paper_cage/paper_cage_00.png",
+      "frames/paper_cage/paper_cage_01.png",
+      "frames/paper_cage/paper_cage_02.png",
+      "frames/paper_cage/paper_cage_03.png",
+      "frames/paper_cage/paper_cage_04.png",
+      "frames/paper_cage/paper_cage_05.png",
+      "frames/paper_cage/paper_cage_06.png",
+      "frames/paper_cage/paper_cage_07.png"
+    ],
+    "frameCount": 8,
+    "fps": 16,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/paper_cage.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/paper_cage/paper_cage_07.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "student_record_curse": {
+    "frames": [
+      "frames/student_record_curse/student_record_curse_00.png",
+      "frames/student_record_curse/student_record_curse_01.png",
+      "frames/student_record_curse/student_record_curse_02.png",
+      "frames/student_record_curse/student_record_curse_03.png",
+      "frames/student_record_curse/student_record_curse_04.png",
+      "frames/student_record_curse/student_record_curse_05.png",
+      "frames/student_record_curse/student_record_curse_06.png",
+      "frames/student_record_curse/student_record_curse_07.png"
+    ],
+    "frameCount": 8,
+    "fps": 16,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/student_record_curse.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/student_record_curse/student_record_curse_07.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "judicial_exile_ultimate": {
+    "frames": [
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_00.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_01.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_02.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_03.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_04.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_05.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_06.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_07.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_08.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_09.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_10.png",
+      "frames/judicial_exile_ultimate/judicial_exile_ultimate_11.png"
+    ],
+    "frameCount": 12,
+    "fps": 18,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/judicial_exile_ultimate.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 8,
+    "rows": 2,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_06.png"
+      },
+      {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_07.png"
+      },
+      {
+        "x": 0,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_08.png"
+      },
+      {
+        "x": 160,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_09.png"
+      },
+      {
+        "x": 320,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_10.png"
+      },
+      {
+        "x": 480,
+        "y": 192,
+        "w": 160,
+        "h": 192,
+        "source": "frames/judicial_exile_ultimate/judicial_exile_ultimate_11.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "victory": {
+    "frames": [
+      "frames/victory/victory_00.png",
+      "frames/victory/victory_01.png",
+      "frames/victory/victory_02.png",
+      "frames/victory/victory_03.png",
+      "frames/victory/victory_04.png",
+      "frames/victory/victory_05.png",
+      "frames/victory/victory_06.png"
+    ],
+    "frameCount": 7,
+    "fps": 12,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/victory.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 7,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_05.png"
+      },
+      {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/victory/victory_06.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "defeat": {
+    "frames": [
+      "frames/defeat/defeat_00.png",
+      "frames/defeat/defeat_01.png",
+      "frames/defeat/defeat_02.png",
+      "frames/defeat/defeat_03.png",
+      "frames/defeat/defeat_04.png",
+      "frames/defeat/defeat_05.png"
+    ],
+    "frameCount": 6,
+    "fps": 10,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/defeat.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 6,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_00.png"
+      },
+      {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_01.png"
+      },
+      {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_02.png"
+      },
+      {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_03.png"
+      },
+      {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_04.png"
+      },
+      {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/defeat/defeat_05.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  },
+  "death": {
+    "frames": [
+      "frames/death/death_00.png"
+    ],
+    "frameCount": 1,
+    "fps": 1,
+    "loop": false,
+    "source": "derived from supplied concept atlas; requires final animation artist pass",
+    "direction": "side",
+    "spriteSheet": "atlases/animations/death.png",
+    "frameWidth": 160,
+    "frameHeight": 192,
+    "columns": 1,
+    "rows": 1,
+    "rects": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 192,
+        "source": "frames/death/death_00.png"
+      }
+    ],
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "playback": "once"
+  }
+}

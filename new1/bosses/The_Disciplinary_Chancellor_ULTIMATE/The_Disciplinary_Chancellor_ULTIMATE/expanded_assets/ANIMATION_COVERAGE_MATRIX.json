@@ -1,0 +1,89 @@
+{
+  "project": "The Disciplinary Chancellor - Ultimate Injustice",
+  "status": "IN_PROGRESS_NOT_GAME_READY",
+  "directional_requirement": {
+    "directions": [
+      "down",
+      "down_left",
+      "left",
+      "up_left",
+      "up",
+      "up_right",
+      "right",
+      "down_right"
+    ],
+    "status": "not_verified_complete"
+  },
+  "movement_actions": [
+    "idle_breathing",
+    "idle_chain_sway",
+    "idle_robe_sway",
+    "walk",
+    "run",
+    "turn",
+    "short_step",
+    "dash",
+    "retreat",
+    "charge",
+    "hover",
+    "teleport",
+    "stagger_walk"
+  ],
+  "combat_actions": [
+    "gavel_prepare",
+    "gavel_light_swing",
+    "gavel_heavy_slam",
+    "chain_whip",
+    "chain_bind",
+    "document_throw",
+    "scale_summon",
+    "spell_cast",
+    "projectile_cast",
+    "area_attack",
+    "block",
+    "parry",
+    "counter",
+    "finisher"
+  ],
+  "reactions": [
+    "light_hit",
+    "heavy_hit",
+    "knockback",
+    "stun",
+    "guard_break",
+    "fall",
+    "get_up",
+    "burn",
+    "freeze",
+    "electrified",
+    "curse",
+    "low_health",
+    "near_death"
+  ],
+  "end_states": [
+    "victory",
+    "taunt",
+    "defeat",
+    "death",
+    "disintegration",
+    "final_disappear"
+  ],
+  "phases": {
+    "phase_1_disciplinarian": "concept/atlas references exist; full animation set not verified",
+    "phase_2_false_judge": "concept/atlas references exist; full animation set not verified",
+    "phase_3_ultimate_injustice": "concept/atlas references exist; full animation set not verified"
+  },
+  "skills": {
+    "disciplinary_verdict": "visual reference exists; complete frame sequence not verified",
+    "false_accusation": "visual reference exists; complete frame sequence not verified",
+    "suspension_chains": "visual reference exists; complete frame sequence not verified",
+    "final_judgment": "visual reference exists; complete frame sequence not verified"
+  },
+  "new_batch": {
+    "pose_samples": 117,
+    "source_atlases": 1,
+    "reference_collages": 2,
+    "sequence_claims": 0
+  },
+  "important": "Do not treat pose samples or composite reference collages as animation sequences. Build and verify temporal frame sequences for every action and direction."
+}

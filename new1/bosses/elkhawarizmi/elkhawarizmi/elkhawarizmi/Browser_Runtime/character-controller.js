@@ -1,0 +1,4 @@
+export class CharacterController {
+ constructor(config={}){this.x=180;this.y=0;this.vx=0;this.vy=0;this.speed=config.walkSpeed??165;this.runSpeed=config.runSpeed??250;this.jumpVelocity=config.jumpVelocity??-590;this.gravity=config.gravity??1800;this.grounded=true;this.facing=1;this.state='idle';}
+ update(dt,input={}){const axis=(input.right?1:0)-(input.left?1:0);this.vx=axis*(input.run?this.runSpeed:this.speed);if(axis)this.facing=Math.sign(axis);if(input.jump&&this.grounded){this.vy=this.jumpVelocity;this.grounded=false;this.state='jump_ascending';}this.x+=this.vx*dt;this.y+=this.vy*dt;if(!this.grounded){this.vy+=this.gravity*dt;if(this.vy>0)this.state='jump_descending';if(this.y>=0){this.y=0;this.vy=0;this.grounded=true;this.state='landing';}}else if(axis)this.state=input.run?'run':'walk_forward';else if(this.state==='landing')this.state='idle';else this.state='idle';}
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tahraoui — Asset QA Preview</title><link rel="stylesheet" href="production-preview.css"></head>
+<body><main>
+<header><p class="eyebrow">CHARACTER ASSET QA</p><h1>Tahraoui</h1><p>Inspect supplied frames without implying missing artwork exists.</p></header>
+<section class="controls">
+<label>Mode<select id="mode"><option value="combat">Side combat — supplied assets</option><option value="overworld">Top-down — missing art audit</option></select></label>
+<label>Animation<select id="animation"></select></label>
+<label>Direction / facing<select id="facing"><option value="right">Right (source orientation unverified)</option><option value="left">Left (not supplied)</option></select></label>
+<label>Playback speed <output id="speedOut">1×</output><input id="speed" type="range" min=".25" max="2" step=".25" value="1"></label>
+</section>
+<section class="viewer">
+<div class="stage" id="stage"><canvas id="canvas" width="640" height="480"></canvas><div class="missing" id="missing" hidden></div></div>
+<aside><h2>Frame inspection</h2><p id="meta">Loading…</p><div class="buttons"><button id="play">Pause</button><button id="prev">◀ Frame</button><button id="next">Frame ▶</button></div>
+<label class="check"><input type="checkbox" id="guides" checked> Pivot and ground line</label>
+<label class="check"><input type="checkbox" id="checker" checked> Transparency checker</label>
+<p class="warning" id="warning"></p></aside></section>
+<section><h2>Production status</h2><div id="status"></div></section>
+<footer>Run from a local web server (not file://). This preview is an inspection aid, not browser QA certification.</footer>
+</main><script type="module" src="production-preview.js"></script></body></html>

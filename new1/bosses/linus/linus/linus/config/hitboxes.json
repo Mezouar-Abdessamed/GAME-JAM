@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "characterId": "kadri_system_overlord",
+  "coordinateUnits": "pixels",
+  "origin": "attacker origin as used by current prototype",
+  "hurtbox": {
+    "status": "PROTOTYPE",
+    "x": -32,
+    "y": 10,
+    "w": 64,
+    "h": 210
+  },
+  "attacks": [
+    {
+      "abilityId": "windows_blade",
+      "hitbox": {
+        "x": 45,
+        "y": 85,
+        "w": 160,
+        "h": 95
+      },
+      "activation": {
+        "startupFrames": 8,
+        "activeFrames": 5
+      },
+      "status": "PROTOTYPE_UNVERIFIED"
+    },
+    {
+      "abilityId": "system_laser",
+      "hitbox": {
+        "x": 40,
+        "y": 70,
+        "w": 600,
+        "h": 42
+      },
+      "activation": {
+        "startupFrames": 24,
+        "activeFrames": 8
+      },
+      "status": "PROTOTYPE_UNVERIFIED"
+    },
+    {
+      "abilityId": "firewall",
+      "hitbox": {
+        "x": -10,
+        "y": 0,
+        "w": 170,
+        "h": 260
+      },
+      "activation": {
+        "startupFrames": 10,
+        "activeFrames": 90
+      },
+      "status": "PROTOTYPE_UNVERIFIED"
+    },
+    {
+      "abilityId": "system_reset",
+      "hitbox": {
+        "x": -100,
+        "y": 0,
+        "w": 400,
+        "h": 300
+      },
+      "activation": {
+        "startupFrames": 30,
+        "activeFrames": 18
+      },
+      "status": "PROTOTYPE_UNVERIFIED"
+    },
+    {
+      "abilityId": "ultimate_blue_screen",
+      "hitbox": {
+        "x": -50,
+        "y": 0,
+        "w": 750,
+        "h": 340
+      },
+      "activation": {
+        "startupFrames": 65,
+        "activeFrames": 55
+      },
+      "status": "PROTOTYPE_UNVERIFIED"
+    }
+  ],
+  "limitations": [
+    "Hitbox coordinates have not been visually calibrated against animation frames.",
+    "Current runtime applies attack resolution immediately; startup/active/recovery phases are not simulated as timed hitbox windows.",
+    "Facing transform needs additional validation for offset boxes crossing the origin."
+  ]
+}

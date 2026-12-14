@@ -1,0 +1,2480 @@
+{
+  "asset_set": "Disciplinary Chancellor - extracted pose sample batch",
+  "source_atlas": "topdown_action_pose_atlas_rgba.png",
+  "source_dimensions_px": [
+    1224,
+    1285
+  ],
+  "grid": {
+    "columns": 9,
+    "rows": 13,
+    "nominal_cell_px": [
+      136.0,
+      98.85
+    ]
+  },
+  "extraction_method": "Each grid cell was cropped from the generated RGBA source atlas, trimmed to its alpha bounds, and recentered on a transparent cell-sized canvas.",
+  "sample_count": 117,
+  "classification": "POSE_SAMPLES_NOT_VERIFIED_ANIMATION_FRAMES",
+  "animation_timing_ms": null,
+  "direction_labels": "Not assigned: individual cells do not establish a verified eight-direction cycle.",
+  "samples": [
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c01.png",
+      "row": 1,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        11,
+        0,
+        125,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c02.png",
+      "row": 1,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        17,
+        0,
+        119,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c03.png",
+      "row": 1,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c04.png",
+      "row": 1,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        7,
+        0,
+        129,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c05.png",
+      "row": 1,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        12,
+        0,
+        124,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c06.png",
+      "row": 1,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        8,
+        0,
+        125,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c07.png",
+      "row": 1,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c08.png",
+      "row": 1,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        4,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r01_c09.png",
+      "row": 1,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        0,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        1,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c01.png",
+      "row": 2,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        12,
+        0,
+        124,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c02.png",
+      "row": 2,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c03.png",
+      "row": 2,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c04.png",
+      "row": 2,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        2,
+        0,
+        134,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c05.png",
+      "row": 2,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c06.png",
+      "row": 2,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        133,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c07.png",
+      "row": 2,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        11,
+        0,
+        119,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c08.png",
+      "row": 2,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        6,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r02_c09.png",
+      "row": 2,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        99,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c01.png",
+      "row": 3,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        9,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c02.png",
+      "row": 3,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        15,
+        0,
+        121,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c03.png",
+      "row": 3,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        10,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c04.png",
+      "row": 3,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        1,
+        0,
+        135,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c05.png",
+      "row": 3,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c06.png",
+      "row": 3,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        2,
+        0,
+        134,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c07.png",
+      "row": 3,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        1,
+        0,
+        135,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c08.png",
+      "row": 3,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r03_c09.png",
+      "row": 3,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        198,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        3,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c01.png",
+      "row": 4,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        135,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c02.png",
+      "row": 4,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        9,
+        0,
+        127,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c03.png",
+      "row": 4,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c04.png",
+      "row": 4,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        9,
+        0,
+        127,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c05.png",
+      "row": 4,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c06.png",
+      "row": 4,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c07.png",
+      "row": 4,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        129,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c08.png",
+      "row": 4,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        1,
+        0,
+        135,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r04_c09.png",
+      "row": 4,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        297,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        125,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c01.png",
+      "row": 5,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c02.png",
+      "row": 5,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        5,
+        0,
+        129,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c03.png",
+      "row": 5,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        8,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c04.png",
+      "row": 5,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        133,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c05.png",
+      "row": 5,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c06.png",
+      "row": 5,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        132,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c07.png",
+      "row": 5,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c08.png",
+      "row": 5,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        132,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r05_c09.png",
+      "row": 5,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        395,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        130,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c01.png",
+      "row": 6,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c02.png",
+      "row": 6,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        3,
+        0,
+        133,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c03.png",
+      "row": 6,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c04.png",
+      "row": 6,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        3,
+        0,
+        133,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c05.png",
+      "row": 6,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c06.png",
+      "row": 6,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c07.png",
+      "row": 6,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        11,
+        0,
+        125,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c08.png",
+      "row": 6,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        134,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r06_c09.png",
+      "row": 6,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        494,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c01.png",
+      "row": 7,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        10,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c02.png",
+      "row": 7,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        3,
+        0,
+        133,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c03.png",
+      "row": 7,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c04.png",
+      "row": 7,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c05.png",
+      "row": 7,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c06.png",
+      "row": 7,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c07.png",
+      "row": 7,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c08.png",
+      "row": 7,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r07_c09.png",
+      "row": 7,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        593,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c01.png",
+      "row": 8,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        11,
+        0,
+        125,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c02.png",
+      "row": 8,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c03.png",
+      "row": 8,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c04.png",
+      "row": 8,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c05.png",
+      "row": 8,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c06.png",
+      "row": 8,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c07.png",
+      "row": 8,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c08.png",
+      "row": 8,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r08_c09.png",
+      "row": 8,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        692,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c01.png",
+      "row": 9,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c02.png",
+      "row": 9,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c03.png",
+      "row": 9,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c04.png",
+      "row": 9,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c05.png",
+      "row": 9,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c06.png",
+      "row": 9,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        6,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c07.png",
+      "row": 9,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c08.png",
+      "row": 9,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r09_c09.png",
+      "row": 9,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        791,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c01.png",
+      "row": 10,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c02.png",
+      "row": 10,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c03.png",
+      "row": 10,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c04.png",
+      "row": 10,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c05.png",
+      "row": 10,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c06.png",
+      "row": 10,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c07.png",
+      "row": 10,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c08.png",
+      "row": 10,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r10_c09.png",
+      "row": 10,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        890,
+        136,
+        98
+      ],
+      "canvas_px": [
+        136,
+        98
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        128,
+        98
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c01.png",
+      "row": 11,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c02.png",
+      "row": 11,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c03.png",
+      "row": 11,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c04.png",
+      "row": 11,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c05.png",
+      "row": 11,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c06.png",
+      "row": 11,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c07.png",
+      "row": 11,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c08.png",
+      "row": 11,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r11_c09.png",
+      "row": 11,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        988,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        127,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c01.png",
+      "row": 12,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c02.png",
+      "row": 12,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        5,
+        0,
+        131,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c03.png",
+      "row": 12,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        8,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c04.png",
+      "row": 12,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c05.png",
+      "row": 12,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c06.png",
+      "row": 12,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c07.png",
+      "row": 12,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c08.png",
+      "row": 12,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        136,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r12_c09.png",
+      "row": 12,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        1087,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c01.png",
+      "row": 13,
+      "column": 1,
+      "source_cell_px": [
+        0,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        0,
+        0,
+        134,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c02.png",
+      "row": 13,
+      "column": 2,
+      "source_cell_px": [
+        136,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        17,
+        0,
+        119,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c03.png",
+      "row": 13,
+      "column": 3,
+      "source_cell_px": [
+        272,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        10,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c04.png",
+      "row": 13,
+      "column": 4,
+      "source_cell_px": [
+        408,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        9,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c05.png",
+      "row": 13,
+      "column": 5,
+      "source_cell_px": [
+        544,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        8,
+        0,
+        128,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c06.png",
+      "row": 13,
+      "column": 6,
+      "source_cell_px": [
+        680,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        4,
+        0,
+        126,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c07.png",
+      "row": 13,
+      "column": 7,
+      "source_cell_px": [
+        816,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        1,
+        0,
+        135,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c08.png",
+      "row": 13,
+      "column": 8,
+      "source_cell_px": [
+        952,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        10,
+        0,
+        122,
+        99
+      ]
+    },
+    {
+      "file": "expanded_assets/pose_samples/pose_r13_c09.png",
+      "row": 13,
+      "column": 9,
+      "source_cell_px": [
+        1088,
+        1186,
+        136,
+        99
+      ],
+      "canvas_px": [
+        136,
+        99
+      ],
+      "alpha_bbox_px": [
+        13,
+        0,
+        112,
+        99
+      ]
+    }
+  ]
+}

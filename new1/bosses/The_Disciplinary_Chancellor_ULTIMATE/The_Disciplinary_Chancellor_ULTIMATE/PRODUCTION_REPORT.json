@@ -1,0 +1,22 @@
+{
+  "package": "The Disciplinary Chancellor \u2014 The Ultimate Injustice",
+  "updated_at": "2026-12-12T14:54:53.612127+00:00",
+  "verified_file_counts": {
+    "png_files": 63,
+    "composite_atlases": 30,
+    "pose_panels": 16,
+    "gavel_slam_frame_pngs": 16,
+    "verified_complete_animation_sequences": 0,
+    "verified_complete_eight_direction_sequences": 0,
+    "audio_files": 0
+  },
+  "new_files": [
+    "expanded_atlases/topdown_micro_movement_action_atlas_02.png",
+    "metadata/topdown_animation_coverage.json",
+    "metadata/integration_defaults.json",
+    "integration/BossAnimator.js",
+    "integration/BossPhaseController.js",
+    "PRODUCTION_GAP_REPORT.md"
+  ],
+  "truth_note": "Composite atlases and pose panels are not counted as animation frames. The existing 16 gavel-slam PNG crops are counted as extracted crops, not as a verified continuous production animation."
+}

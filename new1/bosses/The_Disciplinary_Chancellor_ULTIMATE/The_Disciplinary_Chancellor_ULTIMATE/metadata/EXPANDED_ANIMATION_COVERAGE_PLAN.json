@@ -1,0 +1,201 @@
+{
+  "purpose": "Expansion coverage guide for top-down RPG integration. Counts below are recommended production targets, not completed frame counts.",
+  "directional_model": {
+    "directions": [
+      "down",
+      "down_left",
+      "left",
+      "up_left",
+      "up",
+      "up_right",
+      "right",
+      "down_right"
+    ],
+    "note": "Maintain consistent silhouette, scale, pivot, robe hem, chains, papers, gavel and lighting in every direction."
+  },
+  "movement_sequences": [
+    {
+      "name": "idle_breathing",
+      "directions": 8,
+      "target_frames_per_direction": 12,
+      "micro_actions": [
+        "breath rise/fall",
+        "robe sway",
+        "chain settling",
+        "paper flutter",
+        "eye blink",
+        "head tilt"
+      ]
+    },
+    {
+      "name": "walk",
+      "directions": 8,
+      "target_frames_per_direction": 12,
+      "micro_actions": [
+        "foot/robe contact",
+        "weight transfer",
+        "chain follow-through",
+        "paper lag"
+      ]
+    },
+    {
+      "name": "run",
+      "directions": 8,
+      "target_frames_per_direction": 16,
+      "micro_actions": [
+        "lean",
+        "stride",
+        "bounce",
+        "robe drag",
+        "chain lag"
+      ]
+    },
+    {
+      "name": "turn_in_place",
+      "directions": 8,
+      "target_frames_per_direction": 6,
+      "micro_actions": [
+        "head lead",
+        "torso turn",
+        "robe/chain settle"
+      ]
+    },
+    {
+      "name": "short_step_and_reposition",
+      "directions": 8,
+      "target_frames_per_direction": 8,
+      "micro_actions": [
+        "start",
+        "one/two steps",
+        "brake",
+        "settle"
+      ]
+    },
+    {
+      "name": "dash_dodge_and_recover",
+      "directions": 8,
+      "target_frames_per_direction": 16,
+      "micro_actions": [
+        "anticipation",
+        "launch",
+        "travel smear",
+        "afterimage",
+        "landing",
+        "recovery"
+      ]
+    }
+  ],
+  "combat_sequences": [
+    {
+      "name": "light_attack_combo",
+      "directions": 8,
+      "target_frames_per_direction": 18,
+      "beats": [
+        "anticipation",
+        "strike 1",
+        "recoil",
+        "strike 2",
+        "follow-through",
+        "return"
+      ]
+    },
+    {
+      "name": "heavy_gavel_attack",
+      "directions": 8,
+      "target_frames_per_direction": 28,
+      "beats": [
+        "windup",
+        "raise",
+        "hold",
+        "swing",
+        "impact",
+        "shockwave",
+        "recoil",
+        "recover"
+      ]
+    },
+    {
+      "name": "chain_whip_and_bind",
+      "directions": 8,
+      "target_frames_per_direction": 24,
+      "beats": [
+        "summon chain",
+        "extend",
+        "wrap",
+        "constrict",
+        "release",
+        "retract"
+      ]
+    },
+    {
+      "name": "spell_cast_and_projectile",
+      "directions": 8,
+      "target_frames_per_direction": 24,
+      "beats": [
+        "cast pose",
+        "glyph build",
+        "charge",
+        "launch",
+        "projectile travel",
+        "impact",
+        "fade"
+      ]
+    },
+    {
+      "name": "long_battle_stagger_cycle",
+      "directions": 8,
+      "target_frames_per_direction": 20,
+      "beats": [
+        "guard",
+        "pressure",
+        "stagger",
+        "reposition",
+        "counter",
+        "recovery"
+      ]
+    }
+  ],
+  "reactions_and_states": [
+    {
+      "name": "light_hit",
+      "directions": 8,
+      "target_frames_per_direction": 8
+    },
+    {
+      "name": "heavy_hit",
+      "directions": 8,
+      "target_frames_per_direction": 14
+    },
+    {
+      "name": "knockback_and_fall",
+      "directions": 8,
+      "target_frames_per_direction": 20
+    },
+    {
+      "name": "get_up_and_recover",
+      "directions": 8,
+      "target_frames_per_direction": 18
+    },
+    {
+      "name": "block_parry_and_guard_break",
+      "directions": 8,
+      "target_frames_per_direction": 16
+    },
+    {
+      "name": "victory_taunt",
+      "directions": 8,
+      "target_frames_per_direction": 18
+    },
+    {
+      "name": "phase_transition",
+      "directions": 8,
+      "target_frames_per_direction": 30
+    },
+    {
+      "name": "death_and_dissolve",
+      "directions": 8,
+      "target_frames_per_direction": 32
+    }
+  ],
+  "important_note": "The three new PNGs are composite visual atlases, not guaranteed grid-perfect frame sheets. Do not automatically slice by equal cells or claim all directional cycles are complete; inspect and manually define frame rectangles, pivots, timing, and direction mapping first."
+}

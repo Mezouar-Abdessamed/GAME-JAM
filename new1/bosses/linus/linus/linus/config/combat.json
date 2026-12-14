@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "characterId": "kadri_system_overlord",
+  "mode": "combat",
+  "facings": [
+    "left",
+    "right"
+  ],
+  "movement": {
+    "walk": {
+      "status": "MISSING"
+    },
+    "run": {
+      "status": "MISSING"
+    },
+    "jump": {
+      "status": "MISSING"
+    },
+    "rise": {
+      "status": "MISSING"
+    },
+    "fall": {
+      "status": "MISSING"
+    },
+    "land": {
+      "status": "MISSING"
+    }
+  },
+  "actions": {
+    "idle": {
+      "status": "PARTIAL",
+      "source": "frames/idle/",
+      "frameCount": 4,
+      "facing": "unspecified"
+    },
+    "light_attack": {
+      "status": "PARTIAL",
+      "source": "frames/specials/specials_00.png",
+      "frameCount": 1,
+      "facing": "unspecified",
+      "note": "single pose, not an animation"
+    },
+    "heavy_attack": {
+      "status": "PARTIAL",
+      "source": "frames/specials/specials_01.png",
+      "frameCount": 1,
+      "facing": "unspecified",
+      "note": "single pose, not an animation"
+    },
+    "specials": {
+      "windows_blade": {
+        "status": "PARTIAL",
+        "source": "frames/specials/specials_00.png"
+      },
+      "system_laser": {
+        "status": "PARTIAL",
+        "source": "frames/specials/specials_03.png"
+      },
+      "firewall": {
+        "status": "PARTIAL",
+        "source": "frames/specials/specials_02.png"
+      },
+      "system_reset": {
+        "status": "PARTIAL",
+        "source": "frames/specials/specials_03.png"
+      },
+      "ultimate_blue_screen": {
+        "status": "PARTIAL",
+        "source": "frames/specials/specials_03.png"
+      }
+    },
+    "block": {
+      "status": "MISSING"
+    },
+    "dodge": {
+      "status": "MISSING"
+    },
+    "roll": {
+      "status": "MISSING"
+    },
+    "hurt": {
+      "status": "MISSING"
+    },
+    "knockback": {
+      "status": "MISSING"
+    },
+    "knockdown": {
+      "status": "MISSING"
+    },
+    "get_up": {
+      "status": "MISSING"
+    },
+    "death": {
+      "status": "MISSING"
+    },
+    "victory": {
+      "status": "MISSING"
+    },
+    "entrance": {
+      "status": "MISSING"
+    },
+    "exit": {
+      "status": "MISSING"
+    }
+  },
+  "directionPolicy": "No independent left/right artwork is supplied. Existing preview's flip option is a runtime mirror fallback only, not separately illustrated art."
+}

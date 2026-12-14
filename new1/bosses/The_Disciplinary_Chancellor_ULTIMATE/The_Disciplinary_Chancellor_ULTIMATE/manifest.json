@@ -1,0 +1,308 @@
+{
+  "name": "The Disciplinary Chancellor \u2014 The Ultimate Injustice",
+  "package_version": "0.3.0-expanded-topdown-integration",
+  "target": "Custom HTML5 Canvas / JavaScript RPG",
+  "visual_reference": "User-provided two reference images; generated artwork is original interpretation.",
+  "asset_policy": "Only count independently verified files and frame sequences. Composite atlases and pose panels are not counted as animation frames. Existing gavel-slam crops are extracted frame candidates and require sequence validation.",
+  "generated_atlases": [
+    {
+      "path": "character/source_atlases/generated_atlas_01.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_02.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_03.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_04.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_05.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_06.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_07.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_08.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_09.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_10.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_11.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_12.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "path": "character/source_atlases/generated_atlas_13.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_asset_atlas",
+      "frame_count": null,
+      "note": "Contains multiple visually arranged assets; individual cells are not reliably separable as animation frames."
+    },
+    {
+      "file": "spritesheets/chancellor_composite_asset_atlas_09.png",
+      "description": "Composite atlas with character expressions, directional poses, combat, skill, transformation, VFX, arena and UI sections.",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG"
+    },
+    {
+      "file": "spritesheets/chancellor_composite_asset_atlas_10.png",
+      "description": "Composite atlas showing phase-labeled character poses, effects, arena, UI and portrait artwork.",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG"
+    },
+    {
+      "file": "spritesheets/chancellor_composite_asset_atlas_11.png",
+      "description": "Composite atlas with many boss poses, portraits, chains, effects, arena and props.",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG"
+    },
+    {
+      "file": "spritesheets/chancellor_composite_asset_atlas_12.png",
+      "description": "Composite atlas with character poses, attack/effect rows, props, and gothic arena assets.",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG"
+    },
+    {
+      "path": "expanded_atlases/topdown_micro_movement_action_atlas_02.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "classification": "composite_generated_pose_atlas",
+      "frame_count": null,
+      "note": "New top-down-oriented pose atlas; not sliced into verified sequential frames."
+    }
+  ],
+  "pose_panels": [
+    {
+      "file": "character/pose_panels/pose_r1_c1.png",
+      "row": 1,
+      "column": 1,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r1_c2.png",
+      "row": 1,
+      "column": 2,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r1_c3.png",
+      "row": 1,
+      "column": 3,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r1_c4.png",
+      "row": 1,
+      "column": 4,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r2_c1.png",
+      "row": 2,
+      "column": 1,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r2_c2.png",
+      "row": 2,
+      "column": 2,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r2_c3.png",
+      "row": 2,
+      "column": 3,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r2_c4.png",
+      "row": 2,
+      "column": 4,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r3_c1.png",
+      "row": 3,
+      "column": 1,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r3_c2.png",
+      "row": 3,
+      "column": 2,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r3_c3.png",
+      "row": 3,
+      "column": 3,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r3_c4.png",
+      "row": 3,
+      "column": 4,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r4_c1.png",
+      "row": 4,
+      "column": 1,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r4_c2.png",
+      "row": 4,
+      "column": 2,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r4_c3.png",
+      "row": 4,
+      "column": 3,
+      "classification": "static_pose_study_not_animation_frame"
+    },
+    {
+      "file": "character/pose_panels/pose_r4_c4.png",
+      "row": 4,
+      "column": 4,
+      "classification": "static_pose_study_not_animation_frame"
+    }
+  ],
+  "animation_sequences": [],
+  "phases": {
+    "phase_1": {
+      "name": "The Disciplinarian",
+      "status": "concept_atlas_material_only"
+    },
+    "phase_2": {
+      "name": "The False Judge",
+      "status": "concept_atlas_material_only"
+    },
+    "phase_3": {
+      "name": "The Ultimate Injustice",
+      "status": "concept_atlas_material_only"
+    }
+  },
+  "skills": {
+    "disciplinary_verdict": {
+      "status": "visual_material_in_composite_atlases_only"
+    },
+    "false_accusation": {
+      "status": "visual_material_in_composite_atlases_only"
+    },
+    "suspension_chains": {
+      "status": "visual_material_in_composite_atlases_only"
+    },
+    "final_judgment": {
+      "status": "visual_material_in_composite_atlases_only"
+    }
+  },
+  "counts": {
+    "composite_atlases": 18,
+    "pose_panels": 16,
+    "verified_animation_frames": 0,
+    "verified_animation_sequences": 0,
+    "audio_files": 0,
+    "extracted_gavel_slam_crops": 16,
+    "png_files": 63
+  },
+  "integration": {
+    "files": [
+      "integration/BossAnimator.js",
+      "integration/BossPhaseController.js"
+    ],
+    "coverage_metadata": "metadata/topdown_animation_coverage.json",
+    "defaults": "metadata/integration_defaults.json",
+    "gap_report": "PRODUCTION_GAP_REPORT.md"
+  }
+}
